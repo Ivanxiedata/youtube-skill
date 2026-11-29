@@ -1,0 +1,119 @@
+1
+00:00:00,300 --> 00:00:02,350
+Google Workspace M C P,
+
+2
+00:00:02,780 --> 00:00:04,360
+your AI agent's door:
+
+3
+00:00:04,850 --> 00:00:06,508
+one reply, but never sent
+
+4
+00:00:06,508 --> 00:00:08,166
+before your yes, by default.
+
+5
+00:00:08,566 --> 00:00:10,501
+Here's how, with your bank card.
+
+6
+00:00:11,901 --> 00:00:13,414
+In Europe, card details
+
+7
+00:00:13,414 --> 00:00:15,180
+alone often paid online,
+
+8
+00:00:15,610 --> 00:00:16,821
+with no second check.
+
+9
+00:00:18,221 --> 00:00:19,481
+An agent's Gmail key,
+
+10
+00:00:19,481 --> 00:00:20,740
+given at sign-in,
+
+11
+00:00:21,110 --> 00:00:23,435
+Google says, implied your OK too.
+
+12
+00:00:23,835 --> 00:00:25,630
+That fit apps moving at your pace,
+
+13
+00:00:25,990 --> 00:00:27,587
+not agents acting alone.
+
+14
+00:00:28,987 --> 00:00:30,940
+Now many banks there ask you first,
+
+15
+00:00:31,250 --> 00:00:32,346
+before some payments.
+
+16
+00:00:33,746 --> 00:00:34,480
+At that door,
+
+17
+00:00:34,760 --> 00:00:35,914
+Google checks each step
+
+18
+00:00:35,914 --> 00:00:37,760
+against your company's rules.
+
+19
+00:00:38,160 --> 00:00:40,070
+Your private draft runs alone;
+
+20
+00:00:40,530 --> 00:00:42,610
+sending to others waits for your yes,
+
+21
+00:00:42,870 --> 00:00:44,346
+unless you always allow.
+
+22
+00:00:45,746 --> 00:00:46,750
+So, what we learned:
+
+23
+00:00:47,110 --> 00:00:48,190
+like card details,
+
+24
+00:00:48,190 --> 00:00:49,540
+a key isn't your OK
+
+25
+00:00:49,540 --> 00:00:51,430
+to send at your agent's door;
+
+26
+00:00:51,940 --> 00:00:52,620
+by default,
+
+27
+00:00:52,880 --> 00:00:53,848
+your yes is.
+
+28
+00:00:55,248 --> 00:00:56,057
+Want more?
+
+29
+00:00:56,457 --> 00:00:58,040
+Subscribe, and comment what
+
+30
+00:00:58,040 --> 00:00:59,359
+we should explain next.

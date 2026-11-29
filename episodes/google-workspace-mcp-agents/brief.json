@@ -1,0 +1,124 @@
+{
+ "slug": "google-workspace-mcp-agents",
+ "tech": {
+  "id": "google-workspace-mcp-servers",
+  "name": "Google Workspace MCP servers (Google)",
+  "released": "2026-11-24",
+  "status": "Generally available (Gmail, Google Drive, Docs, Sheets, Slides, Calendar, Chat, Tasks; the docs add the People API); AI agents must use them or the Workspace CLI instead of the REST APIs, technical enforcement from 2027-02-01",
+  "one_line": "Google's remote MCP servers for Workspace check every AI agent call against the organization's Workspace permissions, DLP rules and classification labels, and by default pause sensitive steps such as sending email until the user picks Allow once or Don't allow; drafting runs without asking; a company block can't be overridden by the user."
+ },
+ "predecessor": {
+  "id": "workspace-rest-apis-oauth",
+  "name": "Workspace REST APIs with an OAuth token: Google says they were built for human-paced apps where a valid OAuth token implied user intent; the user review prompts don't apply to them."
+ },
+ "claims": [
+  {
+   "text": "Workspace MCP servers : Now generally available, dedicated remote servers for Gmail, Google Drive, Docs, Sheets, Slides, Calendar, Chat, and Tasks. Builders get one standard interface with built-in permission and DLP checks, and native human-in-the-loop (HITL) confirmations for sensitive actions. (row 1: Generally available, which servers)",
+   "source": "https://cloud.google.com/blog/products/identity-security/deploying-agents-safely-in-your-enterprise"
+  },
+  {
+   "text": "They also reject non-agent OAuth clients and work with Model Armor, Google Cloud’s prompt-injection screening service. (row 1b: They tell agents apart from other apps)",
+   "source": "https://cloud.google.com/blog/products/identity-security/deploying-agents-safely-in-your-enterprise"
+  },
+  {
+   "text": "Traditional REST APIs were built for human-paced apps where a valid OAuth token implied user intent. As AI agents shift from reading information to acting autonomously at machine speed across email, documents, datasets, and cloud infrastructure, a valid token is no longer enough. Policy checks, data boundaries, and human confirmation have to live in the request path. (row 2: Before: a valid token implied your intent)",
+   "source": "https://cloud.google.com/blog/products/identity-security/deploying-agents-safely-in-your-enterprise"
+  },
+  {
+   "text": "Under our new Workspace AI Tools Addendum , AI agents must use Workspace MCP servers or the Workspace CLI rather than existing REST APIs. Technical enforcement begins on February 1, 2027, giving builders time to transition. (row 3: Required for AI agents, enforced from Feb 1, 2027)",
+   "source": "https://cloud.google.com/blog/products/identity-security/deploying-agents-safely-in-your-enterprise"
+  },
+  {
+   "text": "The GWS Access Tool must use a Google MCP where the GWS Access Tool is or is driven by an AI Agent, an AI Harness or an AI model or service employing an AI model. (row 4: The terms' own words)",
+   "source": "https://workspace.google.com/terms/ai-tools/"
+  },
+  {
+   "text": "Every call is checked against your organization’s Workspace permissions, DLP rules, and classification labels. (row 5: Every call checked against the organization's rules)",
+   "source": "https://cloud.google.com/blog/products/identity-security/deploying-agents-safely-in-your-enterprise"
+  },
+  {
+   "text": "Routine work like creating drafts or summarizing documents runs autonomously, while critical changes require a person to sign off. In Workspace, MCP servers and the CLI enforce explicit user confirmation before agents send email, change Drive sharing permissions, or make bulk edits. (row 6: Confirmation before sending (the blog's words))",
+   "source": "https://cloud.google.com/blog/products/identity-security/deploying-agents-safely-in-your-enterprise"
+  },
+  {
+   "text": "When the requested action requires user approval, the server pauses execution before running the tool. (row 7: How the pause works)",
+   "source": "https://developers.google.com/workspace/guides/mcp-elicitation"
+  },
+  {
+   "text": "The user selects an approval option, such as Allow once or Don't allow . (row 7b: The two choices on every prompt)",
+   "source": "https://developers.google.com/workspace/guides/mcp-elicitation"
+  },
+  {
+   "text": "The server verifies that requestState is bound to the exact tool arguments from the initial call, evaluates the user's decision, executes or ends the tool call (row 7c: The yes is tied to that exact call)",
+   "source": "https://developers.google.com/workspace/guides/mcp-elicitation"
+  },
+  {
+   "text": "Write actions that share data with an audience or modify shared resources require user confirmation by default unless permitted by user or administrator policy, whereas self-writes such as creating a private file execute without confirmation by default. (row 8: Defaults: sending asks, drafts don't)",
+   "source": "https://developers.google.com/workspace/guides/mcp-elicitation"
+  },
+  {
+   "text": "Many self-scoped private actions that affect only the signed-in user, such as creating a Gmail draft or editing an unshared private file, run without confirmation and aren't restricted by these settings. (row 8b: Drafts run without asking)",
+   "source": "https://developers.google.com/workspace/guides/mcp-elicitation"
+  },
+  {
+   "text": "External collaboration Creating, editing, and sharing data with accounts outside the organization, such as sending external emails or inviting external Calendar guests. Require user approval with Except when user always allows checked. (row 8c: Sending to other people: default)",
+   "source": "https://developers.google.com/workspace/guides/mcp-elicitation"
+  },
+  {
+   "text": "Saved persistent choices pre-approve matching future calls from the same agent. (row 8d: \"Always allow\" exists)",
+   "source": "https://developers.google.com/workspace/guides/mcp-elicitation"
+  },
+  {
+   "text": "Suppresses persistent Always allow choices and returns only ALLOW_ONCE and DENY_ONCE , requiring user confirmation on every matching call. (row 8e: Admins can turn \"always\" off)",
+   "source": "https://developers.google.com/workspace/guides/mcp-elicitation"
+  },
+  {
+   "text": "A user can't override an administrator or domain-level block. If an administrator policy blocks the action, the server rejects the call with AdminPolicyBlock without prompting the user. (row 9: Your yes can't beat a company block)",
+   "source": "https://developers.google.com/workspace/guides/mcp-elicitation"
+  },
+  {
+   "text": "If any layer denies or blocks the call, the action doesn't run. (row 9b: Strictest wins)",
+   "source": "https://developers.google.com/workspace/guides/mcp-elicitation"
+  },
+  {
+   "text": "These user review rules apply to external agents calling Google Workspace MCP tools and the Google Workspace command-line interface . They don't apply to standard Google Workspace REST APIs or partner integrations. (row 10: The old REST APIs aren't covered by these prompts)",
+   "source": "https://developers.google.com/workspace/guides/mcp-elicitation"
+  },
+  {
+   "text": "send_message Sends a new email message immediately from the user's Gmail account. Write /mcp/v1 only (row 11: Send only on the main endpoint)",
+   "source": "https://developers.google.com/workspace/guides/mcp-server-tools"
+  },
+  {
+   "text": "Respect security : Inherit the same permissions and data governance controls as the user. (row 12: Same permissions as the user)",
+   "source": "https://developers.google.com/workspace/guides/configure-mcp-servers"
+  },
+  {
+   "text": "Saved approvals expire after 90 days. (row 13: Saved approvals expire)",
+   "source": "https://developers.google.com/workspace/guides/configure-mcp-servers"
+  },
+  {
+   "text": "If a user already authorized your OAuth client without offline access, or if your MCP client lost its stored refresh token, subsequent sign-ins might not return a new refresh token. (row 14: A sign-in gives the agent its token (the \"key, given at sign-in\"))",
+   "source": "https://developers.google.com/workspace/guides/configure-mcp-servers"
+  },
+  {
+   "text": "Physical card transactions already commonly have what could be termed strong customer authentication in the EU ( Chip and PIN ), but this has not generally been true for Internet transactions across the EU prior to the implementation of the requirement (row S1: Before: online card payments mostly had no second check)",
+   "source": "https://en.wikipedia.org/wiki/Strong_customer_authentication"
+  },
+  {
+   "text": "The SCA requirement came into force on 14 September 2019. (row S1b: When the rule came)",
+   "source": "https://en.wikipedia.org/wiki/Strong_customer_authentication"
+  },
+  {
+   "text": "Applying 3D Secure typically adds an extra step after the checkout where the cardholder is prompted by their bank to provide additional information to complete a payment (e.g., a one-time code sent to their phone or fingerprint authentication through their mobile banking app). (row S2: Now: the bank asks you, often in its app)",
+   "source": "https://stripe.com/guides/strong-customer-authentication"
+  },
+  {
+   "text": "Transactions below €30 or £25 are considered “low value” and may be exempted from SCA. (row S3: Small payments may skip the step)",
+   "source": "https://stripe.com/guides/strong-customer-authentication"
+  },
+  {
+   "text": "Exemption Trusted beneficiary\" (in Stripe's table of exemptions) (row S3b: A trusted shop may skip it)",
+   "source": "https://stripe.com/guides/strong-customer-authentication"
+  }
+ ]
+}

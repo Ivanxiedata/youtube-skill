@@ -1,0 +1,23 @@
+{
+  "title": "Google Workspace MCP 2026: Sending Waits for You by Default",
+  "description": "Google Workspace MCP servers (generally available Nov 24, 2026), explained in 60 seconds with a bank card: at the servers, an AI agent's access to your Gmail is no longer your OK to send; by default, sending waits for your yes.\nGoogle says every AI agent call through the servers is checked against your organization's Workspace permissions, DLP rules and classification labels; drafting runs without asking, and sending waits until you pick Allow once or Don't allow, unless you or your admin chose to always allow it.\nGoogle's blog says AI agents must use the Workspace MCP servers or the Workspace CLI rather than existing REST APIs; technical enforcement begins February 1, 2027.\n\nGoogle's blog lists the generally available Workspace MCP servers as dedicated remote servers for Gmail, Google Drive, Docs, Sheets, Slides, Calendar, Chat, and Tasks; Google's developer docs add the People API. Google says every call is checked against your organization's Workspace permissions, DLP rules, and classification labels, and the servers inherit the same permissions as the user.\nThe defaults, from Google's developer docs: many self-scoped private actions that affect only the signed-in user, such as creating a Gmail draft, run without confirmation. Write actions that share data with an audience or modify shared resources, such as sending external emails, require user confirmation by default unless permitted by user or administrator policy. The user picks an approval option such as Allow once or Don't allow; saved \"always allow\" choices pre-approve matching future calls from the same agent, unless an administrator suppresses them. A user can't override an administrator or domain-level block.\nThe requirement and the date: Google's blog says that under its Workspace AI Tools Addendum, AI agents must use Workspace MCP servers or the Workspace CLI rather than existing REST APIs, and technical enforcement begins on February 1, 2027. Google's docs say these user review rules apply to external agents calling Workspace MCP tools and the Workspace command-line interface; they don't apply to standard Workspace REST APIs or partner integrations.\nWhere the bank-card story stops: it is our picture, not Google's. The EU rule on strong customer authentication (in force since 14 September 2019) covers online card payments, and many banks there ask for a code or a fingerprint before some payments; a bank decides by amount and risk, while Google decides by the kind of step (such as sending to others) and by the settings of your company and you. A card is about fraud by a stranger; here the agent is yours. \"Our example: 1 reply\" (a draft, then a send) is invented for the picture.\n\nSources:\n- Google Cloud blog, Chandu Thota and Brad Calder, \"Built for trust and control: Powering the next wave of AI agents across Google Workspace and Google Cloud\", November 24, 2026: https://cloud.google.com/blog/products/identity-security/deploying-agents-safely-in-your-enterprise\n- Google for Developers, \"Configure the Google Workspace MCP servers\": https://developers.google.com/workspace/guides/configure-mcp-servers\n- Google for Developers, \"Handle user approvals with form elicitation\": https://developers.google.com/workspace/guides/mcp-elicitation\n- Google for Developers, \"All Google Workspace MCP server tools\": https://developers.google.com/workspace/guides/mcp-server-tools\n- Google, \"Workspace AI Tools Addendum\", last modified November 24, 2026: https://workspace.google.com/terms/ai-tools/\n- Wikipedia, \"Strong customer authentication\": https://en.wikipedia.org/wiki/Strong_customer_authentication\n- Stripe, \"Strong Customer Authentication\" (guide): https://stripe.com/guides/strong-customer-authentication\n\nMusic: \"Blue Sky.mp3\" by Sergmusic is marked with CC0 1.0. To view the terms, visit https://creativecommons.org/publicdomain/zero/1.0/.\n\n#GoogleWorkspaceMCP #AIAgents #MCP",
+  "tags": [
+    "google workspace mcp",
+    "google workspace mcp servers",
+    "workspace mcp ai agents",
+    "google workspace mcp 2026",
+    "gmail mcp server",
+    "google mcp servers",
+    "ai agent gmail",
+    "ai agent approval",
+    "allow once",
+    "workspace cli",
+    "mcp explained",
+    "google workspace ai agents",
+    "ai agents explained",
+    "mcp servers explained",
+    "google workspace ai tools addendum"
+  ],
+  "category_id": "28",
+  "made_for_kids": false
+}
