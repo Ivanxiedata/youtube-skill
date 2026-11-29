@@ -169,6 +169,14 @@ Rules learned from earlier runs (the learn step adds to this list; each names it
 - Before `str.find` on a fetched page, collapse the stripped text to letters, digits and single spaces (icon glyphs sit between words), and search the quote collapsed the same way; a quote not found is re-quoted from the collapsed text, never as read on screen (L29, repeated).
 - Write the body beat by beat against a per-beat word budget that sums to about 120 (`wc -w` after each beat); claude-dreaming drafted the whole body three times (147, 134, 127) before 125 (L21, repeated).
 - A gate fix round ends with a grep of `lesson.md` for every word cut from `film/script.txt` that round (`git diff --word-diff` on the script lists them); fix every hit before the next student run, since the gate allows only 3 rounds (L74, repeated).
+- Before the body, write a per-beat word table in `beats.md` that sums to 120 and draft one beat at a time against it; never draft the whole body and cut (L21, repeated: 143, 136, 130 words in google-workspace-mcp-agents).
+- Right after the full voicing, read the beat-change gaps in `film/vo_lines.json`: `tts.py` leaves about 0.95 s, so set them to about 1.4 s before build 1; at 131 words there was no room and the fix rebuilt every cut (L94, L86, repeated).
+- Every safe-area and neighbour check is a printed measurement of each box at the push's end value and at every entrance frame against x 60-918, in the first round and in every fix round; never by eye (L22, repeated: a bank card at x 935, a robot entering past the left edge).
+- A gate fix adds only words quoted in `research.md`; a fact the gate asks for (a kind word, "given at sign-in") is quoted into `research.md` first, and the story's facts are copied from its quoted rows, never from memory (L26, repeated: 19 of 42 narrower).
+- Record in `beats.md` the hook score of the sentence as spoken (words, not digits: "one reply" scored 66, "1 reply" 73); when the kind word and the 20-word cap fight, cut a filler word, not the stakes word (L33, repeated).
+- Scripted replaces run longest target first, and each asserts its old text is found exactly once in the file as it is at that moment (L43, repeated).
+- The maker runs the sweep of Repeated `check: evaluate` lessons before its last build, not as its brief's last step; the handback lists each lesson checked (L80, repeated: skipped in google-workspace-mcp-agents, 5 judge must-fix followed).
+- `scripts/stills-9x16.py` reads the cuts from `film/film.json`: run the `tts.py` voicing and the `new_film.py` pass that writes it before the first stills; never hand-write `film.json` (L99).
 
 ## Environment
 - Tools are installed; never pip install. The venv is on `PATH`; `PLAYWRIGHT_BROWSERS_PATH`, `STICKMAN_VOICE_DIR` and `EARSHOT_HOME` are set.

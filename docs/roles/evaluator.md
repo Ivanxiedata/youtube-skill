@@ -22,6 +22,7 @@ Every row: result, evidence (the tool output or the quoted line), and the fix if
 4. The 3 searches in `package.md`: their words are in the title and the first two description lines. Should-fix otherwise.
    Must-fix (L37, repeated 2026-11-25): a search word (such as "vs") that is not in the title or description lines 1-2.
    Must-fix (L37, repeated 2026-11-27): a `package.md` note on where a search's words sit that misquotes the description ("price per token" where line 2 says "token prices"); re-read it after every claim fix.
+   Must-fix (L37, repeated 2026-11-29): a search word that a claim fix moved out of description lines 1-2 ("agents"); re-read the search table word by word after the last description edit.
 
 **Watch (`/yt-script`)**
 5. Hook, the 3-second test (lesson L16): from the first spoken sentence alone, could someone who doesn't know the tech say what this video gives them?
@@ -35,6 +36,7 @@ Every row: result, evidence (the tool output or the quoted line), and the fix if
    Must-fix (L46, repeated 2026-11-25): the first voice line runs past 8 s, or the turn sentence was cut for the word budget (cut words elsewhere, never the turn).
    Must-fix (L46, repeated 2026-11-26): line 1 in `film/vo_lines.json` over 8 s after gate or claim fixes added words to the hook; check the final take's length, not the draft's.
    Must-fix (L46, repeated 2026-11-27): line 1 over 20 spoken words (a gate's kind word such as "OpenAI's" added without a word dropped), whatever the draft timing said.
+   Must-fix (L46, repeated 2026-11-29): line 1 with spelled letters ("M C P") over 7.5 s in the final `vo_lines.json`; each letter counts as a spoken word toward the 20.
 9. Beats: one idea per beat, and something to look at on every beat (contact sheet, `beats.md`). Should-fix for a beat with nothing to look at.
    Must-fix (L1, repeated 2026-11-25): a shot over 5 s; split it with cuts (a mid-shot highlight is not a new shot). Should-fix when shots average over 3 s.
    Must-fix (L1, repeated 2026-11-27): a shot spanning a voice span of two clauses; check every shot's length in the final `vo_lines.json` timing, not `beats.md`'s plan.
@@ -59,6 +61,7 @@ Every row: result, evidence (the tool output or the quoted line), and the fix if
    Must-fix (L17, L26, repeated 2026-11-26, claude-sheets): a ruled-out phrase or analogy, by any stem ("answers only", "handed in", "hands in"), left anywhere but `claims.md` and `mistakes.md`: `research.md` ("Where the analogy stops" too), `brief.json`, `viewer.md`, `beats.md` (intro and cast list), `upload.json`; a source's list in any file not copied word for word from `research.md`'s quote.
    Must-fix (L17, L26, repeated 2026-11-27, claude-sheets-v2): a ruled-out phrase left by its stem without a suffix ("your math teacher" from "your math teacher's", "totals are formulas" from "they're formulas"), or a summary carried from an earlier episode (`research.md`'s "Our example", `brief.json` one_line) that states our example as a general fact or drops a card's condition ("If it shows"); `gate.md` lines quoting pre-claim wording need a note.
    Must-fix (L17, L26, repeated 2026-11-27, gpt-6-2-cost-per-task): grep each ruled-out phrase by its bare stems ("know", "door"), not by the phrase ("knows the route", "door sign"); any hit outside `claims.md`, `mistakes.md`, `evaluation.md` and noted `gate*.md` fails.
+   Must-fix (L17, L26, repeated 2026-11-29, google-workspace-mcp-agents): a single content word of a ruled-out phrase ("nobody", "click") left in `lesson.md` or `viewer.md`; grep each word of the phrase alone.
 13. Before -> after is stated plainly and shown side by side (diagram), and the body sells the outcome: before = the viewer's pain as a scene,
    now = the same scene with the new tech, then how, then why it helps them. Must-fix if the viewer can't say what is new or what it does for them;
    should-fix if the tech is explained before the viewer's pain is shown.
@@ -66,6 +69,7 @@ Every row: result, evidence (the tool output or the quoted line), and the fix if
    Must-fix (L34, repeated): in any shot, a meter's number counts something other than the unit its label names (a "YOUR WAITS" meter ticking on a test run).
    Must-fix (L34, repeated 2026-11-24): a meter's number that disagrees with what the shot draws (the route stops at 4, the meter shows 10), or a meter fix that hides the shot's point (a stall shown only by a tag, not on the picture).
    Must-fix (L34, repeated 2026-11-26): a meter that changes before or after the thing it counts changes in the picture (boxes empty while the totals still have no fx tag; the tick before the last tag lands); check the stills at each counted item's first frame.
+   Must-fix (L34, repeated 2026-11-29): a status chip that keeps its old state after the action it describes happens ("WAITS FOR YOUR YES" after the send is approved); check the stills right after each action.
    Must-fix (L38, L26, repeated 2026-11-27): a WHAT WE LEARNED mini panel that recalls a meter without the labels, test and base the recalled shot gives it (a bare "under a third" bar reads as the viewer's own saving).
 
 **Learn**
@@ -83,8 +87,10 @@ Every row: result, evidence (the tool output or the quoted line), and the fix if
    Must-fix (L47, repeated 2026-11-25): `earshot timeline` not re-run after a `MUSIC_DB` change; a cut in the last 200 ms of a pause needs a louder brush.
    Must-fix (L47, repeated 2026-11-27): a cut moved by arithmetic after a re-voice instead of placed on a measured pause or onset (more than 100 ms from one).
    Must-fix (L47, repeated 2026-11-27, gpt-6-2-cost-per-task): a cut within 150 ms of a voice-line start with the light brush; check `earshot timeline` on every cut near a line start.
+   Must-fix (L47, repeated 2026-11-29): a cut under 200 ms before any voice line, the closing "Subscribe" line too, with the light brush.
 19. The stickman audit in the build log ends `ISSUES 0`; duration at most 60 s. Must-fix otherwise.
    Must-fix (L21, repeated): `film/vo_lines.json` or the voice runs past 60.0 s, or `script.md` is over about 125 words, or any line of `film/script.txt` is spoken faster than 3.2 words a second (measured in `vo_lines.json`; L94).
+   Must-fix (L94, repeated 2026-11-29): a pause at a beat change under about 1.3 s in `film/vo_lines.json` (tts.py's default beat gap is about 0.95 s), or over 125 spoken words, which leaves no seconds for the holds.
    Must-fix (L73, repeated 2026-11-27): any voice line whose last 50 ms in `vo.wav` is louder than -28 dB (a stray tail), even if the maker logged the measurement.
    Must-fix (L52, L22, repeated 2026-11-27): a hand or held prop drawn before its arm is raised (a hand on the desk front at a shot's first frame); check every figure shot's first-frame still.
 20. Format: `ffprobe video.mp4` is 1080x1920; every word and key drawing inside the safe area (`docs/brand.md`); `upload.json` has no chapters. Must-fix otherwise.
