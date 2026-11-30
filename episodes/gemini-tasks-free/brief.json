@@ -1,0 +1,148 @@
+{
+ "slug": "gemini-tasks-free",
+ "tech": {
+  "id": "tasks-in-gemini",
+  "name": "Tasks in Gemini (Google; the Gemini app's Chat/Task toggle set to Task)",
+  "released": "2026-11-17",
+  "status": "Rolling out free of charge in the U.S., Japan, Korea, Canada, Australia and India from 2026-11-17; texting, forwarding emails and the Google Pay checkout in the U.S. only",
+  "one_line": "Flip the Gemini app's toggle from Chat to Task and Gemini does the steps of a task itself (compare, get the checkout ready, with the Google Pay checkout in the U.S. only for now; call a business, not in every U.S. state; book); Google says it is designed to pause and check with you before critical steps, such as asking for your confirmation or pre-approval before clicking Buy, and routine stuff you already trust can be set to Always allow."
+ },
+ "predecessor": {
+  "id": "gemini-chat",
+  "name": "Gemini in Chat: Google's words for Gemini before Tasks, an assistant that simply answers your questions, so you do the steps; Tasks itself (started as Gemini Spark, a beta for Google AI Ultra subscribers in the U.S.) was only for paid subscribers."
+ },
+ "claims": [
+  {
+   "text": "Starting now, this update is rolling out free of charge for hundreds of millions of people across the U.S., Japan, Korea, Canada, Australia, and India, using our new Gemini 4 Hydrogen model. (row 1: Free, six countries, rolling out)",
+   "source": "https://blog.google/innovation-and-ai/products/gemini-app/tasks-in-gemini-free-new-features/"
+  },
+  {
+   "text": "Starting now, Tasks in Gemini is rolling out free of charge for hundreds of millions of users in the US, India, Canada, Australia, Japan, and Korea, running on our new Hydrogen 4 model. (row 1b: Same, in the release notes)",
+   "source": "https://gemini.google/release-notes/"
+  },
+  {
+   "text": "Put Gemini to work for you Nov 17, 2026 (row 2: The date)",
+   "source": "https://blog.google/innovation-and-ai/products/gemini-app/tasks-in-gemini-free-new-features/"
+  },
+  {
+   "text": "Open Gemini, flip the home-screen toggle from Chat to Task, and tell Gemini what you need done. (row 3: The switch: Chat to Task)",
+   "source": "https://blog.google/innovation-and-ai/products/gemini-app/tasks-in-gemini-free-new-features/"
+  },
+  {
+   "text": "Tasks in Gemini handle the execution from start to finish and notify you the moment your results are ready. (row 4: It does the steps, start to finish)",
+   "source": "https://gemini.google/release-notes/"
+  },
+  {
+   "text": "Gemini quickly compared chargers thanks to Google’s Shopping Graph, asked me follow-up questions about the wattage and color, and then helped me check out using the new Google Pay integration. (row 5: The charger: it compared, asked, and helped check out (Google's example; ours copies its steps))",
+   "source": "https://blog.google/innovation-and-ai/products/gemini-app/tasks-in-gemini-free-new-features/"
+  },
+  {
+   "text": "In the background, Gemini called both dealerships at once, sat through the hold music for me, booked an appointment at the shop that accepts appointments vs. walk-ins only, and put Friday's appointment on my calendar without me having to check it. (row 6: It made calls and booked (Google's example))",
+   "source": "https://blog.google/innovation-and-ai/products/gemini-app/tasks-in-gemini-free-new-features/"
+  },
+  {
+   "text": "As Gemini works on a task, you can jump in to give it more instructions at any point, and it’s also designed to pause and check with you before critical steps. For example, Gemini is designed to ask for your confirmation or pre-approval before clicking \"Buy,\" and will ask clarifying questions if an instruction is ambiguous. (row 7: Designed to pause before critical steps; asks before \"Buy\")",
+   "source": "https://blog.google/innovation-and-ai/products/gemini-app/tasks-in-gemini-free-new-features/"
+  },
+  {
+   "text": "For routine stuff you already trust, like adding those Cheerios to your grocery cart, you can set that to “Always allow” so it doesn’t pester you. (row 7b: \"Always allow\" for routine stuff you already trust)",
+   "source": "https://blog.google/innovation-and-ai/products/gemini-app/tasks-in-gemini-free-new-features/"
+  },
+  {
+   "text": "Nothing is purchased without your go-ahead: once you give your explicit 1-tap and device approval, Gemini finishes checkout with Google Pay so your actual card number stays separated from the merchant (row 8: Nothing bought without your go-ahead (Google Pay checkout, U.S.))",
+   "source": "https://gemini.google/release-notes/"
+  },
+  {
+   "text": "Rolling out in English on web, Android, and iOS for users in the U.S. (18+ with personal Google accounts). (row 8a: Where the Google Pay checkout is)",
+   "source": "https://gemini.google/release-notes/"
+  },
+  {
+   "text": "You can also set a hard spending cap upfront, and Gemini is designed to stay within your budget. (row 8b: A spending cap)",
+   "source": "https://blog.google/innovation-and-ai/products/gemini-app/tasks-in-gemini-free-new-features/"
+  },
+  {
+   "text": "Gemini works under your direction and always pauses for your 1-tap confirmation before taking major actions like sending or booking. (row 9: Pauses before sending or booking (texting entry, U.S.))",
+   "source": "https://gemini.google/release-notes/"
+  },
+  {
+   "text": "If your plans change while Gemini is working, simply reply to the text to steer the task mid-run without starting over. (row 9a: Steering by text, mid-run (U.S.))",
+   "source": "https://gemini.google/release-notes/"
+  },
+  {
+   "text": "Rolling out in English for users in the U.S. (18+ with personal Google account, a verified U.S. phone number and an eligible carrier). (row 9b: Texting is U.S. only)",
+   "source": "https://gemini.google/release-notes/"
+  },
+  {
+   "text": "You can now email Gemini at gemini@google.com to kick off Tasks in Gemini straight from your inbox. (row 9c: Forwarding an email (U.S.))",
+   "source": "https://gemini.google/release-notes/"
+  },
+  {
+   "text": "Starting in the U.S., you can also forward emails to gemini@google.com or text Gemini by following these instructions (row 9d: Forwarding and texting start in the U.S.)",
+   "source": "https://blog.google/innovation-and-ai/products/gemini-app/tasks-in-gemini-free-new-features/"
+  },
+  {
+   "text": "By bringing Tasks in Gemini to more people at no cost, we are transforming Gemini from an assistant that simply answers your questions into one that proactively takes action—freeing you up to focus on the work that matters most. (row 10: Before: an assistant that answers)",
+   "source": "https://gemini.google/release-notes/"
+  },
+  {
+   "text": "Google is turning Tasks in Gemini from a feature that was only for paid subscribers into something that’s free, while also expanding Tasks to let Gemini act as a more independent assistant. (row 11: Before: paid subscribers only)",
+   "source": "https://www.androidauthority.com/google-gemini-tasks-update-3736266/"
+  },
+  {
+   "text": "Gemini Spark is rolling out today to trusted testers and in Beta to Google AI Ultra subscribers aged 18 and over in the United States in the coming weeks. (row 12: The paid start (as Gemini Spark))",
+   "source": "https://gemini.google/release-notes/"
+  },
+  {
+   "text": "Gemini Tasks started life as Gemini Spark back in May and got a name change just last month. (row 12b: Spark became Tasks)",
+   "source": "https://www.androidauthority.com/google-gemini-tasks-update-3736266/"
+  },
+  {
+   "text": "When you assign Gemini a task, it uses Google Cloud’s Agent Compute Engine to work in a hardware-isolated virtual machine that’s dedicated to your account and never shared with other users. (row 13: Its own isolated cloud computer)",
+   "source": "https://blog.google/innovation-and-ai/products/gemini-app/tasks-in-gemini-free-new-features/"
+  },
+  {
+   "text": "While we’ve tested tasks extensively to minimize mistakes, we haven't eliminated all of them. (row 14: Mistakes still happen)",
+   "source": "https://blog.google/innovation-and-ai/products/gemini-app/tasks-in-gemini-free-new-features/"
+  },
+  {
+   "text": "On some sites, Gemini can make it most of the way through and then hand the screen back to you to click the final button. (row 14b: Some sites hand the last click back)",
+   "source": "https://blog.google/innovation-and-ai/products/gemini-app/tasks-in-gemini-free-new-features/"
+  },
+  {
+   "text": "Calling through Gemini is not currently available in Indiana, Louisiana, Minnesota, Montana, and Nebraska. (row 15: Calls: not in every state)",
+   "source": "https://blog.google/innovation-and-ai/products/gemini-app/tasks-in-gemini-free-new-features/"
+  },
+  {
+   "text": "Gemini starts every call by disclosing that it’s an AI assistant from Google calling on a recorded line on your behalf, stating your name. (row 15b: Calls disclose an AI)",
+   "source": "https://support.google.com/gemini/answer/18336420"
+  },
+  {
+   "text": "Complete financial transactions: Gemini cannot make payments, complete financial transactions, or share sensitive financial information (like credit card numbers) over the phone. (row 15c: No payments over the phone)",
+   "source": "https://support.google.com/gemini/answer/18336420"
+  },
+  {
+   "text": "The manuals are aimed at beginner and advanced DIY consumers rather than professional mechanics. (row S1: Before: a manual gives you the steps; you do them)",
+   "source": "https://en.wikipedia.org/wiki/Haynes_Manuals"
+  },
+  {
+   "text": "Each section has step-by-step instructions with diagrams and photographs of an actual strip-down or rebuild. (row S1b: Step by step)",
+   "source": "https://en.wikipedia.org/wiki/Haynes_Manuals"
+  },
+  {
+   "text": "No work will be done until you receive an estimate and authorize the repairs by signing a written estimate or work order. (row S2: Now: the garage does the work you authorized)",
+   "source": "https://sanmateo.courts.ca.gov/self-help/small-claims-self-help/small-claims-automotive-repair-rights"
+  },
+  {
+   "text": "If the technician later determines that the work will cost more than estimated, the additional work may not be done without your consent. Someone from the shop must contact you, describe the additional work and associated costs, and get your permission to proceed. (row S3: It must contact you before going past its estimate)",
+   "source": "https://sanmateo.courts.ca.gov/self-help/small-claims-self-help/small-claims-automotive-repair-rights"
+  },
+  {
+   "text": "If you give verbal authorization over the telephone (for instance, by saying \"O.K., go ahead.\"), the shop may proceed with the work (row S3b: Your \"O.K., go ahead\")",
+   "source": "https://sanmateo.courts.ca.gov/self-help/small-claims-self-help/small-claims-automotive-repair-rights"
+  },
+  {
+   "text": "Superior Court of California\" (the page's court) and \"Small Claims - Automotive Repair - Rights\" (its title) (row S4: The page is California's rules (a California court))",
+   "source": "https://sanmateo.courts.ca.gov/self-help/small-claims-self-help/small-claims-automotive-repair-rights"
+  }
+ ]
+}

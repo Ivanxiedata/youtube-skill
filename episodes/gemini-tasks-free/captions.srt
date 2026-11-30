@@ -1,0 +1,103 @@
+1
+00:00:00,300 --> 00:00:01,560
+Tasks in Gemini,
+
+2
+00:00:01,770 --> 00:00:02,990
+Google's AI app,
+
+3
+00:00:03,380 --> 00:00:04,180
+does the steps,
+
+4
+00:00:04,550 --> 00:00:06,822
+built to stop for your yes before paying.
+
+5
+00:00:07,322 --> 00:00:08,250
+Once paid-only,
+
+6
+00:00:08,630 --> 00:00:10,895
+it's rolling out free in six countries.
+
+7
+00:00:11,196 --> 00:00:13,131
+Here's how, with a car repair.
+
+8
+00:00:14,531 --> 00:00:16,270
+A repair manual lists steps;
+
+9
+00:00:16,530 --> 00:00:17,112
+you do them.
+
+10
+00:00:17,612 --> 00:00:18,780
+Chat is that manual:
+
+11
+00:00:19,300 --> 00:00:19,940
+for our example charger,
+
+12
+00:00:20,000 --> 00:00:22,365
+you compare, check out, pay.
+
+13
+00:00:23,765 --> 00:00:25,790
+A California garage does the work,
+
+14
+00:00:26,340 --> 00:00:29,002
+but must contact you before extra costs.
+
+15
+00:00:29,502 --> 00:00:30,360
+Flip to Task:
+
+16
+00:00:30,700 --> 00:00:32,739
+it compares, gets the checkout ready.
+
+17
+00:00:33,239 --> 00:00:34,640
+You'd think it decides to pay;
+
+18
+00:00:35,220 --> 00:00:36,820
+Google says it's built to stop
+
+19
+00:00:36,890 --> 00:00:38,857
+for your yes, or pre-approval.
+
+20
+00:00:40,257 --> 00:00:41,070
+So, what we learned:
+
+21
+00:00:41,710 --> 00:00:44,570
+Chat's the manual, our charger's three steps yours;
+
+22
+00:00:44,970 --> 00:00:46,100
+Task's the garage,
+
+23
+00:00:46,280 --> 00:00:49,121
+built for one yes before paying, Google says.
+
+24
+00:00:50,521 --> 00:00:51,330
+Want more?
+
+25
+00:00:51,630 --> 00:00:51,880
+Subscribe,
+
+26
+00:00:51,940 --> 00:00:54,531
+and comment what we should explain next.
