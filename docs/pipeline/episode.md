@@ -177,6 +177,14 @@ Rules learned from earlier runs (the learn step adds to this list; each names it
 - Scripted replaces run longest target first, and each asserts its old text is found exactly once in the file as it is at that moment (L43, repeated).
 - The maker runs the sweep of Repeated `check: evaluate` lessons before its last build, not as its brief's last step; the handback lists each lesson checked (L80, repeated: skipped in google-workspace-mcp-agents, 5 judge must-fix followed).
 - `scripts/stills-9x16.py` reads the cuts from `film/film.json`: run the `tts.py` voicing and the `new_film.py` pass that writes it before the first stills; never hand-write `film.json` (L99).
+- Story sources (an agency, a court, a state board) are found by search and their URL copied from the result, never built from the agency's name (L51, repeated: two guessed pages 404'd in gemini-tasks-free).
+- Write no hook draft until it has all four scorer groups and is 20 spoken words or fewer; after the gate and claim fixes, re-score line 1 as spoken before the full voicing (L33, repeated: 54 WEAK in gemini-tasks-free).
+- The per-beat word table in `beats.md` comes before the first body word; a body drafted whole is thrown away, not cut (L21, repeated: 157, 136, 126 words in gemini-tasks-free).
+- Every word a gate fix adds (a kind word such as "errand", a toggle side called "mode", a paraphrase such as "must call") is found in `research.md`'s quotes before it goes in; the story's quoted rule keeps its verb ("contact", not "call"), and every chip stating the maker's design keeps "designed to"/"built to" (L26, repeated: 8 narrower in gemini-tasks-free).
+- Before build 1, print every hand target's distance from its shoulder for every shot with a held prop or a thought bubble; the draw-time reach warnings miss shots not yet sampled (L52, repeated: ISSUES 168 in gemini-tasks-free).
+- Set the beat gaps from the unshifted `film/vo_lines.json` in one pass, then print every gap and assert each is about 1.4 s before `slow-lines.py`; never compare a shifted end with an unshifted start (L94, repeated: gaps of 1.85-4.55 s in gemini-tasks-free).
+- Chip and card text start from `measureText` of the rendered face; Impact falls back to a wider face here, so measure, never estimate (L22, repeated: "COMPAREOU" in gemini-tasks-free).
+- The make and finish budget stays 20 min: the reach check, the beat-gap check and the `MUSIC_DB` setting happen before build 1, not as fix rounds (L86, repeated: 26.3 of 72.3 min in gemini-tasks-free).
 
 ## Environment
 - Tools are installed; never pip install. The venv is on `PATH`; `PLAYWRIGHT_BROWSERS_PATH`, `STICKMAN_VOICE_DIR` and `EARSHOT_HOME` are set.

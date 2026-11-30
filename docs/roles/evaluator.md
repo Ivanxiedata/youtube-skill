@@ -37,11 +37,13 @@ Every row: result, evidence (the tool output or the quoted line), and the fix if
    Must-fix (L46, repeated 2026-11-26): line 1 in `film/vo_lines.json` over 8 s after gate or claim fixes added words to the hook; check the final take's length, not the draft's.
    Must-fix (L46, repeated 2026-11-27): line 1 over 20 spoken words (a gate's kind word such as "OpenAI's" added without a word dropped), whatever the draft timing said.
    Must-fix (L46, repeated 2026-11-29): line 1 with spelled letters ("M C P") over 7.5 s in the final `vo_lines.json`; each letter counts as a spoken word toward the 20.
+   Must-fix (L46, repeated 2026-11-30): the turn sentence starting after 10.5 s in the final `vo_lines.json` because a news line (a price change, a country list) sits between the hook and the turn; the news goes after the turn.
 9. Beats: one idea per beat, and something to look at on every beat (contact sheet, `beats.md`). Should-fix for a beat with nothing to look at.
    Must-fix (L1, repeated 2026-11-25): a shot over 5 s; split it with cuts (a mid-shot highlight is not a new shot). Should-fix when shots average over 3 s.
    Must-fix (L1, repeated 2026-11-27): a shot spanning a voice span of two clauses; check every shot's length in the final `vo_lines.json` timing, not `beats.md`'s plan.
    Must-fix (L44, repeated 2026-11-24): a figure or multi-part prop that fades with `globalAlpha`, alone or inside an easing panel, so limbs or clothes show through each other.
    Must-fix (L44, repeated 2026-11-25): a panel-entrance helper (such as `withIn()`) that eases alpha on a panel holding a figure; check every figure shot's mid-entrance still.
+   Must-fix (L44, repeated 2026-11-30): a figure inside a thought bubble, inset or panel that fades with its container; check every bubble's mid-entrance still.
 10. Payoff: the thing the hook promised is delivered, out loud. Must-fix if missing.
 11. Close (lesson L32): a "So, what we learned:" conclusion restating the before -> after on the counted example, then the ask to subscribe and comment what to explain next. Must-fix if there is no conclusion or no ask.
 
@@ -62,6 +64,7 @@ Every row: result, evidence (the tool output or the quoted line), and the fix if
    Must-fix (L17, L26, repeated 2026-11-27, claude-sheets-v2): a ruled-out phrase left by its stem without a suffix ("your math teacher" from "your math teacher's", "totals are formulas" from "they're formulas"), or a summary carried from an earlier episode (`research.md`'s "Our example", `brief.json` one_line) that states our example as a general fact or drops a card's condition ("If it shows"); `gate.md` lines quoting pre-claim wording need a note.
    Must-fix (L17, L26, repeated 2026-11-27, gpt-6-2-cost-per-task): grep each ruled-out phrase by its bare stems ("know", "door"), not by the phrase ("knows the route", "door sign"); any hit outside `claims.md`, `mistakes.md`, `evaluation.md` and noted `gate*.md` fails.
    Must-fix (L17, L26, repeated 2026-11-29, google-workspace-mcp-agents): a single content word of a ruled-out phrase ("nobody", "click") left in `lesson.md` or `viewer.md`; grep each word of the phrase alone.
+   Must-fix (L17, L26, repeated 2026-11-30, gemini-tasks-free): a support file (`research.md` "Our example", `brief.json` one_line, `package.md`'s title tables, `beats.md`, `lesson.md`) that keeps a ruled-out word without a note, or drops any condition a claim fix or judge fix names ("U.S. only for now"); a fix is met only when each named condition string is found in every file that states the claim, and every rejected-title row with a ruled-out word carries a note.
 13. Before -> after is stated plainly and shown side by side (diagram), and the body sells the outcome: before = the viewer's pain as a scene,
    now = the same scene with the new tech, then how, then why it helps them. Must-fix if the viewer can't say what is new or what it does for them;
    should-fix if the tech is explained before the viewer's pain is shown.
@@ -99,6 +102,7 @@ Every row: result, evidence (the tool output or the quoted line), and the fix if
    Must-fix (L48, repeated 2026-11-26): text that scales in from under 1.0 (a `panel(...,.8)` or `lab()` entrance easing the text); only the frame or card behind the text may scale.
    Must-fix (L83): the `upload.json` description over 5000 bytes (`len(description.encode())`); re-check after every edit, aim under 4900.
    Must-fix (L88): a prop, costume or label in red `#E4493F` other than the promise sticker and the Subscribe button.
+   Must-fix (L88, repeated 2026-11-30): a red-ish prop colour not in `docs/brand.md`'s palette (a tail light in `#C94F4F`); every colour in `film.js` is a palette value.
 
 ## Output
 `episodes/<slug>/evaluation.md`: the first line `ready to publish` or `not ready: N must-fix`, then Must fix, Should fix, Passed, Not evaluated.
