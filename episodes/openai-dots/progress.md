@@ -1,7 +1,7 @@
 # openai-dots progress
 
 ## Status
-steps 1-6 done: evaluation.md says ready to publish (0 must-fix, 3 should-fix; should-fix 1 fixed in the description); owner review next
+published https://youtu.be/0twxzY4Q0PE (2026-12-01, as a 9:16 title-band Short)
 
 ## Next
 1. Owner (step 7): watch and listen to `video.mp4`; pronunciation of "twenty-four seven", "OpenAI", "DevDay" is for the owner's ears (earshot does not transcribe).
@@ -35,3 +35,4 @@ none
 - 2026-11-22 daily run: steps 1-3: research.md, brief.json, package.md, beats.md (hook 100, 26 shots), script.md, film/script.txt (voice draft 58.36 s).
 - 2026-11-22 daily run: steps 4-5: film.js (26 shots), voice 58.36 s, audit ISSUES 0, video.mp4 60.000 s, -17.0 LUFS / -3.5 dBTP, 72% of cuts with a sound within 1 frame, thumbnail, captions.srt, chapters, upload.json, music.json; step 6 (judge) next.
 - 2026-11-22 daily run: step 6: evaluation.md (ready to publish, 0 must-fix, 3 should-fix); should-fix 1 fixed in research.md and upload.json; owner review next.
+- 2026-12-01 publish-backlog: published https://youtu.be/0twxzY4Q0PE, as a 9:16 title-band Short (short/); the film was rebuilt (no copy survived): same film.js, Kokoro re-voice padded to the original line starts, audit ISSUES 0.
