@@ -1,0 +1,116 @@
+{
+ "slug": "claude-data-certified-queries",
+ "tech": {
+  "id": "claude-data-certified-queries",
+  "name": "Certified queries in Claude Data (Anthropic)",
+  "released": "2026-11-10",
+  "status": "Beta (Claude Data itself generally available since 2026-11-10, on Pro, Max, Ultra, Team and Enterprise plans; certified queries on by default on Team, off by default on Enterprise)",
+  "one_line": "In Claude Data, certified queries are the official queries your data team has approved; Claude can reuse them when it builds new dashboards, charts built on them carry a certified badge, and you click a number to check it. Without one, Claude writes a query for each chart itself."
+ },
+ "predecessor": {
+  "id": "claude-dashboards-beta",
+  "name": "Claude Dashboards (beta from 2026-10-08): Claude wrote a query for each chart and showed it on click; there were no certified queries, so nothing marked which query the data team stands behind, and Anthropic says certification exists so you don't end up with dashboards with conflicting data."
+ },
+ "claims": [
+  {
+   "text": "Today we’re launching Claude Whiteboards and Claude Sheets in beta, and Claude Dashboards (opens in new tab) becomes generally available as Claude Data. (row 1: Claude Data, the renamed Claude Dashboards, generally available Nov 10, 2026)",
+   "source": "https://claude.com/blog/sheets-whiteboards-data"
+  },
+  {
+   "text": "Claude Data adds data stories, certified queries, and live sharing. These are available on all paid plans. (row 2: Certified queries are part of Claude Data; paid plans)",
+   "source": "https://claude.com/blog/sheets-whiteboards-data"
+  },
+  {
+   "text": "Certified queries and live sharing are in beta. (row 3: Certified queries are in beta)",
+   "source": "https://claude.com/blog/sheets-whiteboards-data"
+  },
+  {
+   "text": "Claude Data is available on Pro, Max, Ultra, Team, and Enterprise plans. Certified queries and live sharing are in beta. On Team plans, Claude Data and both beta features are on by default. On Enterprise plans, Claude Data turns on by default on November 20, 2026, unless an owner has already saved a setting, and both beta features are off by default. (row 3b: Which plans; defaults)",
+   "source": "https://support.claude.com/en/articles/17454700-get-started-with-claude-data"
+  },
+  {
+   "text": "Claude writes a query for the data each chart needs and runs it against your data source. Each chart shows its query, so you can see exactly what it’s counting, along with when its data was last refreshed. (row 4: Without a certified query: Claude writes each chart's query; the query says what it counts)",
+   "source": "https://support.claude.com/en/articles/17454700-get-started-with-claude-data"
+  },
+  {
+   "text": "Certified queries are the official queries your data team has approved. Claude can reuse them when it builds new dashboards. Charts built on certified queries carry a badge. To check a number, click it or open the data sidebar. (row 5: Certified queries: the data team's official ones; Claude can reuse them; a badge; click to check)",
+   "source": "https://support.claude.com/en/articles/17454700-get-started-with-claude-data"
+  },
+  {
+   "text": "Create certified definitions of metrics. Your data team can certify the queries everyone should use, so you don’t end up building or working on dashboards with conflicting data. Charts built on these metrics carry a \"certified\" badge showing they’re certified. (row 6: The pain they prevent, in Anthropic's words)",
+   "source": "https://claude.com/blog/sheets-whiteboards-data"
+  },
+  {
+   "text": "Your data team can certify queries in directly Claude, or use the definitions it already has in dbt, Looker, or Cube (via existing MCP connectors). Anyone with write access to a Data artifact can certify. (row 7: Who can certify)",
+   "source": "https://support.claude.com/en/articles/17454700-get-started-with-claude-data"
+  },
+  {
+   "text": "The query shows as certified after a check finishes. (row 7b: A check runs first)",
+   "source": "https://support.claude.com/en/articles/17454700-get-started-with-claude-data"
+  },
+  {
+   "text": "If you don’t, you can still save your changes, but your version won’t have the certified badge. (row 7c: No permission, no badge)",
+   "source": "https://support.claude.com/en/articles/17454700-get-started-with-claude-data"
+  },
+  {
+   "text": "To remove a certification yourself, turn off \"Certify query\" and click \"Save.\" Dashboards that use that query lose their certified badge. (row 7d: Removing a certification removes the badges)",
+   "source": "https://support.claude.com/en/articles/17454700-get-started-with-claude-data"
+  },
+  {
+   "text": "Claude Data needs a data connector, such as a warehouse or CRM. (row 8: Needs a data connector)",
+   "source": "https://claude.com/blog/sheets-whiteboards-data"
+  },
+  {
+   "text": "Check the query: Open a chart’s query to see how Claude got the number. If it isn’t counting what you meant, tell Claude what to change. (row 9: You can check and correct any query)",
+   "source": "https://support.claude.com/en/articles/17454700-get-started-with-claude-data"
+  },
+  {
+   "text": "Claude Dashboards connects to a data platform like BigQuery, Databricks or Snowflake, or a CRM tool like Salesforce, and is in beta on paid plans. (row 10: Before: Claude Dashboards, beta from October 2026)",
+   "source": "https://claude.com/resources/articles/dashboards-and-motion"
+  },
+  {
+   "text": "Claude Dashboards (opens in new tab) launched in beta in October, enabling teams to ask quick questions of their company’s data in tools like Amazon Redshift, BigQuery, and ClickHouse. (row 10b: The before's date)",
+   "source": "https://claude.com/blog/sheets-whiteboards-data"
+  },
+  {
+   "text": "Click any number to see the query behind it, or ask Claude to explain it. (row 11: Before, you could already see a number's query (but no certified ones existed))",
+   "source": "https://claude.com/resources/articles/dashboards-and-motion"
+  },
+  {
+   "text": "Claude Data was previously called Claude Dashboards, and dashboards you’ve already made keep working. (row 12: The old dashboards keep working)",
+   "source": "https://support.claude.com/en/articles/17454700-get-started-with-claude-data"
+  },
+  {
+   "text": "It has been estimated that, on the eve of the Revolution in 1789, the eight hundred or so units of measure in use in France had up to a quarter of a million different definitions because the quantity associated with each unit could differ from town to town, and even from trade to trade. (row S1: Before: a unit could differ from town to town)",
+   "source": "https://en.wikipedia.org/wiki/History_of_the_metric_system"
+  },
+  {
+   "text": "many traders chose to use their own measuring devices, giving scope for fraud and hindering commerce and industry. (row S2: Traders used their own measuring devices)",
+   "source": "https://en.wikipedia.org/wiki/History_of_the_metric_system"
+  },
+  {
+   "text": "For example, an ell, a measure of cloth, generally equalled the width of local looms (row S2b: A local example)",
+   "source": "https://www.bbc.com/travel/story/20180923-how-france-created-the-metric-system"
+  },
+  {
+   "text": "The first practical realisation of the metric system came in 1799, during the French Revolution , after the existing system of measures had become impractical for trade, and was replaced by a decimal system based on the kilogram and the metre . (row S3: Then: one official metre)",
+   "source": "https://en.wikipedia.org/wiki/History_of_the_metric_system"
+  },
+  {
+   "text": "But this shelf is one of the last remaining ‘ mètre étalons’ (standard metre bars) that were placed all over the city more than 200 years ago in an attempt to introduce a new, universal system of measurement. (row S4: Marble metres placed all over Paris)",
+   "source": "https://www.bbc.com/travel/story/20180923-how-france-created-the-metric-system"
+  },
+  {
+   "text": "On the facade of the Ministry of Justice in Paris, just below a ground-floor window, is a marble shelf engraved with a horizontal line and the word ‘MÈTRE’. (row S4b: What one looks like)",
+   "source": "https://www.bbc.com/travel/story/20180923-how-france-created-the-metric-system"
+  },
+  {
+   "text": "Afin de faciliter l'adoption du mètre, 16 mètres en marbre furent placés à différents endroits de Paris [ 10 ] et deux sont encore visibles à ce jour, place Vendôme et rue de Vaugirard (row S4c: Why, and how many (French))",
+   "source": "https://fr.wikipedia.org/wiki/M%C3%A8tre_%C3%A9talon"
+  },
+  {
+   "text": "In December of that year, the metric system based on them became by law the sole system of weights and measures in France from 1801 until 1812. Despite the law, the populace continued to use the old measures. (row S5: People kept the old measures for years)",
+   "source": "https://en.wikipedia.org/wiki/History_of_the_metric_system"
+  }
+ ]
+}

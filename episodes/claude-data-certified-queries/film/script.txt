@@ -1,0 +1,16 @@
+Claude Data, Anthropic's A I dashboards, has certified queries: you risk two revenue numbers, but which is your data team's?
+Here's how, with the meter.
+
+Before, units could differ town to town.
+
+Same metric, same number? Without a certified query, Claude writes each chart's own query: code saying what it counts.
+So our example's two revenue charts disagree.
+
+Then France set one official meter, with marble copies around Paris to help people adopt it.
+
+Now, in beta, your data team certifies the official query; Claude can reuse it.
+Only charts built on it carry a badge.
+
+So, what we learned: like the marble copies, the badge marks revenue charts built on your data team's query.
+
+Want more? Subscribe, and comment what we should explain next.
