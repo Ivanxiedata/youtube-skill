@@ -1,7 +1,7 @@
 # claude-meetings progress
 
 ## Status
-steps 1-6 done: evaluation.md says ready to publish (0 must-fix, 3 should-fix); owner review next
+published https://youtu.be/5QZ2xp2ISU0 (2026-12-01, as a 9:16 title-band Short)
 
 ## Next
 1. Owner (step 7): watch and listen; pronunciation of "Claude" and "Meetings" is for the owner's ears (earshot does not transcribe). Then `yt upload` (dry run first, then `--confirm`).
@@ -31,3 +31,4 @@ none
 - 2026-11-23 daily run: steps 1-3b: research.md, brief.json, package.md, beats.md (hook 73, 31 shots), script.md, film/script.txt, claims.md (9 narrower fixed before voicing).
 - 2026-11-23 daily run: steps 4-5: film.js (31 shots), voice 57.85 s, audit ISSUES 0 after one fix round (17 issues: 15 pops, 2 still windows), video.mp4 60.000 s -17.0 LUFS / -3.8 dBTP, music gap 16.0 dB, 56% of cuts with a sound within 1 frame, thumbnail.png, captions.srt (27 cues), 5 chapters, upload.json; step 6 (judge) next.
 - 2026-11-23 daily run: step 6: judge says ready to publish (0 must-fix, 3 should-fix); claims.md annotated, chapter 1 retitled; owner review next.
+- 2026-12-01 publish-backlog: published https://youtu.be/5QZ2xp2ISU0, as a 9:16 title-band Short (short/) of the 16:9 film from the GitHub artifact.

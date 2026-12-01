@@ -1,7 +1,7 @@
 # claude-fable-mythos progress
 
 ## Status
-ready to publish (re-judge 2026-11-25, 0 must-fix, 3 should-fix left for the owner)
+published https://youtu.be/tpNDbSwgEJ8 (2026-12-01, uploaded by hand from the Drive copy)
 
 ## Next
 1. If `evaluation.md` says `ready to publish`: owner watches `video.mp4` and listens (pronunciation of "Mythos", "Opus" is for the owner's ears), then `yt upload episodes/claude-fable-mythos` (dry run, then `--confirm`).
@@ -21,3 +21,4 @@ none
 ## Log
 - 2026-11-25 daily run: research (5 Anthropic pages, curl), package, lesson plan, script; content gate failed round 1 (3 must-fix), passed round 2 (3 should-fix applied); claim check 15 narrower of 48, all fixed in the words; make (Sonnet): audit ISSUES 0 after one re-render; judge round 1 not ready (6 must-fix); words fixed by the writer, picture and voice by a Sonnet maker (ISSUES 0, 56.4 s, -17.0 LUFS); re-judge.
 - 2026-11-25 daily run: re-judge ready to publish (0 must-fix; should-fix: shot length L1, inset spacing in shot 8, some labels under 44 px).
+- 2026-12-01 publish-backlog: published https://youtu.be/tpNDbSwgEJ8, uploaded by hand from the Drive copy.
