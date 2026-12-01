@@ -1,7 +1,7 @@
 # google-workspace-mcp-agents progress
 
 ## Status
-ready to publish (re-judge 2026-11-29, 1 should-fix: hook scores 66 as spoken); owner to watch and approve
+published https://youtu.be/JDdz4C12VM4 (2026-12-01, uploaded by hand: the daily run's upload failed on an expired YouTube sign-in)
 
 ## Next
 1. If `evaluation.md` says `ready to publish`: the owner watches `video.mp4` and approves (workflow step 7); then `yt upload episodes/google-workspace-mcp-agents` (dry run first).
@@ -21,3 +21,4 @@ none
 ## Log
 - 2026-11-29 daily run: research (research.md, brief.json), package, lesson, script; gate rounds 1-3 (pass, 1 should-fix fixed); claim check (19 narrower, all fixed); make and finish by a Sonnet maker (video.mp4 57.9 s, ISSUES 0, thumbnail, captions, upload.json); judge round 1 not ready: 5 must-fix (beat holds, bank card past x 918, search 3's "agents", ruled-out stems, a light brush at 54.0 s); words fixed by the writer, picture and sound by a Sonnet maker (59.8 s, ISSUES 0). Stem sweep after the fix: `grep -rinE "nobody|clicking each|clicked each|counted as your|once paid" lesson.md viewer.md beats.md package.md research.md script.md upload.json brief.json captions.srt film/film.js` -> no hits.
 - 2026-11-29 daily run: re-judge ready to publish (1 should-fix: the spoken hook scores 66); beats.md hook score and claims.md row 39 notes corrected.
+- 2026-12-01 publish-gwmcp: the 2026-11-29 upload failed (invalid_grant, token expired); owner signed in again, uploaded from the Drive copy as JDdz4C12VM4, YOUTUBE_TOKEN_JSON secret refreshed.
