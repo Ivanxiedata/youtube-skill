@@ -185,6 +185,8 @@ Rules learned from earlier runs (the learn step adds to this list; each names it
 - Set the beat gaps from the unshifted `film/vo_lines.json` in one pass, then print every gap and assert each is about 1.4 s before `slow-lines.py`; never compare a shifted end with an unshifted start (L94, repeated: gaps of 1.85-4.55 s in gemini-tasks-free).
 - Chip and card text start from `measureText` of the rendered face; Impact falls back to a wider face here, so measure, never estimate (L22, repeated: "COMPAREOU" in gemini-tasks-free).
 - The make and finish budget stays 20 min: the reach check, the beat-gap check and the `MUSIC_DB` setting happen before build 1, not as fix rounds (L86, repeated: 26.3 of 72.3 min in gemini-tasks-free).
+- Save the per-beat word table (summing to 120) in `beats.md` before `script.md` exists; the first write of the body holds one beat, `wc -w` checked against its cell before the next (L21, repeated: 150, 127, 124 words in claude-data-certified-queries).
+- A gate fix edits `film/script.txt`, `viewer.md`, `beats.md` and `lesson.md` in one pass; never leave `beats.md` "for after the gate", and recount every stated word count with `wc -w` (L74, repeated: the last gate round failed on bookkeeping alone in claude-data-certified-queries).
 
 ## Environment
 - Tools are installed; never pip install. The venv is on `PATH`; `PLAYWRIGHT_BROWSERS_PATH`, `STICKMAN_VOICE_DIR` and `EARSHOT_HOME` are set.
