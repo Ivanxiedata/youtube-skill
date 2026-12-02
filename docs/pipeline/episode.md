@@ -187,6 +187,17 @@ Rules learned from earlier runs (the learn step adds to this list; each names it
 - The make and finish budget stays 20 min: the reach check, the beat-gap check and the `MUSIC_DB` setting happen before build 1, not as fix rounds (L86, repeated: 26.3 of 72.3 min in gemini-tasks-free).
 - Save the per-beat word table (summing to 120) in `beats.md` before `script.md` exists; the first write of the body holds one beat, `wc -w` checked against its cell before the next (L21, repeated: 150, 127, 124 words in claude-data-certified-queries).
 - A gate fix edits `film/script.txt`, `viewer.md`, `beats.md` and `lesson.md` in one pass; never leave `beats.md` "for after the gate", and recount every stated word count with `wc -w` (L74, repeated: the last gate round failed on bookkeeping alone in claude-data-certified-queries).
+- Draft line 1 in its final shape before scoring: the topic's full name first, the kind word as an apposition, the condition, at most 18 spoken words; score that, never a draft missing one of them (L33, L14, L67, repeated: 69 -> 56 in copilot-connectors-write-actions).
+- When a draft voicing of line 1 is over 7.5 s, cut words before re-voicing: Kokoro is deterministic, so a second voicing of the same words is byte-identical, and atempo stops at 1.04 (L46, repeated: two wasted fix tries in copilot-connectors-write-actions).
+- Size every pill, jar and menu row from `measureText` in `film.js` before the first stills, and turn costume flags (sunglasses) off unless `beats.md` asks for them (L22, repeated: 28 min of stills and fix rounds in copilot-connectors-write-actions).
+- After a re-voice, any shot that grew by more than 1 s gets its camera push re-sized (3% over 4 s fails motion 0.2; use 5% or more) before the build (L23, repeated).
+- Every claim or gate fix to line 1 or a description line is re-read against `research.md`'s narrowing list ("where a connector provides the tools", "for that chat") before the claim check; two options with different scopes are never merged in one line (L26, repeated).
+- After a re-voice, seed cuts from measured pauses in `pauses.json`, never 30-40 ms gaps or the old cuts plus an offset, and print every shot's length before the build; a shot near 1.5 s means a cut fell on speech (L47, repeated).
+- Ease every hand move between two targets over at least 0.3 s and print the hand's largest per-frame travel per shot before the build (L52, repeated: 104 px in copilot-connectors-write-actions).
+- Before the first still, print each cut index beside its shot number and picture from the shot table; `build.py --shots` takes that 0-based cut index (L104).
+- After `align.py`, drop `<sil>` items and strip "(n)" suffixes, and assert the item count equals `wc -w film/script.txt` before `caps.py` (L105).
+- Copy the final build's log to `film/build.log` and check it ends `ISSUES 0` before the handback (L106).
+- Never wait with `pgrep` in a loop, any pattern: wait on the task notification or `kill -0 <logged PID>` (L85, repeated again in copilot-connectors-write-actions).
 
 ## Environment
 - Tools are installed; never pip install. The venv is on `PATH`; `PLAYWRIGHT_BROWSERS_PATH`, `STICKMAN_VOICE_DIR` and `EARSHOT_HOME` are set.

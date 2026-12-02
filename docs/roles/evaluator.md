@@ -32,6 +32,7 @@ Every row: result, evidence (the tool output or the quoted line), and the fix if
 7. Topic first: title card from frame 0 and the topic's name in the first spoken sentence (lessons L14, L16). Must-fix.
    Must-fix (L14, repeated): the topic's name is not the first spoken words (a hook opening "Before, you'd ..." and naming the topic later fails).
    Must-fix (L16, repeated 2026-11-25): the first spoken sentence is the topic's name alone (its own voice line); the name and the hook are one sentence, and the title card cuts on the measured pause inside it.
+   Must-fix (L14, repeated 2026-12-02, copilot-connectors-write-actions): line 1 opening with the product and its kind word ("Copilot, Microsoft's A I, ...") when the topic is a feature of it ("Copilot connectors"); the full topic name comes first, then the kind word ("Copilot connectors let Copilot, Microsoft's A I, ...").
 8. Turn: by about 10 s, one sentence saying what the video will do. No channel intro or subscribe pitch before it. Should-fix.
    Must-fix (L46, repeated 2026-11-25): the first voice line runs past 8 s, or the turn sentence was cut for the word budget (cut words elsewhere, never the turn).
    Must-fix (L46, repeated 2026-11-26): line 1 in `film/vo_lines.json` over 8 s after gate or claim fixes added words to the hook; check the final take's length, not the draft's.
@@ -46,6 +47,7 @@ Every row: result, evidence (the tool output or the quoted line), and the fix if
    Must-fix (L44, repeated 2026-11-30): a figure inside a thought bubble, inset or panel that fades with its container; check every bubble's mid-entrance still.
 10. Payoff: the thing the hook promised is delivered, out loud. Must-fix if missing.
 11. Close (lesson L32): a "So, what we learned:" conclusion restating the before -> after on the counted example, then the ask to subscribe and comment what to explain next. Must-fix if there is no conclusion or no ask.
+   Must-fix (L32, repeated 2026-12-02): a spoken conclusion naming only the now side; it says the before and the now on the counted example (the ticket) in one sentence.
 
 **Understand**
 12. Every claim in `script.md` and on screen traces to a source in `research.md` or `brief.json` (start from `claims.md`, step 3b). Must-fix for an unsourced claim or a wrong one.
@@ -65,7 +67,9 @@ Every row: result, evidence (the tool output or the quoted line), and the fix if
    Must-fix (L17, L26, repeated 2026-11-27, gpt-6-2-cost-per-task): grep each ruled-out phrase by its bare stems ("know", "door"), not by the phrase ("knows the route", "door sign"); any hit outside `claims.md`, `mistakes.md`, `evaluation.md` and noted `gate*.md` fails.
    Must-fix (L17, L26, repeated 2026-11-29, google-workspace-mcp-agents): a single content word of a ruled-out phrase ("nobody", "click") left in `lesson.md` or `viewer.md`; grep each word of the phrase alone.
    Must-fix (L17, L26, repeated 2026-11-30, gemini-tasks-free): a support file (`research.md` "Our example", `brief.json` one_line, `package.md`'s title tables, `beats.md`, `lesson.md`) that keeps a ruled-out word without a note, or drops any condition a claim fix or judge fix names ("U.S. only for now"); a fix is met only when each named condition string is found in every file that states the claim, and every rejected-title row with a ruled-out word carries a note.
+   Must-fix (L17, repeated 2026-12-02): an `upload.json` source line not starting with exactly one "- " (no "- - "); print the description and read it.
 13. Before -> after is stated plainly and shown side by side (diagram), and the body sells the outcome: before = the viewer's pain as a scene,
+   Must-fix (L34, repeated 2026-12-02): a status caption ("DONE IN CHAT") on screen before the action it reports (the tap); it enters at that action's time. Must-fix (L38, repeated 2026-12-02): WHAT WE LEARNED mini panels with labels only; each recalls its shot's small drawing.
    now = the same scene with the new tech, then how, then why it helps them. Must-fix if the viewer can't say what is new or what it does for them;
    should-fix if the tech is explained before the viewer's pain is shown.
    Must-fix (L25, repeated): the NOW side does not show the same counted example reaching its outcome (an empty NOW panel beside a filled BEFORE one reads as "nothing happened").
@@ -103,6 +107,7 @@ Every row: result, evidence (the tool output or the quoted line), and the fix if
    Must-fix (L83): the `upload.json` description over 5000 bytes (`len(description.encode())`); re-check after every edit, aim under 4900.
    Must-fix (L88): a prop, costume or label in red `#E4493F` other than the promise sticker and the Subscribe button.
    Must-fix (L88, repeated 2026-11-30): a red-ish prop colour not in `docs/brand.md`'s palette (a tail light in `#C94F4F`); every colour in `film.js` is a palette value.
+   Must-fix (L88, repeated 2026-12-02): a shade computed from a palette colour (darkened or lightened in code) that is not itself a palette value; shade with palette values or alpha over them.
 
 ## Output
 `episodes/<slug>/evaluation.md`: the first line `ready to publish` or `not ready: N must-fix`, then Must fix, Should fix, Passed, Not evaluated.
