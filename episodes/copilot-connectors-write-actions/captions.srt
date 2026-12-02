@@ -1,0 +1,103 @@
+1
+00:00:00,300 --> 00:00:02,350
+Copilot connectors let Copilot,
+
+2
+00:00:02,680 --> 00:00:03,850
+Microsoft's AI,
+
+3
+00:00:04,240 --> 00:00:05,520
+change some apps as you,
+
+4
+00:00:05,790 --> 00:00:07,756
+never before your yes, by default.
+
+5
+00:00:08,256 --> 00:00:09,546
+Here's how: a cheque.
+
+6
+00:00:10,946 --> 00:00:13,500
+A helper reads your bills, says who to pay;
+
+7
+00:00:13,940 --> 00:00:15,140
+you write each cheque.
+
+8
+00:00:15,640 --> 00:00:17,900
+Before, Copilot only read your ticket,
+
+9
+00:00:18,030 --> 00:00:19,150
+said what to change;
+
+10
+00:00:19,580 --> 00:00:21,159
+you switched apps, changed it.
+
+11
+00:00:22,559 --> 00:00:24,130
+Now the helper fills it in;
+
+12
+00:00:24,590 --> 00:00:26,320
+it pays only from your account,
+
+13
+00:00:26,390 --> 00:00:27,398
+once you sign.
+
+14
+00:00:27,898 --> 00:00:29,680
+Copilot fills in the change,
+
+15
+00:00:29,960 --> 00:00:31,280
+not with its own access:
+
+16
+00:00:31,680 --> 00:00:33,225
+only what you may change.
+
+17
+00:00:34,625 --> 00:00:36,410
+Nothing's sent before your yes,
+
+18
+00:00:36,830 --> 00:00:38,880
+unless you say don't ask again
+
+19
+00:00:38,920 --> 00:00:39,804
+for that kind of change.
+
+20
+00:00:41,204 --> 00:00:42,190
+So, what we learned:
+
+21
+00:00:42,650 --> 00:00:43,310
+like a cheque,
+
+22
+00:00:43,470 --> 00:00:45,540
+Copilot changes only as you,
+
+23
+00:00:45,580 --> 00:00:47,271
+after your yes, by default.
+
+24
+00:00:48,671 --> 00:00:49,480
+Want more?
+
+25
+00:00:49,930 --> 00:00:52,000
+Subscribe, and comment
+
+26
+00:00:52,060 --> 00:00:52,832
+what we should explain next.

@@ -1,0 +1,248 @@
+{
+ "slug": "copilot-connectors-write-actions",
+ "tech": {
+  "id": "m365-copilot-federated-connector-write-actions",
+  "name": "Microsoft 365 Copilot federated (MCP) connectors: create, update and delete actions (Microsoft)",
+  "released": "2026-10 (MC1476316 rollout early to late October 2026; release notes Nov 17 - Dec 1, 2026)",
+  "status": "Generally available worldwide in Microsoft 365 Copilot Chat where a connector provides write tools; the Researcher agent stays read-only",
+  "one_line": "Where a connector provides the tools, Microsoft 365 Copilot can create, update or delete data in a connected third-party app on the user's behalf, using the user's own account and permissions; by default each such action waits for the user's explicit confirmation (Allow once), and nothing is sent until the user responds, unless the user picks Allow for conversation or Always allow for that tool."
+ },
+ "predecessor": {
+  "id": "m365-copilot-federated-connectors-read-only",
+  "name": "Federated Copilot connectors before: they only allowed Microsoft 365 Copilot to read data from third-party services in real time (Microsoft release notes)."
+ },
+ "claims": [
+  {
+   "row": "1",
+   "text": "What federated connectors are: \"Federated Copilot connectors: Use Model Context Protocol (MCP) to fetch data in real time. Access data using the user's identity and permissions. Don't index external data into Microsoft 365.\"",
+   "source": [
+    "https://learn.microsoft.com/en-us/microsoft-365/copilot/connectors/federated-connectors-overview"
+   ]
+  },
+  {
+   "row": "2",
+   "text": "Before: read only: \"Previously, federated Copilot connectors (Microsoft Copilot Platform type) only allowed Microsoft 365 Copilot to read data from third-party services in real time.\"",
+   "source": [
+    "https://learn.microsoft.com/en-us/microsoft-365/copilot/release-notes"
+   ]
+  },
+  {
+   "row": "2b",
+   "text": "Before, as Microsoft words the pain: \"This update removes workflow interruptions caused by switching between Copilot and third-party services.\"",
+   "source": [
+    "https://learn.microsoft.com/en-us/microsoft-365/copilot/release-notes"
+   ]
+  },
+  {
+   "row": "3",
+   "text": "Now: write, update, delete: \"Now, these connectors support write, update, and delete actions, allowing users to complete tasks without leaving Copilot Chat.\"",
+   "source": [
+    "https://learn.microsoft.com/en-us/microsoft-365/copilot/release-notes"
+   ]
+  },
+  {
+   "row": "4",
+   "text": "Only where the connector provides the tools: \"Where a connector provides the tools, Copilot can also create, update, or delete data in the connected system on the user's behalf.\"",
+   "source": [
+    "https://learn.microsoft.com/en-us/microsoft-365/copilot/connectors/federated-connectors-overview"
+   ]
+  },
+  {
+   "row": "4b",
+   "text": "Microsoft's own examples: \"For example, a user can turn an escalation email into an issue in a project-tracking tool, update a record in a customer relationship management (CRM) system, or add a comment to a ticket directly from Copilot Chat.\"",
+   "source": [
+    "https://learn.microsoft.com/en-us/microsoft-365/copilot/connectors/federated-connectors-overview"
+   ]
+  },
+  {
+   "row": "4c",
+   "text": "Which actions exist is the publisher's choice: \"The actions available through a connector depend on the tools exposed by the connector publisher.\"",
+   "source": [
+    "https://learn.microsoft.com/en-us/microsoft-365/copilot/connectors/federated-connectors-overview"
+   ]
+  },
+  {
+   "row": "5",
+   "text": "As you: \"Copilot performs these actions using the user's own account and permissions on the third-party service.\"",
+   "source": [
+    "https://learn.microsoft.com/en-us/microsoft-365/copilot/release-notes"
+   ]
+  },
+  {
+   "row": "6",
+   "text": "Only what you could change: \"Copilot can change only what the user is already permitted to change in the source system.\"",
+   "source": [
+    "https://learn.microsoft.com/en-us/microsoft-365/copilot/connectors/federated-connectors-overview"
+   ]
+  },
+  {
+   "row": "7",
+   "text": "Limited by your permissions: \"Actions run in the third-party service on behalf of the user and are limited by that user's permissions.\"",
+   "source": [
+    "https://learn.microsoft.com/en-us/microsoft-365/copilot/connectors/federated-connectors-overview"
+   ]
+  },
+  {
+   "row": "8",
+   "text": "Each action needs your confirmation: \"Each create, update, or delete action requires explicit user confirmation before execution.\"",
+   "source": [
+    "https://learn.microsoft.com/en-us/microsoft-365/copilot/release-notes"
+   ]
+  },
+  {
+   "row": "8b",
+   "text": "By default: \"by default each create, update, or delete action requires the user's explicit confirmation before it runs.\"",
+   "source": [
+    "https://mc.merill.net/message/MC1476316"
+   ]
+  },
+  {
+   "row": "9",
+   "text": "The card shows the action and its details: \"Before an action runs, Copilot displays the action and the parameters that will be sent to the third-party service.\"",
+   "source": [
+    "https://mc.merill.net/message/MC1476316"
+   ]
+  },
+  {
+   "row": "10",
+   "text": "Nothing is sent while it waits: \"While an action is awaiting confirmation, nothing is sent to the connected system until the user responds.\"",
+   "source": [
+    "https://learn.microsoft.com/en-us/microsoft-365/copilot/connectors/federated-connectors-overview"
+   ]
+  },
+  {
+   "row": "11",
+   "text": "A no changes nothing: \"Cancel Declines the action. Nothing is changed in the connected system.\"",
+   "source": [
+    "https://learn.microsoft.com/en-us/microsoft-365/copilot/connectors/federated-connectors-overview"
+   ]
+  },
+  {
+   "row": "12",
+   "text": "Allow once: \"Allow once Runs the action now. Copilot asks again the next time it wants to use the tool.\"",
+   "source": [
+    "https://learn.microsoft.com/en-us/microsoft-365/copilot/connectors/federated-connectors-overview"
+   ]
+  },
+  {
+   "row": "13",
+   "text": "Allow for conversation: \"Allow for conversation Runs the action and doesn't ask again for this tool for the rest of the current conversation.\"",
+   "source": [
+    "https://learn.microsoft.com/en-us/microsoft-365/copilot/connectors/federated-connectors-overview"
+   ]
+  },
+  {
+   "row": "14",
+   "text": "Always allow: \"Always allow Runs the action and doesn't ask again for this tool until the user changes the setting or the publisher changes the tool.\"",
+   "source": [
+    "https://learn.microsoft.com/en-us/microsoft-365/copilot/connectors/federated-connectors-overview"
+   ]
+  },
+  {
+   "row": "14b",
+   "text": "Per action (tool), not per app: \"Always allow and Allow for conversation apply to the individual tool, not to the whole connector.\"",
+   "source": [
+    "https://learn.microsoft.com/en-us/microsoft-365/copilot/connectors/federated-connectors-overview"
+   ]
+  },
+  {
+   "row": "14c",
+   "text": "A changed tool asks again: \"If a connector publisher adds a new write-capable tool or changes an existing one, the tool is set to Needs approval by default.\"",
+   "source": [
+    "https://learn.microsoft.com/en-us/microsoft-365/copilot/connectors/federated-connectors-overview"
+   ]
+  },
+  {
+   "row": "15",
+   "text": "Reading never asks: \"Read tools don't require confirmation and continue to run as they do today.\"",
+   "source": [
+    "https://learn.microsoft.com/en-us/microsoft-365/copilot/connectors/federated-connectors-overview"
+   ]
+  },
+  {
+   "row": "16",
+   "text": "Why Microsoft asks: \"Maintain security by requiring explicit confirmation for each action.\"",
+   "source": [
+    "https://learn.microsoft.com/en-us/microsoft-365/copilot/release-notes"
+   ]
+  },
+  {
+   "row": "17",
+   "text": "Where: Copilot Chat; Researcher stays read-only: \"The Researcher agent doesn't support write, update, or delete actions.\"",
+   "source": [
+    "https://learn.microsoft.com/en-us/microsoft-365/copilot/connectors/federated-connectors-overview"
+   ]
+  },
+  {
+   "row": "18",
+   "text": "Admins can turn connectors off: \"Administrators can review and disable connectors with read and write/delete capabilities in the Microsoft 365 admin center to enforce organizational policies.\"",
+   "source": [
+    "https://learn.microsoft.com/en-us/microsoft-365/copilot/release-notes"
+   ]
+  },
+  {
+   "row": "19",
+   "text": "You sign in with your own account first: \"Users authenticate by using their own credentials when prompted to connect to the data sources.\"",
+   "source": [
+    "https://learn.microsoft.com/en-us/microsoft-365/copilot/connectors/federated-connectors-overview"
+   ]
+  },
+  {
+   "row": "20",
+   "text": "Dates: MC1476316: \"Published Sep 21, 2026\"; \"General Availability (Worldwide): Beginning in early October 2026 and expected to complete by late October 2026\"; release notes: in \"Updates released between November 17, 2026, and December 01, 2026\".",
+   "source": [
+    "https://mc.merill.net/message/MC1476316",
+    "https://learn.microsoft.com/en-us/microsoft-365/copilot/release-notes"
+   ]
+  },
+  {
+   "row": "21",
+   "text": "Gallery examples (the topic's apps): The gallery lists, among others, \"Atlassian Rovo\", \"HubSpot\", \"Notion\", \"Asana\" (categories Collaboration, CRM, Productivity, Project management). Jira is reached through Atlassian Rovo; the docs don't list which of these expose write tools (row 4c).",
+   "source": [
+    "https://learn.microsoft.com/en-us/microsoft-365/copilot/connectors/federated-connectors-overview"
+   ]
+  },
+  {
+   "row": "S1",
+   "text": "A cheque pays from the writer's own account: \"A cheque (or check in American English ) is a document that orders a bank , building society , or credit union , to pay a specific amount of money from a person's account to the person in whose name the cheque has been issued.\"",
+   "source": [
+    "https://en.wikipedia.org/wiki/Cheque"
+   ]
+  },
+  {
+   "row": "S2",
+   "text": "Your name and account are printed on it: \"Usually, the drawer's name and account is preprinted on the cheque, and the drawer is usually the signatory.\"",
+   "source": [
+    "https://en.wikipedia.org/wiki/Cheque"
+   ]
+  },
+  {
+   "row": "S3",
+   "text": "The details written on it, then the signature: \"The drawer writes various details including the monetary amount, date, and a payee on the cheque, and signs it, ordering their bank\"",
+   "source": [
+    "https://en.wikipedia.org/wiki/Cheque"
+   ]
+  },
+  {
+   "row": "S4",
+   "text": "The signature is what authorises it: \"A signature of the drawer was required to authorize the cheque, and this is the main way to authenticate the cheque.\"",
+   "source": [
+    "https://en.wikipedia.org/wiki/Cheque"
+   ]
+  },
+  {
+   "row": "S5",
+   "text": "It pays only what your account holds: \"Cheques are usually dishonoured because the drawer's account has been frozen or limited, or because there are insufficient funds in the drawer's account when the cheque was redeemed.\"",
+   "source": [
+    "https://en.wikipedia.org/wiki/Cheque"
+   ]
+  },
+  {
+   "row": "S6",
+   "text": "A standing order: sign once, it pays each time: \"A standing order (or a standing instruction ) is an instruction a bank account holder (\"the payer\") gives to their bank to pay a set amount at regular intervals to another's (\"the payee's\") account.\"",
+   "source": [
+    "https://en.wikipedia.org/wiki/Standing_order_(banking)"
+   ]
+  }
+ ]
+}
