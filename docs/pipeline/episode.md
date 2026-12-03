@@ -198,6 +198,11 @@ Rules learned from earlier runs (the learn step adds to this list; each names it
 - After `align.py`, drop `<sil>` items and strip "(n)" suffixes, and assert the item count equals `wc -w film/script.txt` before `caps.py` (L105).
 - Copy the final build's log to `film/build.log` and check it ends `ISSUES 0` before the handback (L106).
 - Never wait with `pgrep` in a loop, any pattern: wait on the task notification or `kill -0 <logged PID>` (L85, repeated again in copilot-connectors-write-actions).
+- Every `str.find` on fetched text checks the index before slicing: `i=t.find(q); print(i, t[max(i,0):i+200] if i>=0 else "NOT FOUND")`; a -1 slice prints nothing and reads as a missing quote (L29, repeated: gemini-4-live).
+- A PDF source: `command -v pdftotext` once; with none, note the page as not read in `research.md` and quote the maker's post; never parse a PDF by hand with `zlib`/`re` (2 min lost, L107).
+- Draft the first script at 115 spoken words, not 123: three gate rounds each add words, and at the cap every fix is paid with a cut that the gate then flags (L21, repeated: gemini-4-live).
+- Draw every "where the analogy stops" row of `research.md` in the story's own scene before student round 1, and word its label as a difference ("THE APP SETS THE THINKING, NOT THE PLAYER"), never as a parallel to the tech's label (L101, repeated: gemini-4-live).
+- Before student round 1, tick the draft against every open lesson a gate round has broken before (L64, L66, L67, L72, L74, L76, L93, L101), one quoted spoken line each in `lesson.md`'s Lesson check; the gate took 22 of 35.6 min in gemini-4-live and ended `not ready` (L109).
 
 ## Environment
 - Tools are installed; never pip install. The venv is on `PATH`; `PLAYWRIGHT_BROWSERS_PATH`, `STICKMAN_VOICE_DIR` and `EARSHOT_HOME` are set.
