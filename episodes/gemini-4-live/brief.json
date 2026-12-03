@@ -1,0 +1,135 @@
+{
+ "slug": "gemini-4-live",
+ "tech": {
+  "id": "gemini-4-live",
+  "name": "Gemini 4 Live (Google), real-time voice model",
+  "released": "2026-12-02",
+  "status": "Rolling out from Dec 2, 2026: for everyone in Gemini Live in the Gemini app, Search Live and intelligent eyewear; for developers in preview in Antigravity, Google AI Studio and the Gemini Live API",
+  "one_line": "Gemini 4 Live starts speaking after 0.39 seconds of initial latency, Google says (over 3x faster than Gemini 3.8 Live, which took over a second), and developers can adjust its thinking level: faster for simple turns, turned up for harder tasks; at high thinking Google reports a 79.6% Tau Voice v2 score, up from 65.1% on Gemini 3.8 Live."
+ },
+ "predecessor": {
+  "id": "gemini-3-8-live",
+  "name": "Gemini 3.8 Live (Sep 15, 2026): over a second of initial latency (Google); 65.1% Tau Voice v2; a separate Extended Thinking model for high-complexity tasks"
+ },
+ "claims": [
+  {
+   "row": "1",
+   "text": "Voice agents usually force a tradeoff. Fast models struggle with complex requests, while smarter models leave callers waiting in awkward silence",
+   "source": [
+    "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/"
+   ]
+  },
+  {
+   "row": "1b",
+   "text": "while they look up an order, check a policy, or coordinate a booking.",
+   "source": [
+    "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/"
+   ]
+  },
+  {
+   "row": "2",
+   "text": "It is more than 3x faster than Gemini 3.8 Live, cutting initial latency down to 0.39 seconds (from over a second in our previous generation).",
+   "source": [
+    "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/"
+   ]
+  },
+  {
+   "row": "3",
+   "text": "Cuts time to first audio by over 3x compared to Gemini 3.8 Live, with an optional high thinking level that improves multi-step reasoning for more reliable task completion.",
+   "source": [
+    "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/"
+   ]
+  },
+  {
+   "row": "4",
+   "text": "developers can also now adjust their thinking levels to match the situation, keeping responses faster for simple turns and turning up thinking levels for harder tasks.",
+   "source": [
+    "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/"
+   ]
+  },
+  {
+   "row": "6",
+   "text": "At high thinking, Gemini 4 Live sits on the Pareto frontier of speed and reasoning quality. It reaches a 79.6% Tau Voice v2 score (up from 65.1% on Gemini 3.8 Live), so agents can finish complex tasks reliably without slowing down the conversation.",
+   "source": [
+    "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/"
+   ]
+  },
+  {
+   "row": "7",
+   "text": "When a request requires multi-step tool calls behind the scenes, the model acknowledges the user right away and keeps the conversation moving more naturally while completing the work in parallel.",
+   "source": [
+    "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/"
+   ]
+  },
+  {
+   "row": "8",
+   "text": "Gemini 3.8 Live : Built for scale and cost efficiency ... Gemini 3.8 Live Extended Thinking : Built for high-complexity tasks, with increased intelligence and multi-step reasoning.",
+   "source": [
+    "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-3-8-live-gemini-3-8-live-extended-thinking/"
+   ]
+  },
+  {
+   "row": "9",
+   "text": "Gemini 4 Live is rolling out starting today: For everyone: In Gemini Live in the Gemini app, Search Live, and intelligent eyewear / For developers: In preview in Antigravity , Google AI Studio , and the Gemini Live API .",
+   "source": [
+    "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/"
+   ]
+  },
+  {
+   "row": "10",
+   "text": "Gemini 4 Live Translate: By reducing wait times from over three seconds to under two seconds",
+   "source": [
+    "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/"
+   ]
+  },
+  {
+   "row": "11",
+   "text": "There may also be occasional slowness or timeout issues.",
+   "source": [
+    "https://deepmind.google/models/model-cards/gemini-4-audio"
+   ]
+  },
+  {
+   "row": "S1",
+   "text": "A chess clock consists of two adjacent clocks with buttons to stop one clock while starting the other, so that the two clocks never run simultaneously.",
+   "source": [
+    "https://en.wikipedia.org/wiki/Chess_clock"
+   ]
+  },
+  {
+   "row": "S2",
+   "text": "Parties may take more or less time over any individual move.",
+   "source": [
+    "https://en.wikipedia.org/wiki/Chess_clock"
+   ]
+  },
+  {
+   "row": "S3",
+   "text": "When forced to play quickly, the probability of making blunders is increased, so handling the clock is an important aspect of chess playing.",
+   "source": [
+    "https://en.wikipedia.org/wiki/Time_trouble"
+   ]
+  },
+  {
+   "row": "S4",
+   "text": "Players often spend large amounts of time after the opening as they consider their plans and calculate various tactical variations.",
+   "source": [
+    "https://en.wikipedia.org/wiki/Time_trouble"
+   ]
+  },
+  {
+   "row": "S5",
+   "text": "However, spending large amounts of time in simple positions on non-forcing matters is often excessive.",
+   "source": [
+    "https://en.wikipedia.org/wiki/Time_trouble"
+   ]
+  },
+  {
+   "row": "S6",
+   "text": "Fast chess ... is a type of chess in which each player is allowed significantly less time than classical chess time controls allow.",
+   "source": [
+    "https://en.wikipedia.org/wiki/Fast_chess"
+   ]
+  }
+ ]
+}
