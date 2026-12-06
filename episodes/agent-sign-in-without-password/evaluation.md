@@ -1,0 +1,85 @@
+not ready: 3 must-fix
+
+# Evaluation: agent-sign-in-without-password (step 6, round 2, re-judge, last round)
+
+Judge: a fresh agent that did not make the episode and has not seen its conversation (`docs/roles/evaluator.md`, "Re-judge"). Date 2026-12-06.
+Round 1 is in `evaluation_round1.md` (7 must-fix, 8 should-fix). Tools ran in a scratch copy (`$RUNNER_TEMP/judge2-agent-sign-in-without-password/`):
+`ffprobe`, `earshot measure`, `earshot describe`, `earshot timeline video.mp4 --video video.mp4`, `title.py --title --thumb`, `hookscore.py --hook`,
+a silence scan and 20 ms envelope of `film/vo.wav`, per-line tail levels, the as-mixed music-to-voice gap rebuilt from `music.mp3` and `vo.wav` with `audio_kit`'s gains,
+stills at every shot's first frame and midpoint plus frame sequences (shot 16 pill, shots 2 and 13 phone), and the thumbnail at 160 px. Only this file was changed.
+
+Timing: `film/vo_lines.json` is voice time; film time = voice time + 0.3 s (`VOICE_AT`). Cuts come from `film/film.json` (frames at 30 fps).
+
+Rows re-checked: 1-15 (words changed: `script.txt`, `script.md`, `beats.md`, `package.md`, `lesson.md`, `viewer.md`, `claims.md`), 3, 9, 14-19 (picture and sound: `film/`, `video.mp4`, `thumbnail.png`),
+1, 2, 4 and 20 (`captions.srt`, `upload.json`), and row 15 (lessons). No row is carried over unchecked.
+
+## Must fix
+
+| # | Row (rule quoted) | Evidence | Fix |
+|---|---|---|---|
+| M1 | 9, L1 repeated 2026-11-25: "a shot over 5 s; split it with cuts" | `film.json` cuts 1240 -> 1397 = 157 frames = **5.23 s** (cut index 19, `shot19`, the takeaway card with line two and the small doorman, 41.33-46.57 s). It holds "like the doorman, 1Password signs the AI in after your yes." (41.37-45.82 s) plus the 0.7 s pause before "Want more?". Every other shot is 3.6 s or less (average 2.41 s). | Add a cut on the measured pause inside line 7 at 42.31-42.45 s (after "like the doorman,"), for example with the doorman alone first and then the amber line on a new shot, with a `cut2` brush that `earshot timeline` hears within 100 ms. Or end shot 19 at the end of the voice line (45.82 s). Re-check that no shot is over 5 s in the final `film.json`. |
+| M2 | 13, L34 repeated 2026-12-02: "a status caption ... on screen before the action it reports ...; it enters at that action's time" | Shot 16 (33.90-36.20 s): `popPill('SAME LOGIN: NO NEW YES', ..., fin(t,T+.15,.5))` enters at 34.05 s and is fully on screen by 34.55 s. The second sign-in it reports (the day-16 tick, `k2=fin(t,T+.7,.5)`, the `tick` event at 34.60 s) starts 0.55 s later. Still at frame 1036 (34.53 s): the pill is at full alpha, with only the day-1 tick in the strip. Still at frame 1040: the same. This was added by the round-1 S6 fix (the pill was moved earlier). | Bring the pill in on the second tick (`fin(t,T+.7,.4)`, or both at T+.6). For S6's 1.5 s hold, move both ticks earlier (day 1 at T+.05, day 16 at T+.4) instead of putting the caption before its action. Check the stills on the second tick's first frame. |
+| M3 | 9/19, L52, L22 repeated 2026-11-27: "a hand or held prop drawn before its arm is raised ...; check every figure shot's first-frame still" | `holder()` raises the mascot's arm with `e=fin(t,o.T+.1,.4)` and shows the hand only when `e>.25` (about 0.2 s into the shot). `phone()` draws the held phone at full size from the first frame. Stills at frame 175 (shot 2, first frame) and frame 874 (shot 13, first frame): the phone with "1PASSWORD / CHATGPT WANTS TO SIGN IN" hangs in the air beside the mascot with both arms down. At frames 180 and 880 the hand reaches it. | Draw the arm on the phone from the first frame (`e=1`, `showH` true), as the round-1 fix did for the key ring in shots 11, 12 and 19. Or slide the phone in with the hand. Check both first-frame stills. |
+
+## Should fix
+
+| # | Row (rule quoted) | Evidence | Fix |
+|---|---|---|---|
+| S1 | 8: "by about 10 s, one sentence saying what the video will do" (round-1 S1, still open) | Lines 1-2 are the hook and the myth ("You'd think it needs your password; OpenAI says its model never sees it.", 7.81-12.50 s). Line 3 is the story, "A dog walker comes" (13.90 s). No sentence says what the video will do. | Add a short turn after line 2, such as "Here's how, like a doorman.", and pay for it with body words, never the turn (L46). |
+| S2 | 5: "`hookscore.py --hook "<first spoken sentence>"`: should-fix below 72" | `hookscore.py`: "1Password in ChatGPT: a password manager signs your AI in, never before your yes." scores **56 WORKABLE**: SPECIFICITY 46, CURIOSITY 41, weakest "cut the half of the sentence that answers itself". Round 1's hook scored 72. `beats.md` records the 56 and the reason (the topic-first name and the 20-word cap). | Re-word inside 20 spoken words with something concrete, for example "1Password in ChatGPT: a password manager signs your AI in to your airline login, only after your yes." (20). Re-time it (7.5 s cap with spelled letters) and re-score it. |
+| S3 | 14 (`docs/brand.md` Music: "16 dB under the voice"); L19: "Measure the music-to-voice gap as mixed" | Rebuilt from `music.mp3` at `MUSIC_DB -13.0` x fade x 0.55 and `vo.wav` at -3.5 dB from 0.3 s: voice -16.9 LUFS, music -31.8 LUFS, **gap 14.9 dB**. That is 1.1 dB louder than the brand number. `mistakes.md` (min 141) notes that the fix worker assumed 16.1 dB after the re-voice and did not measure it. | Use `MUSIC_DB` about -14.1 for an as-mixed gap of 16 dB (audio-only remix). Then re-run `earshot measure` and `earshot timeline`, because the cut brushes are heard against the bed (L47). |
+| S4 | 14, `docs/brand.md` Mascot: "Each episode he wears the story's costume ... Same face, new hat" (round-1 S7, still open) | The mascot is in the plain coral hoodie in every shot and on the thumbnail. `thumb_picture.js` still has an empty `thumbCostume(x,m){}`. The amber cap belongs to the doorman. | Give the mascot a small story costume in palette colours (for example a house key on an amber lanyard), in the film and in `thumbCostume`. |
+| S5 | 9: "something to look at on every beat" (text must be readable) | Shot 17, WHAT WE LEARNED (36.20-37.90 s), is on screen **1.70 s**. It has two panels with about 30 words (WHAT WE LEARNED, BEFORE, CHAT WITH AN AI APP, MY PASSWORD, two meters "YOUR PASSWORD IN THE AI'S CHAT" YES/NO, NOW, APPROVE, OUT OF THE AI'S VIEW). It covers only "So, what we learned:". | Hold the recap longer: let it run under "instead of typing or pasting your airline password," (cut at 41.30 s), and bring the takeaway card in on "like the doorman". This also answers M1. |
+| S6 | 20, L48: "should-fix for text under 44 px" | In `phone()`, the APPROVE pill and its text sit inside `x.scale(1-.06*tp)` during the tap in shot 13. At the press the text drops to about 41 px. | Scale only the pill. Draw the APPROVE text outside the scaled transform. |
+
+## Fixed since round 1 (re-checked)
+
+| Round 1 | Now |
+|---|---|
+| M1 (L14 topic first) | Line 1 opens with the full topic name, "One Password in Chat G P T:", then the kind word "a password manager". The card, the corner tag ("1Password in ChatGPT · 60s", every still) and the thumbnail ("LEARN / 1PASSWORD IN CHATGPT") all use the same name. |
+| M2 (L46 20 words) | Line 1 has **19** spoken words (G P T and A I counted as letters). It takes 7.01 s in `vo_lines.json`, under the 7.5 s cap for spelled letters. |
+| M3 (L32 before and now) | Line 7: "So, what we learned: instead of typing or pasting your airline password, like the doorman, One Password signs the A I in after your yes." The before and the now are in one sentence on the counted example. The takeaway card matches: "INSTEAD OF TYPING OR PASTING YOUR AIRLINE PASSWORD", then amber "1PASSWORD SIGNS THE AI IN AFTER YOUR YES". |
+| M4 (L44 key ring fade) | `keyRing()` has no `globalAlpha`. Shot 7 brings it in by scale. Shots 11, 12 and 19 draw it in a raised hand from the first frame (stills at frames 743, 817 and 1240). |
+| M5, M6 (L47) | `earshot timeline`: "Sync to 21 cuts: 81% have an onset within 1 frame ..., 100% within 100 ms", with no NO HIT. The 46.57 s cut uses `cut` (0.70 s before "Want more?"). The 48.23 s cut uses `cutL` (142 ms before "Subscribe"). Every cut within 300 ms of a line start uses a full brush. |
+| M7 (L88 palette) | `film.js` and `thumb_picture.js` use only the 7 palette hex values and alpha of them (`CA`, `DA`, `IA`, `AA`, `TA`). There is no `mixC`. APPROVE cross-fades a TEAL pill over the grey one. |
+| S2 (sync 48%) | 81% within one frame. |
+| S3 (NOW recall) | The NOW panel now holds a small phone with APPROVE (shot 13) and a small robot behind the teal "OUT OF THE AI'S VIEW" screen (shot 15), plus the meter. |
+| S4 ("AN AI APP") | The BEFORE recall is headed "CHAT WITH AN AI APP". |
+| S5 ("HE NEVER HOLDS") | The label now reads "THE WALKER NEVER HOLDS YOUR KEY". |
+| S6 (pill 0.36 s) | The pill is on screen about 1.6 s. Its new timing causes M2. |
+| S8 (captions) | `align.json` is still the estimate (identical to `align_est.json`), but every caption phrase end now sits in a measured pause (for example 2.64 in 2.59-3.06, 9.39 in 9.35-9.64, 15.34 in 15.32-15.70, 41.29 in 41.24-41.37, 42.35 in 42.31-42.45). The lone "it." caption is gone. |
+
+## Passed
+
+| Row | Result and evidence |
+|---|---|
+| 1 Title | `title.py`: "58 characters, inside the 60-character desktop cut"; "carries a concrete figure (1, 2026)". The subject "1Password in ChatGPT" is in the first 20 characters. The flags (duplicate 1password/chatgpt = the topic name; thumb-length 7 = the brand card) are by design. |
+| 2 Title + thumbnail | Thumbnail words: LEARN / 1PASSWORD IN CHATGPT / IN 60 SECONDS. Besides the topic name, the title "1Password in ChatGPT 2026: Your AI Signs In After Your Yes" repeats no thumbnail word. "In" is part of the topic name. |
+| 3 Thumbnail at 160 px | At 160 px, "LEARN", "1PASSWORD IN CHATGPT" and the red "IN 60 SECONDS" all read. It is the brand card (`thumb.json` plus `thumb_picture.js`). The mascot is large at bottom left; the doorman with the key ring, the dog on a lead and the padlocked door are at the right. The missing costume is S4. |
+| 4 Searches | `upload.json` description lines 1-2 are unchanged. "1password chatgpt": title, line 1. "chatgpt ai sign in password": title "ChatGPT", "AI Signs In"; line 1 "sign in"; line 2 "AI", "password". "dots": line 1. `package.md`'s table quotes these word for word. |
+| 5 Hook (rest) | 3-second test: it names the topic, gives the viewer's moment ("signs your AI in, never before your yes") and uses no architecture terms. It has no number and does not end on "but how?". Only the score fails (S2). |
+| 6 First seconds | It confirms the title's promise ("Signs In After Your Yes" = "signs your AI in, never before your yes"). Line 2 opens a question (how, without your password?). The payoff shows in shot 2 (the 1Password prompt with APPROVE). |
+| 7 Topic first | The title card is on screen from frame 0 and cuts at 2.867 s, inside the measured pause 2.59-3.06 s after "Chat G P T:" (L36). The name and the hook are one sentence (L16). The full topic name comes first, then the kind word (L14, 2026-12-02). |
+| 8 (timing) | Line 1 is 7.01 s and 19 words. Line 2 starts at 7.81 s, with no news line before it. Only S1 fails. |
+| 9 (rest) | 22 shots, average 2.41 s, all under 5 s except M1. Each cut sits within 100 ms of a measured pause or onset: 20 of 21 are in a silencedetect pause, and 16.57 s and 32.37 s sit on 20 ms envelope dips (-26/-24 dB, then the next word's onset 20 ms later). There is one clause per shot and something to look at in every still. No figure fades: `cdraw`/`mdraw` have no alpha, the bubbles hold text only, and the doorman, mascot and robot sit in panels that do not ease. |
+| 10 Payoff | Spoken: "After your yes, One Password fills the login out of the A I's view, up to thirty days." Drawn as the key icon filling EMAIL and the dots, then SIGNED IN (shot 14), with the teal screen and the meter at NO (shot 15). |
+| 11 Close | The conclusion gives the before and the now on the airline password, in one sentence. The ask follows: "Want more? Subscribe, and comment what we should explain next.", with the red SUBSCRIBE and the COMMENT buttons and nothing under them. |
+| 12 Claims | `claims.md` has a re-check section for the changed lines: 12 rows, 11 hold, and 1 narrower (row 3, fixed as "you typed it, or pasted it where the AI may see it"; the "or" makes pasting one option, so no universal claim). Line 2 "its model" keeps OpenAI's subject ("the AI model"), and the card says "OPENAI SAYS: CHATGPT'S MODEL NEVER SEES YOUR PASSWORD". "Up to thirty days" (line 6) appears with "ONE YES: THIS LOGIN, UP TO 30 DAYS" from the first frame of shot 16. "OUR EXAMPLE: YOUR AIRLINE LOGIN" is on screen from the first frame of shots 1, 8, 9, 14 and 16. Grep of the folder for "typed or pasted", "chatgpt never", "1password sign-in", "your ai stopped", "chat with your" and "he never holds": hits only in `claims.md`, `mistakes.md`, `evaluation*.md` and `gate*.md`, plus `beats.md`'s noted "Earlier (gate rounds)" hook row and `lesson.md`'s pasted grep command. `upload.json` is unchanged from round 1 (narrowings, one "- " per source line, 4570 bytes). |
+| 13 (rest) | The before -> after on the airline login is side by side in WHAT WE LEARNED (meter "YOUR PASSWORD IN THE AI'S CHAT" YES / NO, the same unit). The NOW side reaches SIGNED IN. The pain (shots 8-10) is shown before the tech. The recall panels draw their shots. Only M2 fails. |
+| 13b Lesson | The main idea ("Your AI can sign in without needing your password: after your yes, 1Password fills the login out of the AI's view.") is spoken in lines 2 and 6. Q1 (lines 3-4, shots 5-10), Q2 (lines 2, 5, 6, shots 4, 11-15) and Q3 (lines 1 and 6, shots 2, 12 and 16) are answered in words and on screen. Q3's thirty days moved from line 1 to line 6 with its picture, so the answer was moved, not cut. |
+| 14 Brand | Format: present (1080x1920, 53.05 s, one technology, an everyday story). Casting: present (the AI is a teal screen-head robot, "YOUR AI: CHATGPT"; no rank by tone). Mascot: present without a costume (S4). Corner tag "1Password in ChatGPT · 60s": present on every still, top-left inside the safe area. Opening: present. Structure: present. Takeaway card: present (off-white line, then amber line). Call to action: present. Voice: present (`am_michael`). Music: present ("Blue Sky", credited), but the gap is 14.9 dB (S3). |
+| 16 Loudness | `earshot measure`: -17.0 LUFS, true peak -3.8 dBTP. |
+| 17 Sound character | `earshot describe`: no noise or hum tag (the top tags are knock and wood-block hints from the brushes). "a voice-over narration (+3.5)"; AudioSet Speech 0.88, Music 0.84. |
+| 18 Cut sounds | 81% within 1 frame, 100% within 100 ms, median 26 ms. No light brush within 200 ms before any line start (the light `cut2` brushes all fall mid-line). |
+| 19 Audit and length | `build.log` ends "ISSUES 0". The film is 53.05 s; the voice ends at 51.28 s film. `film/script.txt` has 125 spoken words; `script.md` has 114 written words. The fastest line is 3.10 words a second (line 4: 18 words in 5.81 s). Beat-change pauses are all 1.40 s. The last 50 ms of every line in `vo.wav` is at -31.8 dB or quieter. |
+| 20 Format (rest) | `ffprobe` 1080x1920. No chapters. Description 4570 bytes. `txt()` and `lab()` clamp to 44 px. The takeaway `imp()` floor is 56 px. Card text eases in by alpha at scale 1.0 (`boxIn`). The Subscribe and Comment text is drawn outside the scaled button. Red `#E4493F` is used only on the sticker and Subscribe. Every colour in `film.js` is a palette value or alpha over one. |
+| 15 Lessons | Followed: L2, L7, L9 (except S4), L11, L12, L14, L16, L17, L25, L31, L32, L36, L37, L44, L46, L47, L48 (except S6), L54, L79, L83, L88, L90, L91, L94, L106. Broken again (rows with `Repeated:`): L1 (M1), L34 (M2), L52/L22 (M3). L19 broken (S3; its check is pipeline, not evaluate). L57: n/a. |
+
+## Not evaluated
+- Pronunciation: earshot does not transcribe. Whether Kokoro says "One Password" and "Chat G P T" cleanly in the new line 1, and how the 0.3 s gap between "Want more?" and "Subscribe" sounds, is for the owner's ears.
+- The as-mixed gap (S3) is my own rebuild from the stems with `audio_kit`'s gains (music x 0.55 after the effects limiter). The effects were left out, which leaves the music-to-voice ratio unchanged.
+- `film/contact_sheet.jpg` was not used. The judging used my own first-frame and midpoint stills of all 22 shots.
+- Note, not counted: shot 12 (27.23-29.13 s, 1.9 s) carries the doorman's YES and the four-line "UNLIKE THE DOORMAN" card. It is dense for its length, but it reads in the stills.
+
+## Fix scope
+M1 and S5 together: re-time the recap and the takeaway shots on the measured pauses of line 7. M2 and M3 are `film.js` timing changes in shots 2, 13 and 16. S3 is a `MUSIC_DB` change. All of these need one picture rebuild with no re-voice, then `earshot timeline` again (L47). S1 and S2 change spoken words and would need a re-voice.

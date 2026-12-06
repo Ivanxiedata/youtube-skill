@@ -1,0 +1,87 @@
+1
+00:00:00,300 --> 00:00:02,640
+1Password in ChatGPT:
+
+2
+00:00:03,130 --> 00:00:05,700
+a password manager signs your AI in,
+
+3
+00:00:05,990 --> 00:00:07,364
+never before your yes.
+
+4
+00:00:07,814 --> 00:00:09,390
+You'd think it needs your password;
+
+5
+00:00:09,790 --> 00:00:12,552
+OpenAI says its model never sees it.
+
+6
+00:00:13,902 --> 00:00:15,340
+A dog walker comes:
+
+7
+00:00:15,690 --> 00:00:17,823
+you run home, or hand him a key.
+
+8
+00:00:18,273 --> 00:00:19,940
+Before, in AI apps,
+
+9
+00:00:20,270 --> 00:00:21,140
+you typed it,
+
+10
+00:00:21,430 --> 00:00:24,129
+or pasted it where the AI may see it.
+
+11
+00:00:25,479 --> 00:00:27,090
+Now a doorman keeps your key,
+
+12
+00:00:27,420 --> 00:00:28,936
+opens after your yes.
+
+13
+00:00:29,386 --> 00:00:30,400
+After your yes,
+
+14
+00:00:30,750 --> 00:00:33,780
+1Password fills the login
+out of the AI's view,
+
+15
+00:00:34,070 --> 00:00:35,295
+up to 30 days.
+
+16
+00:00:36,645 --> 00:00:37,720
+So, what we learned:
+
+17
+00:00:38,150 --> 00:00:41,290
+instead of typing or pasting
+your airline password,
+
+18
+00:00:41,420 --> 00:00:42,350
+like the doorman,
+
+19
+00:00:42,530 --> 00:00:45,916
+1Password signs the AI in
+after your yes.
+
+20
+00:00:47,266 --> 00:00:48,125
+Want more?
+
+21
+00:00:48,375 --> 00:00:51,327
+Subscribe, and comment
+what we should explain next.

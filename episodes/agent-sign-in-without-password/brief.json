@@ -1,0 +1,31 @@
+{
+ "slug": "agent-sign-in-without-password",
+ "tech": {
+  "id": "chatgpt-1password-agent-sign-in",
+  "name": "1Password in ChatGPT Work and dots (1Password for Agents, OpenAI and 1Password)",
+  "released": "2026-12-02 (OpenAI release notes); 1Password support pages published 2026-12-01",
+  "status": "Available in ChatGPT Work on ChatGPT Plus, Pro and Business, and for dots; personal 1Password.com accounts (individual or family) only; cloud browser only",
+  "one_line": "When ChatGPT Work or a dot needs to sign in to a website, you approve a saved login in 1Password, 1Password fills and submits the form outside the agent's view, and OpenAI says your password isn't shown to the AI model; the approval lasts up to 30 days for that login."
+ },
+ "before": {
+  "name": "Signing an AI agent in by hand",
+  "one_line": "A browser agent paused at a login: you typed the password yourself (in ChatGPT's secure form, hidden from the model), or, as people often did with browser-use AI apps, pasted it into the app, which may expose it to the agent and its model."
+ },
+ "story": "A doorman who keeps your spare key and lets the dog walker in only at your discretion (Wikipedia; Brick Underground).",
+ "claims": [
+  {"claim": "Since December 2, 2026, ChatGPT Work and dots can sign in with 1Password", "source": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes"},
+  {"claim": "OpenAI says your password isn't shown to the AI model", "source": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes"},
+  {"claim": "Your password isn't shown to the AI model (cloud browser article)", "source": "https://help.openai.com/articles/20001280"},
+  {"claim": "1Password shows an approval prompt; you approve the login", "source": "https://support.1password.com/1password-dots/"},
+  {"claim": "1Password fills the approved login and submits the sign-in form", "source": "https://support.1password.com/1password-dots/"},
+  {"claim": "1Password fills outside the agent's view; the agent can't approve its own requests", "source": "https://support.1password.com/1password-for-agents/"},
+  {"claim": "An approval lets the agent use that login for up to 30 days", "source": "https://support.1password.com/1password-for-agents/"},
+  {"claim": "Whether the model could see a credential depends on the agent developer", "source": "https://support.1password.com/1password-for-agents-security/"},
+  {"claim": "After sign-in the dot may see information or take actions in the account", "source": "https://1password.com/partners/chatgpt-dots"},
+  {"claim": "Before: ChatGPT paused at a sign-in page for you to sign in yourself", "source": "https://help.openai.com/articles/20001280"},
+  {"claim": "Before: users often pasted credentials into browser-use AI apps, which may expose them to the agent and its model", "source": "https://1password.com/blog/closing-the-credential-risk-gap-for-browser-use-ai-agents"},
+  {"claim": "Only personal 1Password.com accounts; cloud browser only; MFA may still be required", "source": "https://support.1password.com/1password-dots/"},
+  {"claim": "A doorman opens doors and screens visitors", "source": "https://en.wikipedia.org/wiki/Doorman_(profession)"},
+  {"claim": "A key left with the doorman could be used for the dog walker, at your discretion", "source": "https://www.brickunderground.com///node/47143"}
+ ]
+}
