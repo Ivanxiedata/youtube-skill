@@ -203,6 +203,17 @@ Rules learned from earlier runs (the learn step adds to this list; each names it
 - Draft the first script at 115 spoken words, not 123: three gate rounds each add words, and at the cap every fix is paid with a cut that the gate then flags (L21, repeated: gemini-4-live).
 - Draw every "where the analogy stops" row of `research.md` in the story's own scene before student round 1, and word its label as a difference ("THE APP SETS THE THINKING, NOT THE PLAYER"), never as a parallel to the tech's label (L101, repeated: gemini-4-live).
 - Before student round 1, tick the draft against every open lesson a gate round has broken before (L64, L66, L67, L72, L74, L76, L93, L101), one quoted spoken line each in `lesson.md`'s Lesson check; the gate took 22 of 35.6 min in gemini-4-live and ended `not ready` (L109).
+- Before build 1, check line 1 starts with the title card's topic name word for word and `sed -n 1p film/script.txt | wc -w` is 20 or less, and that the conclusion says the before and the now on the counted example: these three judge must-fixes forced a full re-voice and a 22-shot re-render (15 min) in agent-sign-in-without-password (L14, L46, L32, L18, L86, repeated 2026-12-06).
+- Print the per-beat word table from `beats.md` (sum 120) before writing any body line; a body over 125 by `wc -w` is rewritten beat by beat against the table, not trimmed (L21, repeated 2026-12-06: 143, 131, 129, then 125).
+- Before the first still and after every fix that adds or rewords a card, print a pairwise check of every text box against every other box and the frame edge (40 px) at each shot's first and last frame with the push applied; fix every hit before rendering stills (L22, repeated 2026-12-06).
+- After every re-voice or `MUSIC_DB` change, measure the as-mixed gap on the new build and write the number in `mistakes.md`; never carry the previous build's number (L19, repeated 2026-12-06: assumed 16.1 dB, was 14.9).
+- The make brief's first step after the full voicing is the `new_film.py` pass; `ls film/film.json` before `stills-9x16.py`, never `build.info()` from a scratch script (L99, repeated 2026-12-06).
+- The handback pastes, for evaluator rows 3 (thumbnail at 160 px), 7, 9, 12 and 20, the command run and its output; a grep that matched nothing is re-run with a pattern that first matches a known line (L80, repeated 2026-12-06).
+- Before build 1, grep `film.js` for every hex colour and every blend helper and compare with `docs/brand.md`'s palette; replace each one that is not a palette value (L88, repeated 2026-12-06).
+- Captions come from aligned word times (`align.py`, cleaned per L105) and `film/pauses.json`; never from estimated word times; if alignment fails, write why in `mistakes.md` (L53, repeated 2026-12-06).
+- Re-score line 1 with `hookscore.py` after every judge fix as well as gate and claim fixes; below 72, fix the hook before the build or write the reason in `beats.md` (L33, repeated 2026-12-06: final hook 56).
+- Hand the fix worker the make round's working audit script path; a new or changed scratch audit script runs on one shot first and one printed box is checked against that shot's still before the full run (L110).
+- Every `tts.py` run, draft voicings of line 1 included, goes to a Sonnet subagent; the writer reads only `vo_lines.json` (owner rule 2026-11-27, L111).
 
 ## Environment
 - Tools are installed; never pip install. The venv is on `PATH`; `PLAYWRIGHT_BROWSERS_PATH`, `STICKMAN_VOICE_DIR` and `EARSHOT_HOME` are set.
