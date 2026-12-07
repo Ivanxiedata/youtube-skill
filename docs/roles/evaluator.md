@@ -18,6 +18,7 @@ Every row: result, evidence (the tool output or the quoted line), and the fix if
 **Click (`/yt-package`, `/yt-seo`)**
 1. Title: `title.py --title "..." --thumb "..."`. Must-fix: over 60 characters, or the subject not in the first 40.
 2. Title and thumbnail as one promise: besides the topic's name, the title repeats no thumbnail word. Should-fix otherwise.
+   Must-fix (L54, repeated 2026-12-07, aws-greenlight-agent-rules): a thumbnail label repeating a title word by its stem ("LOCKED" under "Lock"); run `title.py --thumb` with every drawn word and compare stems.
 3. Thumbnail at 160 px wide (shrink it and look): topic and promise readable, brand card used. Must-fix if unreadable.
    Must-fix (L80, repeated 2026-12-06): the thumbnail not shrunk to 160 px and looked at; paste the command that made the 160 px copy.
 4. The 3 searches in `package.md`: their words are in the title and the first two description lines. Should-fix otherwise.
@@ -51,6 +52,7 @@ Every row: result, evidence (the tool output or the quoted line), and the fix if
    Must-fix (L44, repeated 2026-11-30): a figure inside a thought bubble, inset or panel that fades with its container; check every bubble's mid-entrance still.
    Must-fix (L1, repeated 2026-12-06): a shot over 5 s after a fix round lengthened its line; print every shot's length from the final `film/film.json` cuts, not the round-1 table.
    Must-fix (L44, repeated 2026-12-06): a multi-part prop (a key ring: ring plus keys) faded with `globalAlpha`; grep `film.js` for every `globalAlpha` and name what each one draws.
+   Must-fix (L44, repeated 2026-12-07): a prop drawn with more than one fill or stroke call (padlock: shackle, body, keyhole; tick: disc and check; a button: fill and label) faded on `globalAlpha`, whatever the helper's comment says; count its draw calls.
 10. Payoff: the thing the hook promised is delivered, out loud. Must-fix if missing.
 11. Close (lesson L32): a "So, what we learned:" conclusion restating the before -> after on the counted example, then the ask to subscribe and comment what to explain next. Must-fix if there is no conclusion or no ask.
    Must-fix (L32, repeated 2026-12-02): a spoken conclusion naming only the now side; it says the before and the now on the counted example (the ticket) in one sentence.
@@ -76,6 +78,7 @@ Every row: result, evidence (the tool output or the quoted line), and the fix if
    Must-fix (L17, L26, repeated 2026-11-30, gemini-tasks-free): a support file (`research.md` "Our example", `brief.json` one_line, `package.md`'s title tables, `beats.md`, `lesson.md`) that keeps a ruled-out word without a note, or drops any condition a claim fix or judge fix names ("U.S. only for now"); a fix is met only when each named condition string is found in every file that states the claim, and every rejected-title row with a ruled-out word carries a note.
    Must-fix (L17, repeated 2026-12-02): an `upload.json` source line not starting with exactly one "- " (no "- - "); print the description and read it.
    Must-fix (L26, repeated 2026-12-06): a line whose subject is shorter than the source's ("ChatGPT never sees it" where OpenAI says "the AI model"), a source about one kind of product (browser-use AI apps) told as the viewer's own AI, or two options merged to save a word ("typed or pasted it where").
+   Must-fix (L17, repeated 2026-12-07, aws-greenlight-agent-rules): a `lesson.md` Picture line, `viewer.md` item or `beats.md` row promising a drawing the final film does not draw (simplified in the make, or dropped by a `claims.md` row); read each against the final stills. And a `brief.json` older than `research.md`'s last row.
 13. Before -> after is stated plainly and shown side by side (diagram), and the body sells the outcome: before = the viewer's pain as a scene,
    Must-fix (L34, repeated 2026-12-02): a status caption ("DONE IN CHAT") on screen before the action it reports (the tap); it enters at that action's time. Must-fix (L38, repeated 2026-12-02): WHAT WE LEARNED mini panels with labels only; each recalls its shot's small drawing.
    now = the same scene with the new tech, then how, then why it helps them. Must-fix if the viewer can't say what is new or what it does for them;
@@ -88,6 +91,8 @@ Every row: result, evidence (the tool output or the quoted line), and the fix if
    Must-fix (L38, L26, repeated 2026-11-27): a WHAT WE LEARNED mini panel that recalls a meter without the labels, test and base the recalled shot gives it (a bare "under a third" bar reads as the viewer's own saving).
    Must-fix (L34, repeated 2026-12-06): a fix that moves a status pill ("SAME LOGIN: NO NEW YES") without moving the tick or action it reports; both enter on the same frame.
    Must-fix (L38, repeated 2026-12-06): a WHAT WE LEARNED recall that drops any label of the recalled panel ("CHAT WITH AN AI APP") or shows labels without the recalled picture.
+   Must-fix (L34, repeated 2026-12-07, aws-greenlight-agent-rules): any state (a colour, tick, caption, stopped chip) timed to its shot's start instead of to the event that causes it (a switch flip, a sweep reaching the row); look at the still one frame before each event: nothing it causes is drawn yet. This left the episode not ready.
+   Must-fix (L38, repeated 2026-12-07): a recall panel drawn from new code instead of the recalled shot's own drawing (the note on the scroll, the agent box, the waiting chip); put each mini panel's still beside the recalled shot's still.
 
 **Learn**
 13b. The video teaches `lesson.md`: its main idea is said out loud and each of the 3 questions is answered on screen and in words, as in the script that passed `gate.md`. Must-fix if a gate-passed answer was cut or changed in the make.

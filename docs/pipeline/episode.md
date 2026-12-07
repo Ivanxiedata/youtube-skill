@@ -214,6 +214,19 @@ Rules learned from earlier runs (the learn step adds to this list; each names it
 - Re-score line 1 with `hookscore.py` after every judge fix as well as gate and claim fixes; below 72, fix the hook before the build or write the reason in `beats.md` (L33, repeated 2026-12-06: final hook 56).
 - Hand the fix worker the make round's working audit script path; a new or changed scratch audit script runs on one shot first and one printed box is checked against that shot's still before the full run (L110).
 - Every `tts.py` run, draft voicings of line 1 included, goes to a Sonnet subagent; the writer reads only `vo_lines.json` (owner rule 2026-11-27, L111).
+- POS and enterprise vendor help sites (NCR, iVend, Oracle) render with JavaScript: one `curl` each; on an empty shell, take the story fact from another quoted source instead of retrying (L40, repeated 2026-12-07).
+- The pre-round-1 Lesson check in `lesson.md` quotes, for every open lesson with a gate round in its text, the spoken line and why it passes; an "n/a" names why (L109, repeated 2026-12-07: rounds 1-2 failed with 9 must-fix, all old lessons).
+- Before the claim check, tick each `research.md` narrowing item against every plain word chosen for the tech ("switch on" where the product has a log-only mode that blocks nothing), and draw "OUR EXAMPLE" on every meter counting the example each time it is drawn (L26, repeated 2026-12-07: 9 of 28 narrower).
+- Line 1 with spelled letters (A W S, A I) stays at 18 spoken words or fewer, each letter counted; a claim fix that adds a word to line 1 names the word it cuts in the same edit (L46, repeated 2026-12-07: 20 words voiced 7.90 s).
+- When line 1 is cut for time, cut words outside `hookscore.py`'s lists and re-score each cut candidate before the draft re-voicing; keep the shortest that keeps its score (L33, repeated 2026-12-07: 56 -> 44).
+- Copy `vo.wav` and `vo_lines.json` to `$RUNNER_TEMP/{{SLUG}}/voice0/` right after `tts.py`; every beat-gap pass starts from that copy, never from its own output (L94, repeated 2026-12-07).
+- Right after the full voicing, a line whose last 50 ms is over -28 dB on a cut consonant gets a 100 ms fade-out at its end before the beat-gap pass, then is measured again (L112).
+- Before `align.py`, look up every script word in pocketsphinx's dictionary; align a missing word (a product name such as "greenlight") split into dictionary words and merge it back (L113).
+- Before placing a prop near the frame edge, compute its pushed position (`cx + (x - cx) * push`) and keep it inside x 60-918; a fix that widens a panel re-prints its pushed box before the `--shots` build (L22, repeated 2026-12-07: 40 min of layout rounds).
+- The writer's stills review runs on the pre-build stills (first, middle, last frame with the push) before build 1, inside the make; a review after build 1 is a fix round (L86, repeated 2026-12-07).
+- A held recap or takeaway card gets a linear camera push of at least 1.03 from its first frame, never 1.0 (L23, repeated 2026-12-07: ISSUES 5 still window).
+- Before every `--shots` build, print the cut indexes of every shot the `film.js` diff touches (shared helpers' callers too) beside the list passed; fix a missing one before the build (L18, repeated 2026-12-07: shot 15 left out, 8 min).
+- The make's handback sweep checks each Repeated `check: evaluate` lesson on the stills: for L34 the frame before each event (a flip, a sweep) shows nothing it causes; for L38 each recall panel beside its shot; for L44 every `globalAlpha` with its draw calls counted (L80, repeated 2026-12-07: 27 min of judge rounds, ended not ready).
 
 ## Environment
 - Tools are installed; never pip install. The venv is on `PATH`; `PLAYWRIGHT_BROWSERS_PATH`, `STICKMAN_VOICE_DIR` and `EARSHOT_HOME` are set.
