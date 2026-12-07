@@ -1,0 +1,296 @@
+{
+ "slug": "aws-greenlight-agent-rules",
+ "tech": {
+  "id": "aws-greenlight-for-agents",
+  "name": "AWS Greenlight for Agents (Amazon Web Services)",
+  "released": "2026-12-01 (preview, announced at re:Invent 2026)",
+  "status": "Preview, subject to change; seven AWS Regions; a power for Kiro and a plugin for Claude Code and Codex; deploys policies to Amazon Bedrock AgentCore Gateway and Strands Box",
+  "one_line": "AWS Greenlight turns business rules (documents or plain English) into policies on an AI agent's tool calls; once you approve them and the gateway enforces them (or a Strands Box loads them), they are checked outside the agent on every action, and before you turn them on, automated reasoning searches every possible sequence of calls in a session for one that breaks a rule: Verified if it finds none, otherwise Not verified (with the trace) or Inconclusive."
+ },
+ "predecessor": {
+  "id": "rules-in-agent-instructions",
+  "name": "Rules inside the agent's reasoning loop (its instructions), which the agent can find its way around or ignore while optimizing for its task; checked by tests, which only cover the cases someone thinks to write, and by people checking each step, which doesn't scale (AWS's announcement and docs)."
+ },
+ "claims": [
+  {
+   "row": "1",
+   "text": "What it is (the kind word: a service): \"AWS Greenlight is a new automated reasoning service that keeps your agent within bounds and on task.\"",
+   "source": [
+    "https://aws.amazon.com/greenlight"
+   ]
+  },
+  {
+   "row": "2",
+   "text": "Before: rules inside the agent's reasoning: \"If rules live inside the agent's reasoning loop, the agent can find its way around them or even choose to ignore them as it optimizes for completing a given task.\"",
+   "source": [
+    "https://www.aboutamazon.com/md/news/aws/aws-greenlight-automated-reasoning-ai-agents"
+   ]
+  },
+  {
+   "row": "3",
+   "text": "Before: people check each step: \"Today, most organizations put humans in the loop, checking each step an agent takes to ensure it's behaving as intended. However, this doesn't scale and diminishes the benefit of using agents.\"",
+   "source": [
+    "https://www.aboutamazon.com/md/news/aws/aws-greenlight-automated-reasoning-ai-agents"
+   ]
+  },
+  {
+   "row": "3b",
+   "text": "Before: tests: \"Tests only cover the cases that you think to write.\"",
+   "source": [
+    "https://docs.aws.amazon.com/greenlight/latest/userguide/what-is-greenlight.html"
+   ]
+  },
+  {
+   "row": "4",
+   "text": "Rules become policies on tool calls: \"AWS Greenlight for Agents turns your business rules into policies that control which tool calls an artificial intelligence (AI) agent can make, then uses automated reasoning to verify the policies do what you intended before you turn them on.\"",
+   "source": [
+    "https://docs.aws.amazon.com/greenlight/latest/userguide/what-is-greenlight.html"
+   ]
+  },
+  {
+   "row": "5",
+   "text": "Plain English in: \"You give AWS Greenlight your documented procedures and rules, or describe them in plain English, and it learns from the calls your agent has already made.\"",
+   "source": [
+    "https://docs.aws.amazon.com/greenlight/latest/userguide/what-is-greenlight.html"
+   ]
+  },
+  {
+   "row": "6",
+   "text": "You approve; nothing changes before: \"It changes nothing on your gateway or box until you approve a policy set and confirm the change. Then it applies only what you approved.\"",
+   "source": [
+    "https://docs.aws.amazon.com/greenlight/latest/userguide/what-is-greenlight.html"
+   ]
+  },
+  {
+   "row": "7",
+   "text": "Checked outside the agent, where it can't change them: \"Your policies are enforced deterministically outside your agent's harness where your agent can't change or bypass them. Any call that breaks a rule is blocked before it runs.\"",
+   "source": [
+    "https://aws.amazon.com/greenlight"
+   ]
+  },
+  {
+   "row": "7b",
+   "text": "The same, in the announcement: \"Instead, AWS Greenlight deploys rules to an enforcement engine that sits outside the agent's harness where the agent can't see or change them.\"",
+   "source": [
+    "https://www.aboutamazon.com/md/news/aws/aws-greenlight-automated-reasoning-ai-agents"
+   ]
+  },
+  {
+   "row": "8",
+   "text": "On every action: \"Approved rules are enforced outside the agent, with deterministic checks on every action before it runs.\"",
+   "source": [
+    "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-greenlight-preview/"
+   ]
+  },
+  {
+   "row": "9",
+   "text": "Who enforces (Greenlight writes and checks): \"Your gateway's policy engine or your Strands Box enforces the policies. AWS Greenlight is used only to write and check them, so your agent keeps working even if the AWS Greenlight service is unavailable.\"",
+   "source": [
+    "https://docs.aws.amazon.com/greenlight/latest/userguide/what-is-greenlight.html"
+   ]
+  },
+  {
+   "row": "10",
+   "text": "Log only vs enforce: \"In log only mode, the gateway records which calls a policy would deny, but doesn't deny them. In enforce mode, it denies them.\"",
+   "source": [
+    "https://docs.aws.amazon.com/greenlight/latest/userguide/what-is-greenlight.html"
+   ]
+  },
+  {
+   "row": "10b",
+   "text": "Press on the same: \"Log-only mode records violations but doesn't stop them.\"",
+   "source": [
+    "https://www.techrepublic.com/article/news-aws-greenlight-ai-agent-rules/"
+   ]
+  },
+  {
+   "row": "11",
+   "text": "Same answer every time: \"The rules your agent runs by need to be deterministic, giving the same answer every time.\"",
+   "source": [
+    "https://aws.amazon.com/greenlight"
+   ]
+  },
+  {
+   "row": "12",
+   "text": "The check: every sequence in a session: \"Automated reasoning translates the policies into formal logic, and a solver searches every possible sequence of calls in a session for one that breaks a rule. If it finds none, the rule is verified. That's how it finds the gaps that tests miss.\"",
+   "source": [
+    "https://docs.aws.amazon.com/greenlight/latest/userguide/what-is-greenlight.html"
+   ]
+  },
+  {
+   "row": "13",
+   "text": "AWS's own example (the refund): \"For example, say your refund procedure requires a manager's approval for any refund over USD $500.00. AWS Greenlight writes a policy that denies a larger refund until the approval call has happened.\"",
+   "source": [
+    "https://docs.aws.amazon.com/greenlight/latest/userguide/what-is-greenlight.html"
+   ]
+  },
+  {
+   "row": "13b",
+   "text": "The example's check: \"Then it verifies that no sequence of calls in a session lets a refund over USD $500.00 through without that approval.\"",
+   "source": [
+    "https://docs.aws.amazon.com/greenlight/latest/userguide/what-is-greenlight.html"
+   ]
+  },
+  {
+   "row": "13c",
+   "text": "It replays past calls: \"It replays last week's calls to show which refunds the policy would have stopped.\"",
+   "source": [
+    "https://docs.aws.amazon.com/greenlight/latest/userguide/what-is-greenlight.html"
+   ]
+  },
+  {
+   "row": "14",
+   "text": "Session = one task: \"Session \u2013 One task that your agent works on, such as one help desk ticket.\"",
+   "source": [
+    "https://docs.aws.amazon.com/greenlight/latest/userguide/what-is-greenlight.html"
+   ]
+  },
+  {
+   "row": "15",
+   "text": "Three results: \"A check comes back Verified , Not verified , or Inconclusive .\"",
+   "source": [
+    "https://docs.aws.amazon.com/greenlight/latest/userguide/what-is-greenlight.html"
+   ]
+  },
+  {
+   "row": "15b",
+   "text": "Not verified shows the way through: \"Not verified \u2013 The property doesn't hold. AWS Greenlight shows a trace, a sequence of calls that ends in the call that the property rules out.\"",
+   "source": [
+    "https://docs.aws.amazon.com/greenlight/latest/userguide/limitations.html"
+   ]
+  },
+  {
+   "row": "15c",
+   "text": "Inconclusive is neither: \"An Inconclusive answer is neither a pass nor a failure.\"",
+   "source": [
+    "https://docs.aws.amazon.com/greenlight/latest/userguide/limitations.html"
+   ]
+  },
+  {
+   "row": "16",
+   "text": "Each result names its assumptions: \"Each result lists the assumptions it relies on, so you know exactly what was verified.\"",
+   "source": [
+    "https://docs.aws.amazon.com/greenlight/latest/userguide/what-is-greenlight.html"
+   ]
+  },
+  {
+   "row": "17",
+   "text": "It treats inputs as any value: \"The analyzer treats each input as any value of its type.\"",
+   "source": [
+    "https://docs.aws.amazon.com/greenlight/latest/userguide/limitations.html"
+   ]
+  },
+  {
+   "row": "18",
+   "text": "The math can be right while the policy is wrong (press, a professor's point): \"The math can be right even when the policy is wrong.\"",
+   "source": [
+    "https://www.techrepublic.com/article/news-aws-greenlight-ai-agent-rules/"
+   ]
+  },
+  {
+   "row": "18b",
+   "text": "The press's example of that: \"Suppose company policy requires approval for refunds of $500 or more, but the generated rule applies only to amounts above $500. The policy could pass verification while letting a $500 refund slip through.\"",
+   "source": [
+    "https://www.techrepublic.com/article/news-aws-greenlight-ai-agent-rules/"
+   ]
+  },
+  {
+   "row": "19",
+   "text": "Where it runs (coding agents, targets): \"It runs inside your coding agent (Kiro, Claude Code, or Codex), and works with agents behind an Amazon Bedrock AgentCore gateway or in a Strands Box.\"",
+   "source": [
+    "https://docs.aws.amazon.com/greenlight/latest/userguide/what-is-greenlight.html"
+   ]
+  },
+  {
+   "row": "20",
+   "text": "Rules get updated from traces: \"As your agent takes on more, bring Greenlight its latest traces, and it proposes updated rules for you to compare and approve.\"",
+   "source": [
+    "https://aws.amazon.com/greenlight"
+   ]
+  },
+  {
+   "row": "21",
+   "text": "Starts deny by default: \"AWS Greenlight starts your agent from a deny-by-default setup, with no access to tools or network destinations you haven't approved.\"",
+   "source": [
+    "https://aws.amazon.com/greenlight"
+   ]
+  },
+  {
+   "row": "22",
+   "text": "Preview, date, regions: \"Posted on: Dec 1, 2026 Today, AWS announced the preview of AWS Greenlight\"; regions: \"US East (N. Virginia), US East (Ohio), US West (Oregon), Europe (Frankfurt), Europe (Ireland), Europe (Stockholm), and Asia Pacific (Sydney).\"",
+   "source": [
+    "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-greenlight-preview/"
+   ]
+  },
+  {
+   "row": "22b",
+   "text": "Preview may change: \"This service is in preview release and is subject to change.\"",
+   "source": [
+    "https://docs.aws.amazon.com/greenlight/latest/userguide/what-is-greenlight.html"
+   ]
+  },
+  {
+   "row": "23",
+   "text": "Supplements IAM: \"Greenlight supplements identity and access management (IAM) rather than replacing it.\"",
+   "source": [
+    "https://www.techrepublic.com/article/news-aws-greenlight-ai-agent-rules/"
+   ]
+  },
+  {
+   "row": "24",
+   "text": "What customers pay (press): \"Customers pay for supporting resources, including gateways, Amazon CloudWatch Logs and Amazon S3 storage.\"",
+   "source": [
+    "https://www.techrepublic.com/article/news-aws-greenlight-ai-agent-rules/"
+   ]
+  },
+  {
+   "row": "25",
+   "text": "Without a person on every step: \"It's for builders who want their agents to do more without a person approving every step.\"",
+   "source": [
+    "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-greenlight-preview/"
+   ]
+  },
+  {
+   "row": "S1",
+   "text": "The till checks the cashier's rights before the action: \"This determines if Retail POS should check a user's privileges before the operation is performed.\"",
+   "source": [
+    "https://www.microsoft.com/en-us/dynamics-365/blog/it-professional/2015/11/09/modifying-retail-pos-permissions-and-operations/"
+   ]
+  },
+  {
+   "row": "S2",
+   "text": "A cashier without the right is asked for a manager override: \"If a Cashier Permission group does not have Manager privileges or Allow transaction voiding marked, then the cashier will be prompted for a manager override to perform this function.\"",
+   "source": [
+    "https://www.microsoft.com/en-us/dynamics-365/blog/it-professional/2015/11/09/modifying-retail-pos-permissions-and-operations/"
+   ]
+  },
+  {
+   "row": "S3",
+   "text": "Refunds are a manager permission on a till: \"To be able to issue refunds, an employee must have the following permissions: Manager > Find Checks This permission allows employees to locate a check to refund. Manager > Void / Refund Payments This permission allows employees to issue refunds.\"",
+   "source": [
+    "https://doc.toasttab.com/doc/platformguide/adminRefundPermissionsLimitations.html"
+   ]
+  },
+  {
+   "row": "S4",
+   "text": "The check is set up on the till (by the owner): \"To grant the required permissions to an employee: Go to Employees > Employee management > Employees .\"",
+   "source": [
+    "https://doc.toasttab.com/doc/platformguide/adminRefundPermissionsLimitations.html"
+   ]
+  },
+  {
+   "row": "S5",
+   "text": "A refund limit per employee, set on the till: \"This control limits the maximum refund amount an employee can process in a shift or for an entire ticket transaction, or both.\"",
+   "source": [
+    "https://merchanthelp.bankofamerica.com/Back-Office-Employee-Security-Controls"
+   ]
+  },
+  {
+   "row": "S6",
+   "text": "Over the limit, the till asks for a manager: \"If the maximum refund amount configured is exceeded on the Point of Sale app, supervisor approval is needed to perform the refund. To override the limit, enter a manager PIN and tap Override .\"",
+   "source": [
+    "https://merchanthelp.bankofamerica.com/Back-Office-Employee-Security-Controls"
+   ]
+  }
+ ]
+}

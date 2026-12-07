@@ -1,0 +1,103 @@
+1
+00:00:00,300 --> 00:00:03,480
+AWS Greenlight, Amazon's service,
+
+2
+00:00:03,740 --> 00:00:05,080
+lets rules you confirm
+
+3
+00:00:05,100 --> 00:00:07,220
+stop your AI agent breaking them.
+
+4
+00:00:07,630 --> 00:00:09,350
+Why instructions aren't enough:
+
+5
+00:00:09,430 --> 00:00:10,420
+a shop till.
+
+6
+00:00:11,720 --> 00:00:13,330
+A note says big refunds need a
+
+7
+00:00:13,350 --> 00:00:14,130
+manager;
+
+8
+00:00:14,400 --> 00:00:16,090
+rushed cashiers can skip it.
+
+9
+00:00:16,490 --> 00:00:18,700
+Your agent's instructions are that note:
+
+10
+00:00:18,910 --> 00:00:21,200
+chasing its task, it can skip them.
+
+11
+00:00:22,520 --> 00:00:24,760
+Now the till locks big refunds
+
+12
+00:00:24,910 --> 00:00:26,620
+until a manager approves.
+
+13
+00:00:27,020 --> 00:00:29,610
+Greenlight puts your rule outside the agent,
+
+14
+00:00:29,820 --> 00:00:32,190
+checked on every action once you enforce
+
+15
+00:00:32,210 --> 00:00:32,440
+it.
+
+16
+00:00:33,740 --> 00:00:34,900
+Before enforcing,
+
+17
+00:00:35,120 --> 00:00:37,030
+math checks every order of actions
+
+18
+00:00:37,050 --> 00:00:38,570
+in a task for any skip.
+
+19
+00:00:39,870 --> 00:00:41,050
+So, what we learned:
+
+20
+00:00:41,290 --> 00:00:43,140
+before, the refund rule was a note
+
+21
+00:00:43,160 --> 00:00:44,540
+the agent could skip;
+
+22
+00:00:44,800 --> 00:00:46,460
+now, Amazon says,
+
+23
+00:00:46,480 --> 00:00:48,490
+an outside lock you enforce.
+
+24
+00:00:49,850 --> 00:00:50,720
+Want more?
+
+25
+00:00:50,900 --> 00:00:53,290
+Subscribe, and comment what we should explain
+
+26
+00:00:53,310 --> 00:00:53,770
+next.

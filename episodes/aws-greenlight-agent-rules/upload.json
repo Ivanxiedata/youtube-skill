@@ -1,0 +1,23 @@
+{
+ "title": "AWS Greenlight 2026: AI Agent Rules as a Lock, Not a Note",
+ "description": "AWS Greenlight for Agents (preview, Dec 1, 2026) turns your AI agent rules into policies checked outside the agent on every action, once you confirm them and set the gateway or box to enforce.\nBefore you enforce them, automated reasoning searches every possible sequence of calls in one task for a way past a rule: verified, not verified (with the path) or inconclusive.\nAWS says the rules are enforced outside your agent's harness, where your agent can't change or bypass them; Greenlight writes and checks them, and your gateway's policy engine or your Strands Box enforces them.\n\nMore detail. AWS Greenlight for Agents is in preview, announced Dec 1, 2026, in seven regions. It runs inside your coding agent (Kiro, Claude Code or Codex) and works with agents behind an Amazon Bedrock AgentCore gateway or in a Strands Box. On a gateway, a log only mode records which calls a policy would deny without denying them; only enforce mode blocks a call. A check comes back Verified, Not verified (Greenlight shows a trace, a sequence of calls that ends in the call the rule rules out) or Inconclusive. The math can be right even when the policy is wrong (TechRepublic), so the check covers the policy as written. The refund rule in the video is AWS's own example, and the shop till, the note, the cashier and the manager are our picture, not AWS's. Customers pay for supporting resources such as gateways, Amazon CloudWatch Logs and Amazon S3 storage (TechRepublic).\n\nSources:\n- AWS docs, \"What is AWS Greenlight for Agents?\": https://docs.aws.amazon.com/greenlight/latest/userguide/what-is-greenlight.html\n- AWS docs, \"Limitations of AWS Greenlight for Agents\": https://docs.aws.amazon.com/greenlight/latest/userguide/limitations.html\n- AWS, product page \"AWS Greenlight\": https://aws.amazon.com/greenlight\n- AWS What's New, \"AWS Greenlight (Preview)\", posted Dec 1, 2026: https://aws.amazon.com/about-aws/whats-new/2026/12/aws-greenlight-preview/\n- About Amazon, \"AWS Greenlight lets organizations trust AI agents with their most complex work\": https://www.aboutamazon.com/md/news/aws/aws-greenlight-automated-reasoning-ai-agents\n- TechRepublic, \"AWS Greenlight Gives AI Agents Rules They Can't Simply Ignore\", Dec 2, 2026: https://www.techrepublic.com/article/news-aws-greenlight-ai-agent-rules/\n- Microsoft Dynamics 365 Blog, \"Modifying Retail POS permissions and operations\" (2015): https://www.microsoft.com/en-us/dynamics-365/blog/it-professional/2015/11/09/modifying-retail-pos-permissions-and-operations/\n- Toast Platform guide, \"Refund permissions and limitations\": https://doc.toasttab.com/doc/platformguide/adminRefundPermissionsLimitations.html\n- Bank of America Merchant Help, \"Back Office Security Controls in Restaurant Solution\": https://merchanthelp.bankofamerica.com/Back-Office-Employee-Security-Controls\n\nMusic: \"Blue Sky.mp3\" by Sergmusic is marked with CC0 1.0. To view the terms, visit https://creativecommons.org/publicdomain/zero/1.0/.\n\n#AWSGreenlight #AIAgents #AIExplained",
+ "tags": [
+  "aws greenlight",
+  "aws greenlight for agents",
+  "aws greenlight ai agent rules",
+  "aws greenlight automated reasoning",
+  "aws greenlight explained",
+  "ai agent rules",
+  "ai agent guardrails",
+  "agentcore gateway policy",
+  "strands box",
+  "kiro greenlight",
+  "automated reasoning ai agents",
+  "ai agent policy enforcement",
+  "aws ai agents 2026",
+  "aws greenlight preview",
+  "ai agent refund rule"
+ ],
+ "category_id": "28",
+ "made_for_kids": false
+}
