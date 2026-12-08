@@ -1,0 +1,14 @@
+Amazon Ergo, a coding A I you download free and run yourself, but who tests it before use?
+A recipe answers that.
+
+At a restaurant, the kitchen cooks your order.
+Closed A I's like that: our ten prompts go to its servers.
+
+Now the restaurant shares its recipe: cook at home, food safety's yours.
+Ergo's that recipe, but ready to run: on your servers, our prompts stay.
+
+You'd think Amazon tests it. It did, pre-release, but our code can look right and fail; there, testing and guardrails, Ergo's limits, are yours.
+
+So, what we learned: as before, our ten prompts go to closed A I; Ergo keeps them on your servers, testing and guardrails yours.
+
+Want more? Subscribe, and comment what we should explain next.

@@ -1,0 +1,199 @@
+{
+ "slug": "amazon-ergo-open-weights",
+ "tech": {
+  "id": "amazon-ergo",
+  "name": "Amazon Ergo (Amazon Frontier Model Research), an open-weights model for software engineering and agentic workflows",
+  "released": "2026-12-01",
+  "status": "Released: weights on Hugging Face under the Amazon Ergo Open-Weights License (free of charge); also on Amazon Bedrock at $1 per million input tokens and $3 per million output tokens",
+  "one_line": "Ergo's weights are a free download (under its license) you can run on your own infrastructure or another cloud; when you deploy the weights yourself, Amazon says you are responsible for testing the model and putting appropriate guardrails in place for your use case. Or Amazon runs it for you on Amazon Bedrock."
+ },
+ "predecessor": {
+  "id": "closed-weight-models",
+  "name": "Closed-weight models: the weights stay private, so the only way to use one is through the company that built it or a cloud it licenses to (OpenRouter)."
+ },
+ "claims": [
+  {
+   "row": "1",
+   "text": "What Ergo is: \"Amazon Ergo is a frontier open-weights model for software engineering and agentic workflows.\"",
+   "source": [
+    "https://huggingface.co/Amazon-FMR/Ergo"
+   ]
+  },
+  {
+   "row": "1b",
+   "text": "Released December 1, 2026: \"Published: December 01, 2026\" (the model card's table: \"Release date December 1, 2026\")",
+   "source": [
+    "https://www.aboutamazon.com/amazon-ergo",
+    "https://huggingface.co/Amazon-FMR/Ergo"
+   ]
+  },
+  {
+   "row": "2",
+   "text": "What open weight means: \"Open weight means a model’s trained weights are available to download.\"",
+   "source": [
+    "https://aws.amazon.com/products/ergo/"
+   ]
+  },
+  {
+   "row": "3",
+   "text": "Two ways to use it: \"Amazon Ergo is an open weight model that you can run on Amazon Bedrock or deploy yourself using weights downloaded from Hugging Face.\"",
+   "source": [
+    "https://aws.amazon.com/products/ergo/"
+   ]
+  },
+  {
+   "row": "4",
+   "text": "Free of charge, under the license: \"You can download the model weights free of charge, run, fine-tune, modify, redistribute, and build Ergo into commercial products, as long as you follow the license and its Acceptable Use Policy.\"",
+   "source": [
+    "https://aws.amazon.com/products/ergo/"
+   ]
+  },
+  {
+   "row": "5",
+   "text": "Your own infrastructure or another cloud: \"You can download the weights from Hugging Face free of charge and run, quantize, or fine-tune Amazon Ergo with another cloud provider or on your own infrastructure with SGLang or vLLM, subject to applicable terms\"",
+   "source": [
+    "https://aws.amazon.com/products/ergo/"
+   ]
+  },
+  {
+   "row": "6",
+   "text": "Then testing and guardrails fall to you: \"When you deploy the weights, you are responsible for testing the model and putting appropriate guardrails in place for your use case.\"",
+   "source": [
+    "https://aws.amazon.com/products/ergo/"
+   ]
+  },
+  {
+   "row": "6b",
+   "text": "Same, for self-hosting: \"If you modify or self-host Amazon Ergo, you’re responsible for evaluating and safeguarding your own deployment.\"",
+   "source": [
+    "https://aws.amazon.com/products/ergo/"
+   ]
+  },
+  {
+   "row": "6c",
+   "text": "Why: because the weights are open: \"Because the weights are open, customers who fine-tune or self-host Ergo are responsible for evaluating and safeguarding their own deployments, including protecting their own runtime data, and applying appropriate runtime controls.\"",
+   "source": [
+    "https://huggingface.co/Amazon-FMR/Ergo"
+   ]
+  },
+  {
+   "row": "6d",
+   "text": "Testing means your own users and tasks: \"Test it with your own users and tasks before deployment.\"",
+   "source": [
+    "https://huggingface.co/Amazon-FMR/Ergo"
+   ]
+  },
+  {
+   "row": "6e",
+   "text": "Why testing matters: \"Like all language models, Amazon Ergo can produce confident but incorrect answers, including code that looks right and fails.\"",
+   "source": [
+    "https://huggingface.co/Amazon-FMR/Ergo"
+   ]
+  },
+  {
+   "row": "7",
+   "text": "Amazon tested it before release: \"We evaluated Ergo before release in three areas: harmful content, agentic behavior, and privacy.\"",
+   "source": [
+    "https://huggingface.co/Amazon-FMR/Ergo"
+   ]
+  },
+  {
+   "row": "8",
+   "text": "Why people want open weights: control: \"Customers have told us that open-weights put them in control of their AI, whether they want to run a model on their own hardware or customize it with their own data.\"",
+   "source": [
+    "https://www.aboutamazon.com/amazon-ergo"
+   ]
+  },
+  {
+   "row": "9",
+   "text": "Bedrock price: \"Ergo is priced at $1 per million input tokens, $3 per million output tokens, and $0.03 per million cached input tokens.\"",
+   "source": [
+    "https://aws.amazon.com/products/ergo/"
+   ]
+  },
+  {
+   "row": "10",
+   "text": "On Bedrock, Amazon runs it; prompts not stored: \"In Amazon Bedrock, Amazon Ergo runs with zero data retention, so Amazon doesn’t store customers’ prompts or outputs, and customer data is never used to train models.\"",
+   "source": [
+    "https://aws.amazon.com/products/ergo/"
+   ]
+  },
+  {
+   "row": "10b",
+   "text": "Bedrock's optional guardrails: \"Amazon Bedrock Guardrails add another optional layer of protection.\"",
+   "source": [
+    "https://huggingface.co/Amazon-FMR/Ergo"
+   ]
+  },
+  {
+   "row": "11",
+   "text": "License limit (big model-as-a-service businesses): \"you only need a separate written agreement when offering Amazon Ergo or a customized version as part of a Model-as-a-Service (MaaS) business, and only if you and your affiliates’ combined gross revenue exceeds US$20 million in any consecutive 12-month period.\"",
+   "source": [
+    "https://aws.amazon.com/products/ergo/"
+   ]
+  },
+  {
+   "row": "12",
+   "text": "The download is big: model card table: \"MXFP4 ... 626 GB\"",
+   "source": [
+    "https://huggingface.co/Amazon-FMR/Ergo"
+   ]
+  },
+  {
+   "row": "13",
+   "text": "Before: closed models, only through the maker: \"A closed-weight model keeps its weights private, so the only way to use it is through the company that built it or a cloud it licenses to.\"",
+   "source": [
+    "https://openrouter.ai/blog/insights/open-weight-vs-closed-weight-models/"
+   ]
+  },
+  {
+   "row": "13b",
+   "text": "Open weight, the other side: \"An open-weight model is one whose trained weights are published, so anyone can download it, run it on their own hardware, fine-tune it, or serve it to others.\"",
+   "source": [
+    "https://openrouter.ai/blog/insights/open-weight-vs-closed-weight-models/"
+   ]
+  },
+  {
+   "row": "13c",
+   "text": "Amazon names top models as closed: \"Opus 5.5 (closed model, current generation)\" (its comparison chart, also \"GPT-6 Astra (closed model, current generation)\")",
+   "source": [
+    "https://www.aboutamazon.com/amazon-ergo"
+   ]
+  },
+  {
+   "row": "S1",
+   "text": "A recipe: the steps to make a dish: \"A recipe is a set of instructions that lists the ingredients and steps needed to prepare a specific dish or meal.\"",
+   "source": [
+    "https://en.wikipedia.org/wiki/Recipe"
+   ]
+  },
+  {
+   "row": "S2",
+   "text": "Inspectors check restaurants: \"Their role often entails visiting various locations, such as restaurants, public facilities, and industrial sites, to ensure adherence to health and safety regulations.\"",
+   "source": [
+    "https://en.wikipedia.org/wiki/Health_inspector"
+   ]
+  },
+  {
+   "row": "S3",
+   "text": "Inspection is of the food business: \"traditional food safety inspection includes evaluating food handling practices and production environments, commonly applied in the food retail sector, food manufacturing, farms, and slaughterhouses.\"",
+   "source": [
+    "https://en.wikipedia.org/wiki/Food_safety"
+   ]
+  },
+  {
+   "row": "S4",
+   "text": "At home, cooking safely is on the cook: \"Cook foods for the appropriate length of time and at the appropriate temperature to kill pathogens.\" (one of the WHO's \"five key principles of food hygiene\")",
+   "source": [
+    "https://en.wikipedia.org/wiki/Food_safety"
+   ]
+  },
+  {
+   "row": "S5",
+   "text": "Home kitchens do go wrong: \"A 2003 WHO report concluded that about 30% of reported food poisoning outbreaks in the WHO European Region occur in private homes.\"",
+   "source": [
+    "https://en.wikipedia.org/wiki/Food_safety"
+   ]
+  }
+ ]
+}
