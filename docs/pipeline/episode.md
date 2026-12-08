@@ -227,6 +227,9 @@ Rules learned from earlier runs (the learn step adds to this list; each names it
 - A held recap or takeaway card gets a linear camera push of at least 1.03 from its first frame, never 1.0 (L23, repeated 2026-12-07: ISSUES 5 still window).
 - Before every `--shots` build, print the cut indexes of every shot the `film.js` diff touches (shared helpers' callers too) beside the list passed; fix a missing one before the build (L18, repeated 2026-12-07: shot 15 left out, 8 min).
 - The make's handback sweep checks each Repeated `check: evaluate` lesson on the stills: for L34 the frame before each event (a flip, a sweep) shows nothing it causes; for L38 each recall panel beside its shot; for L44 every `globalAlpha` with its draw calls counted (L80, repeated 2026-12-07: 27 min of judge rounds, ended not ready).
+- US government food-safety pages (CDC, FoodSafety.gov, FDA) refuse `curl` (403/404): one try with a browser `-A`, then take the story fact from another quoted source and note it in `research.md` (L40, repeated 2026-12-08).
+- `hookscore.py` matches whole words: use the list's exact form ("risk", not "risks") and a digit where line 1 says a number, before the first score (L33, repeated 2026-12-08: 3 rounds).
+- After every gate fix round, before the next student run, paste a `grep -rinE` of each cut word alone over the whole episode folder and re-read every `viewer.md` card against `film/script.txt`; rounds 2-3 of amazon-ergo-open-weights failed only on cards that kept cut words, and the gate took about 17 of 33.3 min (L109, L74, L76, repeated 2026-12-08).
 
 ## Environment
 - Tools are installed; never pip install. The venv is on `PATH`; `PLAYWRIGHT_BROWSERS_PATH`, `STICKMAN_VOICE_DIR` and `EARSHOT_HOME` are set.
