@@ -236,6 +236,8 @@ Rules learned from earlier runs (the learn step adds to this list; each names it
   Skills are under `.claude/skills/`. The voice is always `.skills/venv/bin/python .claude/skills/stickman/scripts/tts.py film film/script.txt --voice am_michael --speed 1.0 --no-align`, then `.skills/venv/bin/python scripts/slow-lines.py film` (slows alone any line still over 3.2 words a second, L94) (`docs/voice.md`).
 - Scratch files only under `$RUNNER_TEMP/{{SLUG}}/`.
 - Do not upload, do not commit, do not push: the workflow does those after you finish, using `evaluation.md`'s first line.
+- Before the first `script.md` write, `beats.md` holds the per-beat word table (sum 120); write one beat, `wc -w` it against its cell, then the next; a body drafted whole is thrown away (L21, repeated 2026-12-09: 135, 126, 124 words in nano-banana-3-layers).
+- Before every student run, rounds 2 and 3 included, run one bookkeeping pass on every support file: paste `awk 'NF{print NF}' film/script.txt` into `beats.md`'s word table, paste `wc -w` for each count in `lesson.md`, re-read `research.md`'s "Left out" and analogy-stop rows against `viewer.md`, and paste a `grep -rinE` with one pattern per cut word; nano-banana-3-layers's gate took about 16 of 27.4 min and its last round failed on bookkeeping alone (L109, L74, repeated 2026-12-09).
 
 ## Done means
 `episodes/{{SLUG}}/` has every file of workflow.md steps 1-6 plus `lesson.md`, `gate.md`, `claims.md` and `mistakes.md`, `video.mp4` and `thumbnail.png` exist,
