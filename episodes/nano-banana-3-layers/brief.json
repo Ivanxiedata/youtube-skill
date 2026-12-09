@@ -1,0 +1,130 @@
+{
+ "slug": "nano-banana-3-layers",
+ "tech": {
+  "id": "google-nano-banana-3-layers",
+  "name": "Nano Banana 3 (Google, image model): layer split and editable layered SVG",
+  "released": "2026-12-08",
+  "status": "GA; rolling out globally; features vary by product; editable SVG in the API or Google Flow",
+  "one_line": "On request, Nano Banana 3 splits a flat picture into separate layers (the background, the objects, the text); asked for an SVG in the API or Google Flow, it returns live editable text, so a headline is retyped without another model call."
+ },
+ "predecessor": {
+  "id": "one-flat-ai-image",
+  "name": "One flat AI image: Google's before is \"flat images\" and \"starting over every time you want something different\"."
+ },
+ "example": "Our example (invented): a sale poster with three parts, a beach, a bottle and a headline with one typo; the meter CHANGES (OUR EXAMPLE) lights all three before (our illustration of Google's 'starting over') and only HEADLINE once the headline is retyped in the layered SVG file.",
+ "claims": [
+  {
+   "row": "1",
+   "text": "Nano Banana 3 is Google's image model, Dec 8, 2026: \"Nano Banana 3 is our best and most precise image model yet.\"",
+   "source": [
+    "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/"
+   ]
+  },
+  {
+   "row": "3",
+   "text": "The maker's before: starting over: \"That means you can change one piece at a time, instead of starting over every time you want something different.\"",
+   "source": [
+    "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/"
+   ]
+  },
+  {
+   "row": "4",
+   "text": "Layers on request: \"Prompt a flat image into separate layers: the background, the objects, and the text.\"",
+   "source": [
+    "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/"
+   ]
+  },
+  {
+   "row": "5",
+   "text": "Google's claim: \"Nano Banana 3 fills in what was hidden behind each piece, so you can work on one layer without disturbing the others.\"",
+   "source": [
+    "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/"
+   ]
+  },
+  {
+   "row": "6",
+   "text": "Live editable text in an SVG, in the API or Google Flow: \"Request SVG outputs in the API or Google Flow to upgrade from static layers into live editable text and scene-aware effects, giving you layered, customizable files instead of flat images.\"",
+   "source": [
+    "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/"
+   ]
+  },
+  {
+   "row": "7",
+   "text": "\"Fully editable text: Rewrite, restyle, or reposition copy directly inside the vector file.\"",
+   "source": [
+    "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/"
+   ]
+  },
+  {
+   "row": "8",
+   "text": "\"Swap a poster headline without breaking the layout\"",
+   "source": [
+    "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/"
+   ]
+  },
+  {
+   "row": "9",
+   "text": "\"That lets developers alter copy, swap products, or adjust layouts directly without another model call.\"",
+   "source": [
+    "https://cloud.google.com/blog/topics/developers-practitioners/devs-guide-to-nano-banana-3"
+   ]
+  },
+  {
+   "row": "10",
+   "text": "\"This capability is prompt-driven and requires no extra API parameter.\"",
+   "source": [
+    "https://cloud.google.com/blog/topics/developers-practitioners/devs-guide-to-nano-banana-3"
+   ]
+  },
+  {
+   "row": "11",
+   "text": "\"Here are all the new capabilities that are available within the Nano Banana 3 API, with specific features varying by product.\"",
+   "source": [
+    "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/"
+   ]
+  },
+  {
+   "row": "12",
+   "text": "\"This lets users target and edit a single object while keeping the rest of the scene completely untouched.\"",
+   "source": [
+    "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/"
+   ]
+  },
+  {
+   "row": "13",
+   "text": "Launch stage GA; \"Starting today, Nano Banana 3 is rolling out globally\"",
+   "source": [
+    "https://docs.cloud.google.com/gemini/platform/models/guides/gemini-nano-banana-3",
+    "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/"
+   ]
+  },
+  {
+   "row": "15",
+   "text": "SVG: \"Single-turn requests only\"; \"Embedded raster layers inside the SVG cap at 2K maximum\"",
+   "source": [
+    "https://docs.cloud.google.com/gemini/platform/models/capabilities/gemini-image-generation-limitations"
+   ]
+  },
+  {
+   "row": "S1",
+   "text": "Gertie the Dinosaur (1914): \"Since it was translucent, it was also ideal for the laborious retracing of backgrounds\"",
+   "source": [
+    "https://en.wikipedia.org/wiki/Gertie_the_Dinosaur"
+   ]
+  },
+  {
+   "row": "S2",
+   "text": "\"Generally, the characters are drawn and painted on cels and laid over a static background painting or drawing. This reduces the number of times an image has to be redrawn\"",
+   "source": [
+    "https://en.wikipedia.org/wiki/Cel"
+   ]
+  },
+  {
+   "row": "S3",
+   "text": "\"He and Bray developed and patented cel animation in 1914, which eliminated needs to redraw the background\"",
+   "source": [
+    "https://en.wikipedia.org/wiki/Earl_Hurd"
+   ]
+  }
+ ]
+}
