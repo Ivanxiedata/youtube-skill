@@ -230,6 +230,9 @@ Rules learned from earlier runs (the learn step adds to this list; each names it
 - US government food-safety pages (CDC, FoodSafety.gov, FDA) refuse `curl` (403/404): one try with a browser `-A`, then take the story fact from another quoted source and note it in `research.md` (L40, repeated 2026-12-08).
 - `hookscore.py` matches whole words: use the list's exact form ("risk", not "risks") and a digit where line 1 says a number, before the first score (L33, repeated 2026-12-08: 3 rounds).
 - After every gate fix round, before the next student run, paste a `grep -rinE` of each cut word alone over the whole episode folder and re-read every `viewer.md` card against `film/script.txt`; rounds 2-3 of amazon-ergo-open-weights failed only on cards that kept cut words, and the gate took about 17 of 33.3 min (L109, L74, L76, repeated 2026-12-08).
+- Before writing the topic's before, search the maker's posts of the last 3 months for the same product; a before an earlier post contradicts ('only Google's models' when October already offered Claude) is told generically and noted in `research.md`'s premise check (L26, repeated 2026-12-10).
+- Beside each hook draft in `beats.md`, tick the four scorer groups ('you' in the first 6 words, a digit, a stakes word, a curiosity word) before running `hookscore.py`; a draft missing a tick is not scored (L33, repeated 2026-12-10: drafts 49-65).
+- Build `lesson.md`'s cut-word sweep record with one script in `$RUNNER_TEMP` that prints the commands, their unedited output and the 'Allowed hits' list, and re-run it whole before each student run; never patch the record by hand. gemini-agent-swappable-models's gate took about 17 of 27.5 min and rounds 2-3 failed on that record alone (L109, L74, repeated 2026-12-10).
 
 ## Environment
 - Tools are installed; never pip install. The venv is on `PATH`; `PLAYWRIGHT_BROWSERS_PATH`, `STICKMAN_VOICE_DIR` and `EARSHOT_HOME` are set.
