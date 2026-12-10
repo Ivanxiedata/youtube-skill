@@ -1,0 +1,177 @@
+{
+ "slug": "gemini-agent-swappable-models",
+ "tech": {
+  "id": "gemini-agent-multi-model",
+  "name": "Gemini agent (Google's work agent, Gemini for business)",
+  "released": "2026-12-09 (global rollout; Claude Opus 5.5 and Sonnet 5.5 by admin opt-in today; OpenAI models in preview next week)",
+  "status": "Generally rolling out to organizations of every size; outside models only when an administrator opts in; OpenAI models in preview from the week after 2026-12-09",
+  "one_line": "The Gemini agent keeps your context, memory and skills while the model underneath can be Google's Gemini or, once your company's admin allows them, Anthropic's Claude Opus 5.5 or Sonnet 5.5 (OpenAI's in preview next week); Google says it matches a model to each step of a job."
+ },
+ "predecessor": {
+  "id": "app-tied-to-its-makers-models",
+  "name": "An AI app that runs only its own maker's models: using another maker's model means switching tools and copying drafts across apps (Google's own description of what the Gemini agent avoids)."
+ },
+ "claims": [
+  {
+   "row": "1",
+   "text": "Global rollout, today: \"Starting today, we are rolling out global access to the Gemini agent for organizations of every size, from small businesses to global enterprises, along with expanded capabilities.\"",
+   "source": [
+    "https://cloud.google.com/blog/products/ai-machine-learning/whats-new-gemini-agent"
+   ]
+  },
+  {
+   "row": "2",
+   "text": "What it is (kind word: Google's work agent): \"Two months ago at Gemini at Work , we introduced the Gemini agent as a single, universal agent for work.\"",
+   "source": [
+    "https://cloud.google.com/blog/products/ai-machine-learning/whats-new-gemini-agent"
+   ]
+  },
+  {
+   "row": "3",
+   "text": "Claude in, by admin opt-in; OpenAI next week in preview: \"Your administrators can opt in to Anthropic Claude Opus 5.5 and Claude Sonnet 5.5 on Google Cloud today, with OpenAI models rolling out inside the Gemini agent in preview next week, and expanding over the coming weeks.\"",
+   "source": [
+    "https://cloud.google.com/blog/products/ai-machine-learning/whats-new-gemini-agent"
+   ]
+  },
+  {
+   "row": "4",
+   "text": "Same, CEO's words: \"your administrator can opt to also include Anthropic Claude Opus 5.5 and Claude Sonnet 5.5 today, with OpenAI models rolling out inside the Gemini agent in preview next week\"",
+   "source": [
+    "https://blog.google/company-news/inside-google/message-ceo/gemini-agent-expansion/"
+   ]
+  },
+  {
+   "row": "5",
+   "text": "Admin controls external models: \"with external models controlled through administrator opt-in\"",
+   "source": [
+    "https://cloud.google.com/blog/products/ai-machine-learning/whats-new-gemini-agent"
+   ]
+  },
+  {
+   "row": "6",
+   "text": "What stays when the model changes: \"By matching the right model to each step of a job, your context, your skills, and your governance controls stay intact as models advance.\"",
+   "source": [
+    "https://cloud.google.com/blog/products/ai-machine-learning/whats-new-gemini-agent"
+   ]
+  },
+  {
+   "row": "7",
+   "text": "The before, in Google's words: \"An agent for work cannot live inside a closed silo, and you should not have to switch tools or copy drafts across apps to get work done.\"",
+   "source": [
+    "https://cloud.google.com/blog/products/ai-machine-learning/whats-new-gemini-agent"
+   ]
+  },
+  {
+   "row": "8",
+   "text": "The before, contracts: \"Your organization should not have to manage fragmented vendor contracts and duplicate security perimeters every time the leading model changes.\"",
+   "source": [
+    "https://cloud.google.com/blog/products/ai-machine-learning/whats-new-gemini-agent"
+   ]
+  },
+  {
+   "row": "9",
+   "text": "Same platform, any model: \"The Gemini agent also works with third-party models so you can use the same platform, regardless of what model you choose.\"",
+   "source": [
+    "https://cloud.google.com/blog/products/ai-machine-learning/whats-new-gemini-agent"
+   ]
+  },
+  {
+   "row": "10",
+   "text": "Routing per step (Gemini models): \"Routine high-volume steps run on fast, low-cost models, while complex synthesis routes automatically to frontier reasoning.\" and \"while routing dynamically across Gemini 4 Argon and Gemini 4 Hydrogen\"",
+   "source": [
+    "https://cloud.google.com/blog/products/ai-machine-learning/whats-new-gemini-agent"
+   ]
+  },
+  {
+   "row": "11",
+   "text": "Why: no one model fits every job: \"We also know no single model fits every job\"",
+   "source": [
+    "https://blog.google/company-news/inside-google/message-ceo/gemini-agent-expansion/"
+   ]
+  },
+  {
+   "row": "12",
+   "text": "October: agent and model are separate; Claude already offered: \"Gemini is the agent, and the model underneath it is a separate choice.\" and \"It runs each job on the model that fits best — orchestrating across our Gemini family of models and Claude models from Anthropic today\"",
+   "source": [
+    "https://cloud.google.com/blog/products/ai-machine-learning/welcome-to-gemini-at-work-2026"
+   ]
+  },
+  {
+   "row": "13",
+   "text": "October: the AI picks by default, users can choose: \"By default, the AI will pick the best model to complete the task, but users can also take over to choose a model — including those from third parties, starting with Anthropic’s Claude models.\"",
+   "source": [
+    "https://techcrunch.com/2026/10/08/google-brings-agentic-ai-to-gemini-starting-with-businesses/"
+   ]
+  },
+  {
+   "row": "14",
+   "text": "Press: picks the model by task: \"The agent can automatically select which model to use based on the task.\"",
+   "source": [
+    "https://tech.yahoo.com/ai/gemini/articles/exclusive-google-allows-gemini-enterprise-140057113.html"
+   ]
+  },
+  {
+   "row": "15",
+   "text": "Press: OpenAI next week: \"OpenAI models will be available in preview starting next week, alongside Google's own Gemini models and Anthropic's Claude.\"",
+   "source": [
+    "https://tech.yahoo.com/ai/gemini/articles/exclusive-google-allows-gemini-enterprise-140057113.html"
+   ]
+  },
+  {
+   "row": "16",
+   "text": "Memory stays across surfaces: \"With the Gemini agent, your context, memory, and skills stay synchronized on every surface.\"",
+   "source": [
+    "https://cloud.google.com/blog/products/ai-machine-learning/whats-new-gemini-agent"
+   ]
+  },
+  {
+   "row": "17",
+   "text": "Three makers once live: \"Once live, Google Cloud will be the only hyperscaler to offer the three leading closed source frontier models within a single, unified enterprise AI platform.\"",
+   "source": [
+    "https://blog.google/company-news/inside-google/message-ceo/gemini-agent-expansion/"
+   ]
+  },
+  {
+   "row": "18",
+   "text": "Why per step: \"Matching the model to the work raises accuracy on the difficult jobs and lowers cost on the simple ones.\"",
+   "source": [
+    "https://cloud.google.com/blog/products/ai-machine-learning/welcome-to-gemini-at-work-2026"
+   ]
+  },
+  {
+   "row": "S1",
+   "text": "A system camera's body takes interchangeable lenses: \"A system camera is a camera whose body is designed to support interchangeable components, most importantly an interchangeable lens\"",
+   "source": [
+    "https://en.wikipedia.org/wiki/Interchangeable-lens_camera"
+   ]
+  },
+  {
+   "row": "S2",
+   "text": "The mount joins body and lens: \"A lens mount is an interface – mechanical and often also electrical – between a photographic camera body and a lens.\"",
+   "source": [
+    "https://en.wikipedia.org/wiki/Lens_mount"
+   ]
+  },
+  {
+   "row": "S3",
+   "text": "Compact cameras have a lens that doesn't come off: \"a few non-interchangeable lens compact cameras use a larger sensor\"",
+   "source": [
+    "https://en.wikipedia.org/wiki/Point-and-shoot_camera"
+   ]
+  },
+  {
+   "row": "S4",
+   "text": "Even other makers' lenses go on the body: Sigma sells lenses for Sony, Canon and Nikon bodies: Sigma's lens list, \"MOUNT\" filter: \"Canon RF Mount\", \"Nikon Z mount\", \"Sony E-mount\"",
+   "source": [
+    "https://www.sigma-global.com/en/lenses/"
+   ]
+  },
+  {
+   "row": "S5",
+   "text": "The photos are stored on a card inside the camera: \"Memory card in a digital SLR camera by Pentax\" (photo caption) and \"A memory card is an electronic data storage device ... commonly used in digital portable electronic devices , such as digital cameras\"",
+   "source": [
+    "https://en.wikipedia.org/wiki/Memory_card"
+   ]
+  }
+ ]
+}
