@@ -233,6 +233,9 @@ Rules learned from earlier runs (the learn step adds to this list; each names it
 - Before writing the topic's before, search the maker's posts of the last 3 months for the same product; a before an earlier post contradicts ('only Google's models' when October already offered Claude) is told generically and noted in `research.md`'s premise check (L26, repeated 2026-12-10).
 - Beside each hook draft in `beats.md`, tick the four scorer groups ('you' in the first 6 words, a digit, a stakes word, a curiosity word) before running `hookscore.py`; a draft missing a tick is not scored (L33, repeated 2026-12-10: drafts 49-65).
 - Build `lesson.md`'s cut-word sweep record with one script in `$RUNNER_TEMP` that prints the commands, their unedited output and the 'Allowed hits' list, and re-run it whole before each student run; never patch the record by hand. gemini-agent-swappable-models's gate took about 17 of 27.5 min and rounds 2-3 failed on that record alone (L109, L74, repeated 2026-12-10).
+- Every quote in `research.md`, the analogy's included, is pasted from a `str.find` hit on the fetched text; a quote read off the screen and retyped is a paraphrase (L29, repeated 2026-12-11).
+- The sweep script prints every count `lesson.md` states (main idea `wc -w`, per-line `awk`), and the Lesson check entries quote those printed numbers; after any word cut, re-run it and replace each entry's number, never type one (L74, repeated 2026-12-11: round 3 failed on a typed '25' that was 24).
+- The gate took about 20 of 32.1 min and ended `not ready` with bookkeeping the last must-fix again: before student round 1, run the sweep script over the whole episode folder (no file exempted) and fix every hit, so rounds 2-3 never fail on records (L109, repeated 2026-12-11).
 
 ## Environment
 - Tools are installed; never pip install. The venv is on `PATH`; `PLAYWRIGHT_BROWSERS_PATH`, `STICKMAN_VOICE_DIR` and `EARSHOT_HOME` are set.

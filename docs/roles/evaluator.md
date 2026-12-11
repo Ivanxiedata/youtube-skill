@@ -43,6 +43,7 @@ Every row: result, evidence (the tool output or the quoted line), and the fix if
    Must-fix (L46, repeated 2026-11-29): line 1 with spelled letters ("M C P") over 7.5 s in the final `vo_lines.json`; each letter counts as a spoken word toward the 20.
    Must-fix (L46, repeated 2026-11-30): the turn sentence starting after 10.5 s in the final `vo_lines.json` because a news line (a price change, a country list) sits between the hook and the turn; the news goes after the turn.
    Must-fix (L46, repeated 2026-12-06): `sed -n 1p film/script.txt | wc -w` over 20, even when line 1 voices under 7.5 s; count, never judge by time alone.
+   Must-fix (L46, repeated 2026-12-11): a gate or critic fix that adds a word to line 1 (a maker, a kind word) without dropping one in the same edit; recount `sed -n 1p film/script.txt | wc -w` after every fix, never the net count of the script.
    Must-fix (L16, repeated 2026-12-06): no sentence starting by 10.5 s that says what the video will do (story lines after the hook are not a turn); should-fix twice in a row is now must-fix.
 9. Beats: one idea per beat, and something to look at on every beat (contact sheet, `beats.md`). Should-fix for a beat with nothing to look at.
    Must-fix (L1, repeated 2026-11-25): a shot over 5 s; split it with cuts (a mid-shot highlight is not a new shot). Should-fix when shots average over 3 s.
