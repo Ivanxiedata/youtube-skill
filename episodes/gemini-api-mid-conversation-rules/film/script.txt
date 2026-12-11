@@ -1,0 +1,13 @@
+Gemini A P I mid-conversation instructions, Google's developer tool: you change agent rules at turn forty: why no reread cost?
+
+Here's why, with the Constitution.
+
+Congress put amendments at the end, not woven in: the original stays whole.
+
+Our example: turn forty, refunds pause. Until now, you had to weave that into the opening rules: the start changes, so forty turns get reread: more cost, more waiting.
+
+Now, in preview, your system input step adds the rule at the end, like an amendment. The start stays whole: earlier turns aren't reread. Google says the rule keeps full weight.
+
+So, what we learned: until now, our turn-forty rule meant a forty-turn reread; now it's an amendment at the end, in preview.
+
+Want more? Subscribe, and comment what we should explain next.

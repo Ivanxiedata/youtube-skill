@@ -1,0 +1,121 @@
+{
+ "slug": "gemini-api-mid-conversation-rules",
+ "tech": {
+  "id": "gemini-api-system-input",
+  "name": "Gemini API mid-conversation instructions (system_input step, Interactions API)",
+  "released": "2026-12-03 (public preview, all Gemini 4 models, v1beta)",
+  "status": "public preview",
+  "one_line": "A system_input step adds new system instructions or function-tool changes at any turn, appended at the end, so earlier turns stay cached; Google says it carries the same authority as the top-level system instruction."
+ },
+ "predecessor": {
+  "id": "rewrite-system-instruction",
+  "name": "Until now: rewriting the system instruction or tools invalidated the prompt cache and the model reprocessed the whole conversation (cost and latency), or rules were sent as user messages, which carry less weight and users can imitate."
+ },
+ "claims": [
+  {
+   "row": "1",
+   "text": "In preview since Dec 3, 2026: \"Today, mid-conversation system instruction and tool changes are available in preview in the Gemini API and Gemini Platform through the Interactions API.\"",
+   "source": [
+    "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/"
+   ]
+  },
+  {
+   "row": "2",
+   "text": "\"This lets agents adapt to new rules and tools mid-session without re-reading the entire conversation or driving up costs.\"",
+   "source": [
+    "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/"
+   ]
+  },
+  {
+   "row": "3",
+   "text": "\"Long-running agents often work across dozens, if not hundreds, of turns. Along the way, rules, permissions and available tools change.\"",
+   "source": [
+    "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/"
+   ]
+  },
+  {
+   "row": "4",
+   "text": "The before: \"Until now, you couldn't give the model a new system instruction or update tools without invalidating the cache.\"",
+   "source": [
+    "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/"
+   ]
+  },
+  {
+   "row": "5",
+   "text": "\"Rewriting the system instruction or changing tools invalidates the prompt cache. The model reprocesses the entire conversation history, adding cost and latency.\"",
+   "source": [
+    "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/"
+   ]
+  },
+  {
+   "row": "6",
+   "text": "User-message workaround: \"These don't carry the same weight as your top-level system instructions and allow users to try and imitate them.\"",
+   "source": [
+    "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/"
+   ]
+  },
+  {
+   "row": "7",
+   "text": "\"The Interactions API now allows you to send a system_input step at any turn with system instruction or tool changes.\"",
+   "source": [
+    "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/"
+   ]
+  },
+  {
+   "row": "8",
+   "text": "\"It carries the same authority as your top-level system instruction and takes precedence over user messages, while earlier turns stay cached.\"",
+   "source": [
+    "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/"
+   ]
+  },
+  {
+   "row": "9",
+   "text": "\"Because system_input appends at the current turn boundary, all preceding tokens remain identical from turn to turn and reuse the prompt cache.\"",
+   "source": [
+    "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/"
+   ]
+  },
+  {
+   "row": "13",
+   "text": "\"Only updating function tools via added_tools and removed_tools is currently supported and not MCP server tools.\"",
+   "source": [
+    "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/"
+   ]
+  },
+  {
+   "row": "15",
+   "text": "\"Earlier turns remain eligible for cached-token rates when rules or tools change.\"",
+   "source": [
+    "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/"
+   ]
+  },
+  {
+   "row": "16",
+   "text": "\"available in public preview across all Gemini 4 models in the Interactions API (through v1beta endpoint )\"",
+   "source": [
+    "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/"
+   ]
+  },
+  {
+   "row": "18",
+   "text": "SystemInputStep: \"A step representing mid-conversation developer instructions.\"",
+   "source": [
+    "https://ai.google.dev/static/api/interactions-api.md.txt"
+   ]
+  },
+  {
+   "row": "S2",
+   "text": "Sherman: \"We ought not to interweave our propositions into the work itself, because it will be destructive of the whole fabric.\"",
+   "source": [
+    "https://teachingamericanhistory.org/document/house-debates-select-committee-report/"
+   ]
+  },
+  {
+   "row": "S4",
+   "text": "\"the motion to place the amendments at the end of the Constitution was approved \\\"by two-thirds of the house,\\\" thus setting the precedent for all future amendments\"",
+   "source": [
+    "https://csac.history.wisc.edu/2025/04/14/locating-the-bill-of-rights-congress-debates-the-placement-of-amendments-to-the-constitution/"
+   ]
+  }
+ ]
+}
