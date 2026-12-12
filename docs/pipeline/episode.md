@@ -236,6 +236,10 @@ Rules learned from earlier runs (the learn step adds to this list; each names it
 - Every quote in `research.md`, the analogy's included, is pasted from a `str.find` hit on the fetched text; a quote read off the screen and retyped is a paraphrase (L29, repeated 2026-12-11).
 - The sweep script prints every count `lesson.md` states (main idea `wc -w`, per-line `awk`), and the Lesson check entries quote those printed numbers; after any word cut, re-run it and replace each entry's number, never type one (L74, repeated 2026-12-11: round 3 failed on a typed '25' that was 24).
 - The gate took about 20 of 32.1 min and ended `not ready` with bookkeeping the last must-fix again: before student round 1, run the sweep script over the whole episode folder (no file exempted) and fix every hit, so rounds 2-3 never fail on records (L109, repeated 2026-12-11).
+- Draft the first script at 115 spoken words with the story, the misconception and the full condition already in it; drop a beat before round 1 rather than draft at 125, since at the cap every gate fix is paid by a cut and should-fixes stay open (L21, repeated 2026-12-12: 132 words cut to 125 in gpt-6-3-astra-hears-video).
+- Justia refuses `curl` (403): take court opinions from another quoted source (law.cornell.edu, the court's own PDF) on the first try and note it in `research.md` (L40, repeated 2026-12-12).
+- The gate took about 23 of 35.2 min and ended `not ready` after 7 must-fix, all open lessons: before student round 1, tick the takeaway against L66/L100 (every word of line 1's condition; the before product in the present) and the verbs against L76 (one verb for the tech's act and the story's act), one quoted line each in the Lesson check (L109, repeated 2026-12-12).
+- Check quotes with fixed strings (`grep -F -f quotes.txt`, one quote per line, or `str.find`), never a regex on double quotes: nested quotes ("fine" inside a quoted line) mis-pair and print noise (L119).
 
 ## Environment
 - Tools are installed; never pip install. The venv is on `PATH`; `PLAYWRIGHT_BROWSERS_PATH`, `STICKMAN_VOICE_DIR` and `EARSHOT_HOME` are set.
