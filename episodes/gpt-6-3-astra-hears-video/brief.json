@@ -1,0 +1,107 @@
+{
+ "slug": "gpt-6-3-astra-hears-video",
+ "tech": {
+  "id": "gpt-6-3-astra-audio-video-understanding",
+  "name": "GPT-6.3 Astra audio and video understanding (OpenAI)",
+  "released": "2026-12-11",
+  "status": "Video Understanding available, Audio Understanding rolling out, in ChatGPT Work and Codex for eligible Plus, Pro, Business and Enterprise users; also in the Responses and Agents APIs",
+  "one_line": "In paid ChatGPT Work and Codex, GPT-6.3 Astra can take in an uploaded recording's sound and motion directly, so it can pick up tone and movement that a transcript or still frames might miss; OpenAI says analysis can be incomplete or inaccurate."
+ },
+ "predecessor": {
+  "id": "tool-transcripts-and-frames",
+  "name": "Until now, OpenAI's models relied on tools to analyze recordings, for example transcribing speech or extracting individual frames (OpenAI)."
+ },
+ "claims": [
+  {
+   "row": "1",
+   "text": "Until now, OpenAI's models relied on tools to analyze recordings, for example transcribing speech or extracting individual frames.",
+   "source": [
+    "https://openai.com/index/introducing-gpt-6-3-astra/"
+   ]
+  },
+  {
+   "row": "2",
+   "text": "GPT-6.3 Astra can process sound directly as tokens, so it can pick up changes in a speaker's tone that a transcript might miss.",
+   "source": [
+    "https://openai.com/index/introducing-gpt-6-3-astra/"
+   ]
+  },
+  {
+   "row": "3",
+   "text": "In video, Astra can pick up movements too subtle to notice in still frames.",
+   "source": [
+    "https://openai.com/index/introducing-gpt-6-3-astra/"
+   ]
+  },
+  {
+   "row": "5",
+   "text": "Audio and video understanding are rolling out with GPT-6.3 Astra in ChatGPT and Codex; you drop in a recording and ask about it.",
+   "source": [
+    "https://openai.com/index/introducing-gpt-6-3-astra/"
+   ]
+  },
+  {
+   "row": "6",
+   "text": "Video Understanding is available in ChatGPT Work and Codex to eligible users on Plus, Pro, Business and Enterprise plans.",
+   "source": [
+    "https://help.openai.com/en/articles/6825453-chatgpt-release-notes"
+   ]
+  },
+  {
+   "row": "7",
+   "text": "Audio Understanding with GPT-6.3 Astra is rolling out to ChatGPT Work and Codex Plus, Pro, Business and Enterprise plans.",
+   "source": [
+    "https://help.openai.com/en/articles/6825453-chatgpt-release-notes"
+   ]
+  },
+  {
+   "row": "9",
+   "text": "Analysis can be incomplete or inaccurate; check important details against the original recording.",
+   "source": [
+    "https://help.openai.com/en/articles/6825453-chatgpt-release-notes"
+   ]
+  },
+  {
+   "row": "14",
+   "text": "ChatGPT Work is an agent for longer, more involved tasks.",
+   "source": [
+    "https://help.openai.com/en/articles/6825453-chatgpt-release-notes"
+   ]
+  },
+  {
+   "row": "15",
+   "text": "Codex runs Codex agents (the Codex app runs multiple Codex agents in parallel).",
+   "source": [
+    "https://help.openai.com/en/articles/6825453-chatgpt-release-notes"
+   ]
+  },
+  {
+   "row": "S1",
+   "text": "Federal criminal courts must not permit photographs or broadcasting of judicial proceedings (Rule 53).",
+   "source": [
+    "https://www.law.cornell.edu/rules/frcrmp/rule_53"
+   ]
+  },
+  {
+   "row": "S3",
+   "text": "Federal court sessions are recorded verbatim, and the transcript copy is open to inspection by any person.",
+   "source": [
+    "https://www.law.cornell.edu/uscode/text/28/753"
+   ]
+  },
+  {
+   "row": "S4",
+   "text": "Courtroom sketches provide the public a visual record of proceedings it would not otherwise have; federal courts ban cameras.",
+   "source": [
+    "https://blogs.loc.gov/law/2016/04/courtroom-sketches/"
+   ]
+  },
+  {
+   "row": "S5",
+   "text": "Only the trial judge can be aware of the variations in demeanor and tone of voice (Anderson v. City of Bessemer City, 1985).",
+   "source": [
+    "https://chanrobles.com/usa/us_supremecourt/470/564/case.php"
+   ]
+  }
+ ]
+}
