@@ -1,0 +1,157 @@
+{
+ "slug": "claude-async-tools",
+ "tech": {
+  "id": "claude-async-tools",
+  "name": "Async tools in the Claude API (Anthropic)",
+  "released": "2026-12-09",
+  "status": "Generally available in the Messages API (Claude Opus 4.8 and newer models); public beta in Claude Managed Agents, turned on per session",
+  "one_line": "Your app can answer a slow custom tool call (one that takes minutes) with a 'still running' result, so Claude keeps working, calls other tools and answers you while the tool runs; your app sends the result when it's ready."
+ },
+ "predecessor": {
+  "id": "ordinary-tool-calls",
+  "name": "Ordinary (synchronous) tool calls: Anthropic says Claude waits for the result of every tool call before it continues, so during a long test run it can't answer the user or do other work."
+ },
+ "story": {
+  "name": "Waiting for a table at a busy restaurant: name on a list vs a pager",
+  "rows": [
+   "S1",
+   "S2",
+   "S3",
+   "S4"
+  ]
+ },
+ "claims": [
+  {
+   "text": "Today we're launching async tools, generally available in the Messages API. Async tools are also available in Claude Managed Agents, which is in public beta. (row 1)",
+   "source": "https://claude.com/resources/articles/async-tools"
+  },
+  {
+   "text": "Date December 9, 2026 (row 1b)",
+   "source": "https://claude.com/resources/articles/async-tools"
+  },
+  {
+   "text": "Without async tools, Claude waits for the result of every tool call before it continues. (row 2)",
+   "source": "https://claude.com/resources/articles/async-tools"
+  },
+  {
+   "text": "With async tools, your application can tell Claude that a result is coming later, so Claude can move on to other work. (row 3)",
+   "source": "https://claude.com/resources/articles/async-tools"
+  },
+  {
+   "text": "For example, say you ask Claude to run a 20-minute test suite and write unrelated release notes. Instead of waiting for the tests to finish, Claude can write the notes while they run. (row 4)",
+   "source": "https://claude.com/resources/articles/async-tools"
+  },
+  {
+   "text": "Your application tells Claude that the tests are still running, and Claude moves on to the release notes. When the tests finish, your application sends the results, and Claude can look into any failures. (row 5)",
+   "source": "https://claude.com/resources/articles/async-tools"
+  },
+  {
+   "text": "Running tests, analyzing large datasets, and searching across many documents are good uses for async tools, as long as Claude has other work to do while tool calls run. (row 6)",
+   "source": "https://claude.com/resources/articles/async-tools"
+  },
+  {
+   "text": "You can keep your existing tool definitions and decide, call by call, which results to send later. (row 7)",
+   "source": "https://claude.com/resources/articles/async-tools"
+  },
+  {
+   "text": "In Claude Managed Agents, turn on async tools when you create a session, and Claude and its subagents can keep working while their tools run. Claude can also respond to your messages in the meantime. (row 8)",
+   "source": "https://claude.com/resources/articles/async-tools"
+  },
+  {
+   "text": "Async tools are available on Claude Opus 4.8 and newer models. (row 9)",
+   "source": "https://claude.com/resources/articles/async-tools"
+  },
+  {
+   "text": "Keep agents working while they wait for tools (row 9b)",
+   "source": "https://claude.com/resources/articles/async-tools"
+  },
+  {
+   "text": "Your coding agent starts a long test run, and a moment later the user asks a quick question. Claude can’t answer or do other work until the tests finish, so the user stares at a spinner for minutes. (row 10)",
+   "source": "https://platform.claude.com/docs/en/agents-and-tools/tool-use/async-tools"
+  },
+  {
+   "text": "With async tools on the Messages API, your application answers the slow call right away, and Claude keeps working. You send the tool’s result when it’s ready. While the tool runs, Claude can call your other tools, tell the user what’s happening, and answer the user’s next message. (row 11)",
+   "source": "https://platform.claude.com/docs/en/agents-and-tools/tool-use/async-tools"
+  },
+  {
+   "text": "Async tools are for custom tools that take minutes, such as a test run, a build, or a job on another system. (row 12)",
+   "source": "https://platform.claude.com/docs/en/agents-and-tools/tool-use/async-tools"
+  },
+  {
+   "text": "Without async tools, Claude gets no results until the slow tool returns, not even from quicker tools that it called at the same time. (row 13)",
+   "source": "https://platform.claude.com/docs/en/agents-and-tools/tool-use/async-tools"
+  },
+  {
+   "text": "For a tool that returns in seconds, an ordinary result is simpler because sending the result later usually costs another request and a response. (row 14)",
+   "source": "https://platform.claude.com/docs/en/agents-and-tools/tool-use/async-tools"
+  },
+  {
+   "text": "An ordinary tool call gets one result, and the conversation stops until that result arrives. An async call gets more than one result, so the conversation goes on while the tool runs. (row 15)",
+   "source": "https://platform.claude.com/docs/en/agents-and-tools/tool-use/async-tools"
+  },
+  {
+   "text": "When Claude has nothing else to do or say until a result arrives, it calls the wait tool , which your application declares and answers. (row 16)",
+   "source": "https://platform.claude.com/docs/en/agents-and-tools/tool-use/async-tools"
+  },
+  {
+   "text": "The API keeps no connection open during a wait, measures no timeout, and doesn’t report which calls are running. (row 17)",
+   "source": "https://platform.claude.com/docs/en/agents-and-tools/tool-use/async-tools"
+  },
+  {
+   "text": "Your application runs the work, keeps track of the running calls, does the waiting, and sends each result when it’s ready. (row 17b)",
+   "source": "https://platform.claude.com/docs/en/agents-and-tools/tool-use/async-tools"
+  },
+  {
+   "text": "Your application can now answer a slow tool call right away with a `tool_result` block whose `status` is `\"running\"`. Claude keeps working, and you send the tool’s result when it’s ready. (row 18)",
+   "source": "https://docs.claude.com/en/release-notes/overview.md"
+  },
+  {
+   "text": "Nothing in a tool’s definition marks it as async, so you choose for each call whether to answer it this way. (row 19)",
+   "source": "https://platform.claude.com/docs/en/agents-and-tools/tool-use/make-tool-calls-async"
+  },
+  {
+   "text": "Only a call to a custom tool can be async (row 19b)",
+   "source": "https://platform.claude.com/docs/en/agents-and-tools/tool-use/make-tool-calls-async"
+  },
+  {
+   "text": "That raises the chance that someone can use prompt injection to make fake text look like a tool’s result. (row 20)",
+   "source": "https://platform.claude.com/docs/en/agents-and-tools/tool-use/handle-async-tool-output-safely"
+  },
+  {
+   "text": "While a call is running, text in another tool’s output can look like that call’s result, and Claude sometimes treats it as the real result. The API can’t prevent this, so plan for it. (row 20b)",
+   "source": "https://platform.claude.com/docs/en/agents-and-tools/tool-use/handle-async-tool-output-safely"
+  },
+  {
+   "text": "Claude keeps working while a call runs, so it can call the risky tool before the approval or the check has passed. (row 20c)",
+   "source": "https://platform.claude.com/docs/en/agents-and-tools/tool-use/handle-async-tool-output-safely"
+  },
+  {
+   "text": "If a risky step, such as a deploy, refund, or payment, needs an approval or a check first, enforce that in your own code. (row 20d)",
+   "source": "https://platform.claude.com/docs/en/agents-and-tools/tool-use/handle-async-tool-output-safely"
+  },
+  {
+   "text": "By default, the agent can’t answer you or do anything else until the deploy ends. With async tools, the agent can keep working and respond to your messages while its tool calls run. You turn async tools on for one session when you create it. (row 21)",
+   "source": "https://platform.claude.com/docs/en/managed-agents/async-tools"
+  },
+  {
+   "text": "Status Beta (row 21b)",
+   "source": "https://platform.claude.com/docs/en/managed-agents/async-tools"
+  },
+  {
+   "text": "Restaurant pagers remain in wide use since the 2000s. Customers are given a portable receiver that usually vibrates, flashes, or beeps when a table becomes free or when their meal is ready. (row S1)",
+   "source": "https://en.wikipedia.org/wiki/Pager"
+  },
+  {
+   "text": "As guests arrived to the Loveland Breakfast Club, their names were entered on a waiting list, and they waited for their name to be called; sometimes as long as 45 minutes. (row S2)",
+   "source": "https://www.lrsus.com/case-studies/loveland-breakfast-club-lrs-coaster-call-guest-paging-system/"
+  },
+  {
+   "text": "the host or hostess yelled out the customer’s name, hoping that the customer would hear their name called out. If guests did not hear their name called, staff would have to leave the host or hostess stand, in search for the guest. (row S3)",
+   "source": "https://www.lrsus.com/case-studies/loveland-breakfast-club-lrs-coaster-call-guest-paging-system/"
+  },
+  {
+   "text": "As the waiting area filled up, customers would often wander outside to wait. (row S4)",
+   "source": "https://www.lrsus.com/case-studies/loveland-breakfast-club-lrs-coaster-call-guest-paging-system/"
+  }
+ ]
+}
