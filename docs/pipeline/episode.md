@@ -125,6 +125,12 @@ Rules learned from earlier runs (the learn step adds to this list; each names it
 - The hook's first sentence is what `hookscore.py` scores: after every gate or claim fix to the hook, re-score that sentence alone and keep its stakes word in it (L33, repeated).
 - In a fix round, `grep -rin "<phrase>" episodes/{{SLUG}}` for each phrase the judge or claim check ruled out and fix every hit, never only the quoted line; every card stating a number carries its condition in the same shot (L26, repeated).
 - Measure every new string with `measureText` before rendering; after adding a header or row, re-measure every neighbour gap with the push applied; place thumbnail props on a measured x line, never by eye (L22, repeated).
+- A press page that returns HTTP 202 or an empty body to `curl` (HowStuffWorks) is a refused fetch: note it in `research.md` and take the next source at once, no retries (L40, repeated).
+- Write the 20-word hook from its fixed parts first (name, maker, kind word, condition), count them with `wc -w`, then add "you" in the first six words and one stakes word; score only drafts that hold all of them (L33, repeated).
+- Save the per-beat word table in `beats.md` before writing any body sentence, totalling about 115 words, never 124: gate fixes need room (L21, repeated).
+- The draft-voicing subagent is a subagent: `run_in_background: false`, like every other (L28, repeated).
+- In a fix round, cut the old sweep record out of `lesson.md` first, then make the scripted replaces (each asserting one hit), then run the sweep and paste its record (L43, L122).
+- Gate fixes: list every file a must-fix names (voice, cards, `beats.md`, `lesson.md`, `research.md`, `package.md`) and re-read each changed sentence against the critic's rule before the next student run; rounds 2-3 of claude-async-tools failed on the previous round's own fixes (L109, repeated: 20 of 30.3 min).
 - Push the whole board (wall, labels and stage), never a clipped part of it; place labels for the pushed frame (L23, repeated).
 - Start every scratch command that imports `audio_kit` with `export STICKMAN_SCRIPTS=.claude/skills/stickman/scripts;` (L45, repeated).
 - `cd "$RUNNER_TEMP/{{SLUG}}"` before any `earshot` command; passing a scratch path is not enough (L15, repeated).
