@@ -254,6 +254,10 @@ Rules learned from earlier runs (the learn step adds to this list; each names it
 - Do not upload, do not commit, do not push: the workflow does those after you finish, using `evaluation.md`'s first line.
 - Before the first `script.md` write, `beats.md` holds the per-beat word table (sum 120); write one beat, `wc -w` it against its cell, then the next; a body drafted whole is thrown away (L21, repeated 2026-12-09: 135, 126, 124 words in nano-banana-3-layers).
 - Before every student run, rounds 2 and 3 included, run one bookkeeping pass on every support file: paste `awk 'NF{print NF}' film/script.txt` into `beats.md`'s word table, paste `wc -w` for each count in `lesson.md`, re-read `research.md`'s "Left out" and analogy-stop rows against `viewer.md`, and paste a `grep -rinE` with one pattern per cut word; nano-banana-3-layers's gate took about 16 of 27.4 min and its last round failed on bookkeeping alone (L109, L74, repeated 2026-12-09).
+- When the topic's name, two kind words and the condition take over half of line 1's 20 words, cut a kind word to the description before drafting more hooks; never ship a hook under 50 without trying that cut (L33, repeated 2026-12-14: 38 WEAK).
+- Write the per-beat word table (sum 115) in `beats.md` as the first line of the script step; a body line written before the table exists is deleted, not cut (L21, repeated 2026-12-14: 152, 140, 133 words).
+- Food and cooking pages (masterclass.com, AOL) refuse `curl` (403/404): one try, then take the story fact from another quoted source (Tasting Table, Foodie) (L40, repeated 2026-12-14).
+- At the start of each fix round, run `git diff --no-index` (or `diff`) of every episode file against a copy saved before the round and build the sweep's cut list from that diff, pictures and package included (L109, L74, repeated 2026-12-14: the gate took about 17 of 28.8 min and round 3 failed on spans `viewer.md` and `package.md` lost).
 
 ## Done means
 `episodes/{{SLUG}}/` has every file of workflow.md steps 1-6 plus `lesson.md`, `gate.md`, `claims.md` and `mistakes.md`, `video.mp4` and `thumbnail.png` exist,
