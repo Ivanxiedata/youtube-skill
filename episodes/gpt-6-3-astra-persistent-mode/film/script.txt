@@ -1,0 +1,13 @@
+Persistent mode in paid Codex agents lets you give Astra, OpenAI's model, hours to retry and test.
+
+Chefs test the food as they go, not once at the end.
+
+You'd think max effort, Astra's top thinking level, must spend the most time. OpenAI says max effort spends less time than persistent mode, which retries and tests.
+
+On OpenAI's hard math research problems, given up to twenty-four hours each, persistent mode scored about seventy-nine percent. Max effort, about sixty-seven percent.
+
+Retrying can cost more. Unlike a chef, Astra helps most on work it can test.
+
+So, what we learned: like the chefs, persistent mode in paid Codex agents retries and tests. Persistent mode beat max effort on OpenAI's hard math research problems.
+
+Want more? Subscribe, and comment what we should explain next.

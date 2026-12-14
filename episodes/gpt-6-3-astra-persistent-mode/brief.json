@@ -1,0 +1,116 @@
+{
+ "slug": "gpt-6-3-astra-persistent-mode",
+ "tech": {
+  "id": "gpt-6-3-astra-persistent-mode",
+  "name": "Persistent mode for GPT-6.3 Astra (OpenAI): Codex and the Responses API",
+  "released": "2026-12-11",
+  "status": "In Codex for paid ChatGPT plans; beta in the Responses API",
+  "one_line": "In persistent mode, GPT-6.3 Astra gets more time on one request than even max effort: it works for hours, trying approaches and checking its progress without another prompt; on OpenAI's hard math research problems it scored 78.5% vs 67.3% at max effort, and it can use substantially more tokens."
+ },
+ "predecessor": {
+  "id": "max-reasoning-effort",
+  "name": "Max reasoning effort: the model spends more reasoning tokens on a task, and less time on one request than persistent mode (OpenAI)."
+ },
+ "claims": [
+  {
+   "row": "1",
+   "text": "Persistent mode gives Astra more time on a single request than it would typically spend, even at max effort.",
+   "source": [
+    "https://openai.com/index/introducing-gpt-6-3-astra/"
+   ]
+  },
+  {
+   "row": "2",
+   "text": "It can work independently for hours, using what it learns from each attempt to improve the next.",
+   "source": [
+    "https://openai.com/index/introducing-gpt-6-3-astra/"
+   ]
+  },
+  {
+   "row": "3",
+   "text": "Persistent mode is in Codex (enable it in Codex settings) and the Responses API.",
+   "source": [
+    "https://openai.com/index/introducing-gpt-6-3-astra/"
+   ]
+  },
+  {
+   "row": "4",
+   "text": "GPT-6.3 Astra rolls out in ChatGPT and Codex for Plus, Pro, Business, Edu and Enterprise users.",
+   "source": [
+    "https://openai.com/index/introducing-gpt-6-3-astra/"
+   ]
+  },
+  {
+   "row": "5",
+   "text": "Given up to 24 hours per problem, Astra in persistent mode scored 78.5% on difficult math research problems, up from 67.3% at max effort (OpenAI internal evaluation).",
+   "source": [
+    "https://openai.com/index/introducing-gpt-6-3-astra/"
+   ]
+  },
+  {
+   "row": "6",
+   "text": "High reasoning effort spends more reasoning tokens on a task; persistent reasoning manages time across repeated attempts and verifies the fix.",
+   "source": [
+    "https://developers.openai.com/api/docs/guides/persistent-reasoning"
+   ]
+  },
+  {
+   "row": "7",
+   "text": "Persistent reasoning is especially useful where the model can evaluate its own progress.",
+   "source": [
+    "https://developers.openai.com/api/docs/guides/persistent-reasoning"
+   ]
+  },
+  {
+   "row": "8",
+   "text": "Persistent reasoning can increase token usage and cost; persistent mode can use substantially more tokens.",
+   "source": [
+    "https://developers.openai.com/api/docs/guides/persistent-reasoning",
+    "https://learn.chatgpt.com/docs/whats-new/gpt-63-astra"
+   ]
+  },
+  {
+   "row": "9",
+   "text": "Astra can work on a single request for hours, checking its progress and trying different approaches without waiting for another prompt.",
+   "source": [
+    "https://learn.chatgpt.com/docs/whats-new/gpt-63-astra"
+   ]
+  },
+  {
+   "row": "12",
+   "text": "In the Responses API, persistent reasoning is in beta and gives Astra up to 24 hours per request.",
+   "source": [
+    "https://learn.chatgpt.com/docs/whats-new/gpt-63-astra",
+    "https://developers.openai.com/api/docs/guides/persistent-reasoning"
+   ]
+  },
+  {
+   "row": "14",
+   "text": "GPT-6.3 Astra is OpenAI's model for coding; it tests the changes it makes.",
+   "source": [
+    "https://learn.chatgpt.com/docs/whats-new/gpt-63-astra"
+   ]
+  },
+  {
+   "row": "15",
+   "text": "Codex: OpenAI's app for running coding agents.",
+   "source": [
+    "https://help.openai.com/en/articles/6825453-chatgpt-release-notes"
+   ]
+  },
+  {
+   "row": "S1-S2",
+   "text": "Chefs advise seasoning as you go, not waiting until the end.",
+   "source": [
+    "https://www.tastingtable.com/1935875/season-as-you-go-method-cooking-home/"
+   ]
+  },
+  {
+   "row": "S3",
+   "text": "Testing food periodically shows how each addition of salt or spice changes the dish.",
+   "source": [
+    "https://foodie.com/1653107/season-mistake-make-cooking"
+   ]
+  }
+ ]
+}
