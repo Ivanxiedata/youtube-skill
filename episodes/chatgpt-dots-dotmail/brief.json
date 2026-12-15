@@ -1,0 +1,96 @@
+{
+ "slug": "chatgpt-dots-dotmail",
+ "tech": {
+  "id": "dotmail",
+  "name": "Dotmail: an email address for each ChatGPT dot (OpenAI)",
+  "released": "2026-12-08",
+  "status": "Rolling out on ChatGPT Pro and Business; ChatGPT Enterprise off by default during an admin preview (the admin turns it on)",
+  "one_line": "With Dotmail, a ChatGPT dot can have its own email address: you email it a task, forward it a thread or CC it, without connecting your Gmail or Outlook inbox; it can read what you forward, not the rest of your inbox. A CC'd dot replies to everyone in To or Cc. The two-thousand-email inbox is the episode's own example."
+ },
+ "predecessor": {
+  "id": "connected-inbox",
+  "name": "A dot working from your connected Gmail or Outlook inbox (ChatGPT's connected apps), which search the connected mailbox; still available."
+ },
+ "claims": [
+  {
+   "text": "Your dot can have its own email address. Email it a task, forward it a thread or attachment, or CC it on a conversation you'd like help with. (row 1)",
+   "source": "https://help.openai.com/en/articles/20001732"
+  },
+  {
+   "text": "You don't need to connect your Gmail or Outlook inbox. (row 2)",
+   "source": "https://help.openai.com/en/articles/20001732"
+  },
+  {
+   "text": "Your dot can read what you forward. Giving it an email address doesn't give it access to the rest of your inbox. (row 3)",
+   "source": "https://help.openai.com/en/articles/20001732"
+  },
+  {
+   "text": "For example, forward a hotel confirmation and ask, 'Remind me a day before the free cancellation period ends.' (row 4)",
+   "source": "https://help.openai.com/en/articles/20001732"
+  },
+  {
+   "text": "Only you can give your dot tasks by email. (row 5)",
+   "source": "https://help.openai.com/en/articles/20001732"
+  },
+  {
+   "text": "Email is available on ChatGPT Pro and Business. For ChatGPT Enterprise, email is off by default during the admin preview. (row 6)",
+   "source": "https://help.openai.com/en/articles/20001732"
+  },
+  {
+   "text": "During the preview, you can set up email only if your admin turns it on and you have access to dots. (row 7)",
+   "source": "https://help.openai.com/en/articles/20001732"
+  },
+  {
+   "text": "OpenAI says email is rolling out gradually to Pro and Business first, with Plus coming soon. (row 8)",
+   "source": "https://9to5mac.com/2026/12/08/openai-rolls-out-dotmail-email-addresses-for-chatgpt-dots-heres-how-to-set-it-up/"
+  },
+  {
+   "text": "OpenAI has announced Dotmail, giving ChatGPT Dots their own email addresses. (Dec 8 2026, row 9)",
+   "source": "https://9to5mac.com/2026/12/08/openai-rolls-out-dotmail-email-addresses-for-chatgpt-dots-heres-how-to-set-it-up/"
+  },
+  {
+   "text": "Your dot normally replies to you and anyone you include in To or Cc, even people outside your workspace. (row 10)",
+   "source": "https://help.openai.com/en/articles/20001732"
+  },
+  {
+   "text": "For a private reply, send or forward the message to your dot alone. (row 11)",
+   "source": "https://help.openai.com/en/articles/20001732"
+  },
+  {
+   "text": "If your instructions cover both, your dot can send the email without asking you again. (row 12)",
+   "source": "https://help.openai.com/en/articles/20001732"
+  },
+  {
+   "text": "Your dot can misunderstand a request or send a reply sooner than you expect. (row 13)",
+   "source": "https://help.openai.com/en/articles/20001732"
+  },
+  {
+   "text": "Depending on your memory settings, it may remember details for future conversations. (row 14)",
+   "source": "https://help.openai.com/en/articles/20001732"
+  },
+  {
+   "text": "Dots can do nearly anything using their own cloud computer, their own browser, and the apps you've connected. (row 16)",
+   "source": "https://openai.com/index/introducing-dots/"
+  },
+  {
+   "text": "The Outlook Email app lets ChatGPT search and reference messages ... Requests for your own email use the mailbox associated with the connected Microsoft account. (row 17)",
+   "source": "https://help.openai.com/en/articles/12512241"
+  },
+  {
+   "text": "The in tray is where mail is received. (story S2)",
+   "source": "https://en.wikipedia.org/wiki/Internal_mail"
+  },
+  {
+   "text": "Each desk has a minimum of three letter trays labelled, in, out and pending. (story S1)",
+   "source": "https://en.wikipedia.org/wiki/Internal_mail"
+  },
+  {
+   "text": "Cc in email means carbon copy. Writers placed carbon paper between two sheets ... creating a duplicate. (story S3, S4)",
+   "source": "https://www.grammarly.com/blog/emailing/cc-in-email/"
+  },
+  {
+   "text": "The full phrase is carbon copy, and it predated the arrival of email by decades. (story S5)",
+   "source": "https://www.mentalfloss.com/language/what-do-cc-and-bcc-mean-email"
+  }
+ ]
+}
