@@ -258,6 +258,10 @@ Rules learned from earlier runs (the learn step adds to this list; each names it
 - Write the per-beat word table (sum 115) in `beats.md` as the first line of the script step; a body line written before the table exists is deleted, not cut (L21, repeated 2026-12-14: 152, 140, 133 words).
 - Food and cooking pages (masterclass.com, AOL) refuse `curl` (403/404): one try, then take the story fact from another quoted source (Tasting Table, Foodie) (L40, repeated 2026-12-14).
 - At the start of each fix round, run `git diff --no-index` (or `diff`) of every episode file against a copy saved before the round and build the sweep's cut list from that diff, pictures and package included (L109, L74, repeated 2026-12-14: the gate took about 17 of 28.8 min and round 3 failed on spans `viewer.md` and `package.md` lost).
+- Android Authority and Merriam-Webster refuse `curl` (403): one try, then take the fact from another quoted source and note it in `research.md` (L40, repeated 2026-12-15).
+- When the topic has no number of its own, score hooks as spoken (words, not typed digits) from the first draft, stop after 2 rounds, and record the best spoken score and why in `beats.md` instead of chasing 72 (L33, repeated 2026-12-15: 21 drafts, 4 min).
+- The script step's first write is the per-beat word table in `beats.md` (sum 115); `script.md` is created only after `grep` shows the table there (L21, repeated 2026-12-15: 124 words).
+- The gate took about 27 of 39.8 min in chatgpt-dots-dotmail, and rounds 2-3 failed on fixes of round 1's fixes: before each student run, re-read every line a fix touched against all open gate lessons (not only the one the fix names), and re-tick every Lesson check entry that quotes it (L109, repeated 2026-12-15).
 
 ## Done means
 `episodes/{{SLUG}}/` has every file of workflow.md steps 1-6 plus `lesson.md`, `gate.md`, `claims.md` and `mistakes.md`, `video.mp4` and `thumbnail.png` exist,
