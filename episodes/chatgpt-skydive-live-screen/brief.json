@@ -1,0 +1,88 @@
+{
+  "slug": "chatgpt-skydive-live-screen",
+  "tech": {
+    "id": "chatgpt-skydive",
+    "name": "Skydive (OpenAI), in the ChatGPT desktop app for Mac",
+    "released": "2026-12-14",
+    "one_line": "Skydive watches a live video feed of the whole desktop, even while it clicks and types, and you can steer it mid-task by speaking or typing; on ChatGPT Pro (not in the EEA, UK or Switzerland) and Business Premium seats."
+  },
+  "predecessor": {
+    "id": "chatgpt-computer-use",
+    "name": "Past computer use agents (OpenAI: \"past iterations of computer use\", a screenshot loop); computer use is still in the ChatGPT desktop app"
+  },
+  "sections": {
+    "hook": {
+      "text": "OpenAI's Skydive, a ChatGPT Mac feature, watches your screen live as you steer it.",
+      "claims": [
+        {
+          "text": "Skydive is available only in the ChatGPT desktop app for Mac. (row 2)",
+          "source": "https://help.openai.com/en/articles/20001745-using-skydive-on-your-mac"
+        },
+        {
+          "text": "Skydive instead sends a live video feed of the entire desktop so the model can see the screen continuously, including while actions are running. (row 6)",
+          "source": "https://openai.com/index/meet-skydive/"
+        },
+        {
+          "text": "You can watch what it's doing, give feedback, and change direction as you go. (row 4)",
+          "source": "https://openai.com/index/meet-skydive/"
+        }
+      ]
+    },
+    "before": {
+      "text": "Here's how, with a Mars rover. Mars is too far to joystick it. It drives, then photographs for the next plan. OpenAI says past computer use agents looped: act, then screenshot to see what happened.",
+      "claims": [
+        {
+          "text": "This vast distance creates a significant communication lag, making real-time remote operation, or joy-sticking, of a rover impossible. (row S1)",
+          "source": "https://www.jpl.nasa.gov/news/nasas-perseverance-rover-completes-first-ai-planned-drive-on-mars/"
+        },
+        {
+          "text": "Then Curiosity will drive about 30 meters further to the south, and take post-drive imaging to prepare for Wednesday's plan. (row S3)",
+          "source": "https://science.nasa.gov/blog/sols-4464-4465-making-good-progress/"
+        },
+        {
+          "text": "In past iterations of computer use, models would operate in a loop of asking to take a screenshot, sending that screenshot to the model, then asking to take a new screenshot to see what happened after their actions. (row 5)",
+          "source": "https://openai.com/index/meet-skydive/"
+        },
+        {
+          "text": "we will use the post-drive imaging taken over the weekend to plan contact science (row S4)",
+          "source": "https://science.nasa.gov/blog/sols-4475-4476-even-the-best-laid-plans/"
+        }
+      ]
+    },
+    "now": {
+      "text": "You'd think Skydive must stop to look, but OpenAI says Skydive watches live, even mid-click. Like a joystick, you steer mid-task: \"legend on the right.\"",
+      "claims": [
+        {
+          "text": "Skydive instead sends a live video feed of the entire desktop so the model can see the screen continuously, including while actions are running. (row 6)",
+          "source": "https://openai.com/index/meet-skydive/"
+        },
+        {
+          "text": "If you decide the legend would look better on the right, you could say or type, Keep the bar chart, but put the legend on the right. (row 9)",
+          "source": "https://help.openai.com/en/articles/20001745-using-skydive-on-your-mac"
+        }
+      ]
+    },
+    "why": {
+      "text": "OpenAI says a desktop test task took Skydive about two minutes, versus eleven before, at similar accuracy.",
+      "claims": [
+        {
+          "text": "OSWorld 2.1 is a benchmark that asks AI to complete tasks in desktop software. (row 7)",
+          "source": "https://openai.com/index/meet-skydive/"
+        },
+        {
+          "text": "While accuracy was similar to that of the same model in the existing ChatGPT computer use feature, Skydive takes around 2 minutes per task compared to 11 minutes before. (row 8)",
+          "source": "https://openai.com/index/meet-skydive/"
+        }
+      ]
+    },
+    "availability": {
+      "text": "Description only: ChatGPT Pro (not in the EEA, UK or Switzerland) and Business Premium seats.",
+      "claims": [
+        {
+          "text": "Pro 100, Pro 200, and Pro 500 include Skydive except in the European Economic Area (EEA), the United Kingdom, and Switzerland. If you have a Premium seat in ChatGPT Business, you can use Skydive anywhere ChatGPT is available. (row 11)",
+          "source": "https://help.openai.com/en/articles/20001745-using-skydive-on-your-mac"
+        }
+      ]
+    }
+  }
+}

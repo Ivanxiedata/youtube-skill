@@ -1,0 +1,13 @@
+OpenAI's Skydive, a ChatGPT Mac feature, watches your screen live as you steer it.
+
+Here's how, with a Mars rover. Mars is too far to joystick it. It drives, then photographs for the next plan.
+
+OpenAI says past computer use agents looped: act, then screenshot to see what happened.
+
+You'd think Skydive must stop to look, but OpenAI says Skydive watches live, even mid-click. Like a joystick, you steer mid-task: "legend on the right."
+
+OpenAI says a desktop test task took Skydive about two minutes, versus eleven before, at similar accuracy.
+
+So, what we learned: before, agents stopped to look, like the rover; Skydive watches live as you steer the chart.
+
+Want more? Subscribe, and comment what we should explain next.

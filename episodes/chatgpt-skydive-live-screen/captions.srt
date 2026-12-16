@@ -1,0 +1,79 @@
+1
+00:00:00,300 --> 00:00:01,900
+OpenAI's Skydive,
+
+2
+00:00:02,390 --> 00:00:04,360
+a ChatGPT Mac feature,
+
+3
+00:00:04,730 --> 00:00:05,480
+watches your screen live
+
+4
+00:00:05,480 --> 00:00:06,830
+as you steer it.
+
+5
+00:00:08,190 --> 00:00:10,120
+Here's how, with a Mars rover.
+
+6
+00:00:10,420 --> 00:00:12,680
+Mars is too far to joystick it.
+
+7
+00:00:12,980 --> 00:00:15,630
+It drives, then photographs for the next plan.
+
+8
+00:00:16,930 --> 00:00:20,110
+OpenAI says past computer use agents looped:
+
+9
+00:00:20,630 --> 00:00:23,280
+act, then screenshot to see what happened.
+
+10
+00:00:24,580 --> 00:00:26,450
+You'd think Skydive must stop to look,
+
+11
+00:00:26,890 --> 00:00:31,160
+but OpenAI says Skydive watches live, even mid-click.
+
+12
+00:00:31,460 --> 00:00:33,450
+Like a joystick, you steer mid-task:
+
+13
+00:00:33,790 --> 00:00:35,040
+"legend on the right."
+
+14
+00:00:36,340 --> 00:00:40,800
+OpenAI says a desktop test task took Skydive about two minutes,
+
+15
+00:00:41,270 --> 00:00:44,530
+versus eleven before, at similar accuracy.
+
+16
+00:00:45,830 --> 00:00:46,850
+So, what we learned:
+
+17
+00:00:47,330 --> 00:00:50,130
+before, agents stopped to look, like the rover;
+
+18
+00:00:50,480 --> 00:00:53,270
+Skydive watches live as you steer the chart.
+
+19
+00:00:54,570 --> 00:00:55,380
+Want more?
+
+20
+00:00:55,680 --> 00:00:58,590
+Subscribe, and comment what we should explain next.

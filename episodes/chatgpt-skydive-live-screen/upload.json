@@ -1,0 +1,23 @@
+{
+  "title": "ChatGPT Skydive: Steer It on Your Mac Mid-Task (2026)",
+  "description": "OpenAI's Skydive, a ChatGPT Mac feature, watches a live video of your screen, even while it clicks, and you can steer it mid-task with words.\nPast computer use agents looped on screenshots; on a desktop task test OpenAI ran (OSWorld 2.1), Skydive took about 2 minutes a task versus 11 before, at similar accuracy. Skydive is on ChatGPT Pro (not in the EEA, UK or Switzerland) and Business Premium seats.\nhttps://openai.com/index/meet-skydive/\n\nWhat Skydive is: OpenAI describes it as \"a new interface for your computer that turns words into actions.\" It is available only in the ChatGPT desktop app for Mac. OpenAI says: \"With Skydive, you can see what’s on your screen and click, type, and navigate through your apps on your desktop.\"\nBefore: OpenAI says \"In past iterations of computer use, models would operate in a loop of asking to take a screenshot, sending that screenshot to the model, then asking to take a new screenshot to see what happened after their actions.\"\nNow: OpenAI says \"Skydive instead sends a live video feed of the entire desktop so the model can see the screen continuously, including while actions are running.\" You can steer it as it goes: \"Skydive is designed for low latency, so you can interrupt and steer it during any action.\" OpenAI's own example: if you decide the legend would look better on the right, you could say or type, \"Keep the bar chart, but put the legend on the right.\"\nThe number: OpenAI says \"we evaluated it on OSWorld 2.1, a benchmark that asks AI to complete tasks in desktop software.\" and \"While accuracy was similar to that of the same model (GPT-6.1 Terra) in the existing ChatGPT computer use feature, Skydive takes around 2 minutes per task compared to 11 minutes before\".\n\nThe Mars rover story is our picture, not OpenAI's. NASA JPL: \"This vast distance creates a significant communication lag, making real-time remote operation — or \"joy-sticking\" — of a rover impossible.\" After a drive, a rover takes photos for the next plan: a Curiosity blog says it will \"take post-drive imaging to prepare for Wednesday's plan.\" Where the picture stops: with a joystick you drive; with Skydive it clicks for you and you steer with words.\n\nPlans and limits (OpenAI Help): \"Pro 100, Pro 200, and Pro 500 include Skydive except in the European Economic Area (EEA), the United Kingdom, and Switzerland.\" \"If you have a Premium seat in ChatGPT Business, you can use Skydive anywhere ChatGPT is available, including the EEA, the United Kingdom, and Switzerland.\" \"Skydive isn't currently included with ChatGPT Plus or a Business Standard seat.\"\nLeft out of the video: \"Skydive still has to wait for apps and websites to respond just as you do.\" \"Skydive will always prioritize user inputs over agent inputs, so you can take control at any time by moving your mouse.\" \"It will also ask for your review and pause for a few seconds before taking certain actions, like sending a message or permanently deleting files.\"\n\nSources:\n- OpenAI, \"Meet Skydive\" (2026-12-14): https://openai.com/index/meet-skydive/\n- OpenAI Help, \"Using Skydive on your Mac\": https://help.openai.com/en/articles/20001745-using-skydive-on-your-mac\n- OpenAI Developers, \"Skydive\": https://developers.openai.com/codex/features/skydive\n- OpenAI Deployment Safety Hub, GPT-6.1 Terra, Skydive appendix: https://deploymentsafety.openai.com/gpt-6-1-terra/skydive\n- NASA JPL, \"Perseverance completes first AI-planned drive\": https://www.jpl.nasa.gov/news/nasas-perseverance-rover-completes-first-ai-planned-drive-on-mars/\n- NASA Science, Curiosity blog, sols 4464-4465: https://science.nasa.gov/blog/sols-4464-4465-making-good-progress/\n\nMusic: \"Blue Sky.mp3\" by Sergmusic is marked with CC0 1.0. To view the terms, visit https://creativecommons.org/publicdomain/zero/1.0/.\n\n#ChatGPTSkydive #OpenAI #AIExplained",
+  "tags": [
+    "chatgpt skydive",
+    "openai skydive",
+    "skydive mac",
+    "openai skydive mac",
+    "chatgpt computer use",
+    "chatgpt computer use live screen",
+    "chatgpt mac app",
+    "skydive chatgpt explained",
+    "openai skydive explained",
+    "skydive osworld",
+    "chatgpt desktop agent",
+    "chatgpt pro skydive",
+    "ai agent live screen",
+    "openai explained",
+    "chatgpt skydive 2026"
+  ],
+  "category_id": "28",
+  "made_for_kids": false
+}

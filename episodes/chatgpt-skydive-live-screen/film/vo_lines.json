@@ -1,0 +1,90 @@
+[
+ {
+  "n": 0,
+  "beat": 0,
+  "voice": "am_michael",
+  "start": 0.0,
+  "end": 6.588,
+  "text": "OpenAI's Skydive, a ChatGPT Mac feature, watches your screen live as you steer it."
+ },
+ {
+  "n": 1,
+  "beat": 1,
+  "voice": "am_michael",
+  "start": 7.888,
+  "end": 9.823,
+  "text": "Here's how, with a Mars rover."
+ },
+ {
+  "n": 2,
+  "beat": 1,
+  "voice": "am_michael",
+  "start": 10.123,
+  "end": 12.382,
+  "text": "Mars is too far to joystick it."
+ },
+ {
+  "n": 3,
+  "beat": 1,
+  "voice": "am_michael",
+  "start": 12.682,
+  "end": 15.331,
+  "text": "It drives, then photographs for the next plan."
+ },
+ {
+  "n": 4,
+  "beat": 2,
+  "voice": "am_michael",
+  "start": 16.631,
+  "end": 22.98,
+  "text": "OpenAI says past computer use agents looped: act, then screenshot to see what happened."
+ },
+ {
+  "n": 5,
+  "beat": 3,
+  "voice": "am_michael",
+  "start": 24.28,
+  "end": 30.861,
+  "text": "You'd think Skydive must stop to look, but OpenAI says Skydive watches live, even mid-click."
+ },
+ {
+  "n": 6,
+  "beat": 3,
+  "voice": "am_michael",
+  "start": 31.161,
+  "end": 34.737,
+  "text": "Like a joystick, you steer mid-task: \"legend on the right.\""
+ },
+ {
+  "n": 7,
+  "beat": 4,
+  "voice": "am_michael",
+  "start": 36.037,
+  "end": 44.228,
+  "text": "OpenAI says a desktop test task took Skydive about two minutes, versus eleven before, at similar accuracy."
+ },
+ {
+  "n": 8,
+  "beat": 5,
+  "voice": "am_michael",
+  "start": 45.528,
+  "end": 52.974,
+  "text": "So, what we learned: before, agents stopped to look, like the rover; Skydive watches live as you steer the chart."
+ },
+ {
+  "n": 9,
+  "beat": 6,
+  "voice": "am_michael",
+  "start": 54.274,
+  "end": 55.083,
+  "text": "Want more?"
+ },
+ {
+  "n": 10,
+  "beat": 6,
+  "voice": "am_michael",
+  "start": 55.383,
+  "end": 58.285,
+  "text": "Subscribe, and comment what we should explain next."
+ }
+]
