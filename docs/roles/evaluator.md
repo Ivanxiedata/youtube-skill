@@ -25,12 +25,14 @@ Every row: result, evidence (the tool output or the quoted line), and the fix if
    Must-fix (L37, repeated 2026-11-25): a search word (such as "vs") that is not in the title or description lines 1-2.
    Must-fix (L37, repeated 2026-11-27): a `package.md` note on where a search's words sit that misquotes the description ("price per token" where line 2 says "token prices"); re-read it after every claim fix.
    Must-fix (L37, repeated 2026-11-29): a search word that a claim fix moved out of description lines 1-2 ("agents"); re-read the search table word by word after the last description edit.
+   Must-fix (L37, repeated 2026-12-16, chatgpt-skydive-live-screen): a claim fix that rewrites the description and drops the before's name ('computer use') a search carries; after every description edit, grep each search word in lines 1-2.
 
 **Watch (`/yt-script`)**
 5. Hook, the 3-second test (lesson L16): from the first spoken sentence alone, could someone who doesn't know the tech say what this video gives them?
    It must name the topic, paint the viewer's moment from `package.md`, and use no architecture terms (layers, weights, tokens, parameters, loops). Must-fix otherwise.
    Must-fix if any number in it is not true, or if it ends on "but how?" (lesson L31). `hookscore.py --hook "<first spoken sentence>"`: should-fix below 72.
 6. The first seconds do three things: confirm the title's promise, open a question the viewer can't close, show the payoff exists. Must-fix if the title's promise isn't confirmed.
+   Must-fix (L16, repeated 2026-12-16, chatgpt-skydive-live-screen): a title whose promise (a digit such as '2 Min vs 11') is first spoken after 10 s; the title sells the moment the hook paints.
 7. Topic first: title card from frame 0 and the topic's name in the first spoken sentence (lessons L14, L16). Must-fix.
    Must-fix (L14, repeated): the topic's name is not the first spoken words (a hook opening "Before, you'd ..." and naming the topic later fails).
    Must-fix (L16, repeated 2026-11-25): the first spoken sentence is the topic's name alone (its own voice line); the name and the hook are one sentence, and the title card cuts on the measured pause inside it.
@@ -54,10 +56,13 @@ Every row: result, evidence (the tool output or the quoted line), and the fix if
    Must-fix (L1, repeated 2026-12-06): a shot over 5 s after a fix round lengthened its line; print every shot's length from the final `film/film.json` cuts, not the round-1 table.
    Must-fix (L44, repeated 2026-12-06): a multi-part prop (a key ring: ring plus keys) faded with `globalAlpha`; grep `film.js` for every `globalAlpha` and name what each one draws.
    Must-fix (L44, repeated 2026-12-07): a prop drawn with more than one fill or stroke call (padlock: shackle, body, keyhole; tick: disc and check; a button: fill and label) faded on `globalAlpha`, whatever the helper's comment says; count its draw calls.
+   Must-fix (L1, repeated 2026-12-16, chatgpt-skydive-live-screen): a hook or closing line of two clauses ('watches your screen live' / 'and you steer it') on one shot; each clause gets its own shot showing its act.
+   Must-fix (L44, repeated 2026-12-16, chatgpt-skydive-live-screen): any box with text or a tail (a speech bubble, a pill chip with its label) that `boxIn` or `globalAlpha` fades; grep `film.js` for every alpha ease and list the props it touches.
 10. Payoff: the thing the hook promised is delivered, out loud. Must-fix if missing.
 11. Close (lesson L32): a "So, what we learned:" conclusion restating the before -> after on the counted example, then the ask to subscribe and comment what to explain next. Must-fix if there is no conclusion or no ask.
    Must-fix (L32, repeated 2026-12-02): a spoken conclusion naming only the now side; it says the before and the now on the counted example (the ticket) in one sentence.
    Must-fix (L32, repeated 2026-12-06, agent-sign-in-without-password): the conclusion line without a before word ("before", "used to") and the counted example's noun (the airline login) in the same sentence as the now.
+   Must-fix (L32, repeated 2026-12-16, chatgpt-skydive-live-screen): a conclusion that does not name the counted example (the chart, the meter) and the before by the same name the body used.
 
 **Understand**
 12. Every claim in `script.md` and on screen traces to a source in `research.md` or `brief.json` (start from `claims.md`, step 3b). Must-fix for an unsourced claim or a wrong one.
@@ -80,6 +85,7 @@ Every row: result, evidence (the tool output or the quoted line), and the fix if
    Must-fix (L17, repeated 2026-12-02): an `upload.json` source line not starting with exactly one "- " (no "- - "); print the description and read it.
    Must-fix (L26, repeated 2026-12-06): a line whose subject is shorter than the source's ("ChatGPT never sees it" where OpenAI says "the AI model"), a source about one kind of product (browser-use AI apps) told as the viewer's own AI, or two options merged to save a word ("typed or pasted it where").
    Must-fix (L17, repeated 2026-12-07, aws-greenlight-agent-rules): a `lesson.md` Picture line, `viewer.md` item or `beats.md` row promising a drawing the final film does not draw (simplified in the make, or dropped by a `claims.md` row); read each against the final stills. And a `brief.json` older than `research.md`'s last row.
+   Must-fix (L26, repeated 2026-12-16, chatgpt-skydive-live-screen): a line cut or reworded after `claims.md` (a time cut, a judge fix) with no fresh claim-check subagent's quoted source sentence beside it in `claims.md`; the writer's own re-read does not count.
 13. Before -> after is stated plainly and shown side by side (diagram), and the body sells the outcome: before = the viewer's pain as a scene,
    Must-fix (L34, repeated 2026-12-02): a status caption ("DONE IN CHAT") on screen before the action it reports (the tap); it enters at that action's time. Must-fix (L38, repeated 2026-12-02): WHAT WE LEARNED mini panels with labels only; each recalls its shot's small drawing.
    now = the same scene with the new tech, then how, then why it helps them. Must-fix if the viewer can't say what is new or what it does for them;
@@ -94,6 +100,9 @@ Every row: result, evidence (the tool output or the quoted line), and the fix if
    Must-fix (L38, repeated 2026-12-06): a WHAT WE LEARNED recall that drops any label of the recalled panel ("CHAT WITH AN AI APP") or shows labels without the recalled picture.
    Must-fix (L34, repeated 2026-12-07, aws-greenlight-agent-rules): any state (a colour, tick, caption, stopped chip) timed to its shot's start instead of to the event that causes it (a switch flip, a sweep reaching the row); look at the still one frame before each event: nothing it causes is drawn yet. This left the episode not ready.
    Must-fix (L38, repeated 2026-12-07): a recall panel drawn from new code instead of the recalled shot's own drawing (the note on the scroll, the agent box, the waiting chip); put each mini panel's still beside the recalled shot's still.
+   Must-fix (L34, repeated 2026-12-16, chatgpt-skydive-live-screen): a chip naming an event (ACT, SCREENSHOT) lighting more than 0.2 s from that event; its time comes from the event's own variable in `film.js`.
+   Must-fix (L38, repeated 2026-12-16, chatgpt-skydive-live-screen): a recall panel shrunk to fit that drops a chip, label or figure of its source shot; scale the whole drawing, and put the recall still beside its source still.
+   Must-fix (L25, repeated 2026-12-16, chatgpt-skydive-live-screen): the recap never shows the BEFORE and NOW panels on screen together.
 
 **Learn**
 13b. The video teaches `lesson.md`: its main idea is said out loud and each of the 3 questions is answered on screen and in words, as in the script that passed `gate.md`. Must-fix if a gate-passed answer was cut or changed in the make.
@@ -113,12 +122,14 @@ Every row: result, evidence (the tool output or the quoted line), and the fix if
    Must-fix (L47, repeated 2026-11-27, gpt-6-2-cost-per-task): a cut within 150 ms of a voice-line start with the light brush; check `earshot timeline` on every cut near a line start.
    Must-fix (L47, repeated 2026-11-29): a cut under 200 ms before any voice line, the closing "Subscribe" line too, with the light brush.
    Must-fix (L47, repeated 2026-12-06): any cut the maker logged as NO HIT or without a sound within 100 ms and left; the handback pastes an `earshot timeline` with none.
+   Must-fix (L47, repeated 2026-12-16, chatgpt-skydive-live-screen): any cut sound starting 0-200 ms before a voice line start; check every cut against every `vo_lines.json` start, not only the beat-gap cuts.
 19. The stickman audit in the build log ends `ISSUES 0`; duration at most 60 s. Must-fix otherwise.
    Must-fix (L21, repeated): `film/vo_lines.json` or the voice runs past 60.0 s, or `script.md` is over about 125 words, or any line of `film/script.txt` is spoken faster than 3.2 words a second (measured in `vo_lines.json`; L94).
    Must-fix (L94, repeated 2026-11-29): a pause at a beat change under about 1.3 s in `film/vo_lines.json` (tts.py's default beat gap is about 0.95 s), or over 125 spoken words, which leaves no seconds for the holds.
    Must-fix (L73, repeated 2026-11-27): any voice line whose last 50 ms in `vo.wav` is louder than -28 dB (a stray tail), even if the maker logged the measurement.
    Must-fix (L52, L22, repeated 2026-11-27): a hand or held prop drawn before its arm is raised (a hand on the desk front at a shot's first frame); check every figure shot's first-frame still.
    Must-fix (L52, repeated 2026-12-06): a held prop (a phone) drawn from frame 0 while its arm is still lifting; check frames 0, 3 and 6 of every shot with a held prop.
+   Must-fix (L94, repeated 2026-12-16, chatgpt-skydive-live-screen): beat-change pauses shortened (1.15 s) to fit 60 s; cut words, never the 1.3 s holds.
 20. Format: `ffprobe video.mp4` is 1080x1920; every word and key drawing inside the safe area (`docs/brand.md`); `upload.json` has no chapters. Must-fix otherwise.
    Must-fix (L48, repeated 2026-11-25; L79): any label under 28 px at any frame (a ticket scaled down in flight counts), and the corner tag outside the safe area; should-fix for text under 44 px.
    Must-fix (L48, repeated 2026-11-25): a text helper whose default or `min:` is under 44 px (`lab()`, `fitSz`, `min:38`): set every minimum to 44 and cut words to fit.
@@ -128,6 +139,7 @@ Every row: result, evidence (the tool output or the quoted line), and the fix if
    Must-fix (L88, repeated 2026-11-30): a red-ish prop colour not in `docs/brand.md`'s palette (a tail light in `#C94F4F`); every colour in `film.js` is a palette value.
    Must-fix (L88, repeated 2026-12-02): a shade computed from a palette colour (darkened or lightened in code) that is not itself a palette value; shade with palette values or alpha over them.
    Must-fix (L48, repeated 2026-12-06): text inside a button that scales on a tap (APPROVE to about 41 px); scale the button's fill only, keep its text at 44 px or more.
+   Must-fix (L48, repeated 2026-12-16, chatgpt-skydive-live-screen): button text that scales with its button from any start under 1.0 (0.6, 0.85); the text draws at 1.0 from its first frame and only the button shape eases.
    Must-fix (L88, repeated 2026-12-06): any hex in `film.js` outside `docs/brand.md`'s palette, blend helpers (mixC) included; print `grep -oiE '#[0-9a-f]{6}' film/film.js | sort -u` against the palette.
 
 ## Output
