@@ -1,0 +1,13 @@
+OpenAI's G P T Live, ChatGPT's voice model, listens while it talks, so you can pause.
+
+Here's how, with a walkie-talkie: one person at a time. "Over" means "your turn."
+
+OpenAI says Advanced Voice, ChatGPT's older voice model, works in turns: silence is its "over."
+
+Our example: "plan dinner," you pause: it can answer before "no nuts."
+
+You'd think G P T Live takes silence as "over." OpenAI says G P T Live, like a phone, listens while it talks, deciding to wait for "no nuts."
+
+So, what we learned: like a walkie-talkie, older Advanced Voice takes silence as "over," OpenAI says. Like a phone, G P T Live waits for "no nuts," OpenAI says.
+
+Want more? Subscribe, and comment what we should explain next.

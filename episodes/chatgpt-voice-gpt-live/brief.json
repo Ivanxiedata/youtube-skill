@@ -1,0 +1,108 @@
+{
+  "slug": "chatgpt-voice-gpt-live",
+  "tech": {
+    "id": "gpt-live",
+    "name": "GPT-Live (OpenAI), ChatGPT's voice model",
+    "released": "2026-07-08",
+    "one_line": "GPT-Live is a full-duplex voice model: it listens while it talks and decides many times a second whether to speak, keep listening or pause, so OpenAI says it waits when you take a moment to think; since December 11, 2026 it is the default for ChatGPT voice conversations (live video and screen share still use Advanced Voice)."
+  },
+  "predecessor": {
+    "id": "chatgpt-advanced-voice",
+    "name": "Advanced Voice (OpenAI's turn-based voice model; retired from ChatGPT voice conversations on December 11, 2026, still used for live video and screen share)"
+  },
+  "sections": {
+    "hook": {
+      "text": "OpenAI's G P T Live, ChatGPT's voice model, listens while it talks, so you can pause.",
+      "claims": [
+        {
+          "text": "GPT‑Live is built on a full-duplex architecture, meaning it can listen and speak at the same time. (row 5)",
+          "source": "https://openai.com/index/introducing-gpt-live"
+        },
+        {
+          "text": "A new generation of voice models for natural human-AI interaction, now powering ChatGPT Voice. (row 2)",
+          "source": "https://openai.com/index/introducing-gpt-live"
+        },
+        {
+          "text": "If you take a moment to think, ChatGPT Voice now waits instead of jumping in and interrupting. (row 10)",
+          "source": "https://openai.com/index/introducing-gpt-live"
+        }
+      ]
+    },
+    "before": {
+      "text": "Here's how, with a walkie-talkie: one person at a time. \"Over\" means \"your turn.\" OpenAI says Advanced Voice, ChatGPT's older voice model, works in turns: silence is its \"over.\" Our example: \"plan dinner,\" you pause: it can answer before \"no nuts.\"",
+      "claims": [
+        {
+          "text": "Multiple walkie-talkies use a single radio channel, and only one radio on the channel can transmit at a time, although any number can listen. (row S1)",
+          "source": "https://en.wikipedia.org/wiki/Walkie-talkie"
+        },
+        {
+          "text": "This is the end of my transmission to you and a response is necessary. Go ahead: transmit. (row S3)",
+          "source": "https://en.wikipedia.org/wiki/Procedure_word"
+        },
+        {
+          "text": "Advanced voice was powered by our previous turn-based voice model. (row 6)",
+          "source": "https://help.openai.com/articles/20001638"
+        },
+        {
+          "text": "In addition, because turn detection is based on silence, even a brief pause or background noise could be mistaken for the end of turn — causing the model to interrupt at unnatural times. (row 8)",
+          "source": "https://openai.com/index/introducing-gpt-live"
+        },
+        {
+          "text": "Eligible subscribers can still share live video or their screen on iOS and Android. These features automatically use Advanced Voice until GPT-Live supports them. (row 3)",
+          "source": "https://help.openai.com/articles/20001638"
+        }
+      ]
+    },
+    "new": {
+      "text": "You'd think G P T Live takes silence as \"over.\" OpenAI says G P T Live, like a phone, listens while it talks, deciding to wait for \"no nuts.\"",
+      "claims": [
+        {
+          "text": "An example of a full-duplex device is plain old telephone service ; the parties at both ends of a call can speak and be heard by the other party simultaneously. (row S4)",
+          "source": "https://en.wikipedia.org/wiki/Duplex_(telecommunications)"
+        },
+        {
+          "text": "The model can therefore make interaction decisions many times per second: whether to speak, continue listening, pause, interrupt, or invoke a tool. (row 9)",
+          "source": "https://openai.com/index/introducing-gpt-live"
+        },
+        {
+          "text": "If you take a moment to think, ChatGPT Voice now waits instead of jumping in and interrupting. (row 10)",
+          "source": "https://openai.com/index/introducing-gpt-live"
+        }
+      ]
+    },
+    "takeaway": {
+      "text": "So, what we learned: like a walkie-talkie, older Advanced Voice takes silence as \"over,\" OpenAI says. Like a phone, G P T Live waits for \"no nuts,\" OpenAI says.",
+      "claims": [
+        {
+          "text": "turn detection is based on silence (row 8)",
+          "source": "https://openai.com/index/introducing-gpt-live"
+        },
+        {
+          "text": "ChatGPT Voice now waits instead of jumping in and interrupting. (row 10)",
+          "source": "https://openai.com/index/introducing-gpt-live"
+        }
+      ]
+    },
+    "outro": {
+      "text": "Want more? Subscribe, and comment what we should explain next.",
+      "claims": []
+    },
+    "description": {
+      "text": "Since December 11, 2026, GPT-Live is ChatGPT's default for voice conversations; live video and screen share still use Advanced Voice; OpenAI says you can also cut in with a question.",
+      "claims": [
+        {
+          "text": "December 11, 2026 : We removed Advanced and Standard Voice from Settings > Voice . GPT-Live became the default for voice conversations. (row 1)",
+          "source": "https://help.openai.com/articles/20001638"
+        },
+        {
+          "text": "You can interrupt with a question, pause to gather your thoughts, or ask ChatGPT to slow down. (row 11)",
+          "source": "https://openai.com/index/introducing-gpt-live"
+        }
+      ]
+    }
+  },
+  "example": {
+    "label": "our example (invented)",
+    "text": "You say \"plan dinner\", pause to think, then \"no nuts\"; before, the answer can start before \"no nuts\"; GPT-Live waits for it."
+  }
+}
