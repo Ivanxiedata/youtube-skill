@@ -258,6 +258,10 @@ Rules learned from earlier runs (the learn step adds to this list; each names it
 - A judge fix round that re-voices rebuilds every shot (13.8 min against a 7.6-min judge): fix holds (1.3 s), word count and line timing before build 1 so the fix round is `build.py --shots` only (L86, repeated 2026-12-16).
 - Before student round 1, tick the draft against evaluator rows 5-13 (turn sentence by 10 s, a close naming the before and the counted example, the title's promise in the hook) and voice it once; the gate is the last place lines change before the build (L109, L16, L32, repeated 2026-12-16).
 - Scratch scripts: split sentences on `[.?!]` plus any closing quotes or brackets, then a space or the end; copy the voice lines before shifting their starts; close the Playwright browser inside `with sync_playwright()` (L126).
+- Time every hook candidate in the draft voice before picking by score: a 20-word hook with spelled letters ('G P T' is 3 words) voiced 9.13 s; pick the best score among hooks under 7.5 s (L46, repeated).
+- Run the L109 tick and the sweep before student round 1 as the critic will: card credits against the spoken takeaway, every removed span grepped `-i` (`-w` for one word); in chatgpt-voice-gpt-live the gate took 22 of 34.4 min and rounds 2-3 failed only on the sweep and a card (L109, repeated).
+- Count the main idea with `sed -n 's/^Main idea: //p' lesson.md | wc -w`, never a split on the line's first colon (L127).
+- Before applying a gate fix's word payment, check the cut words against line 1 and the turn sentence (evaluator row 8); pay with body words when they hit either (L128).
 
 ## Environment
 - Tools are installed; never pip install. The venv is on `PATH`; `PLAYWRIGHT_BROWSERS_PATH`, `STICKMAN_VOICE_DIR` and `EARSHOT_HOME` are set.
