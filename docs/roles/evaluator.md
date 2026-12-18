@@ -58,11 +58,14 @@ Every row: result, evidence (the tool output or the quoted line), and the fix if
    Must-fix (L44, repeated 2026-12-07): a prop drawn with more than one fill or stroke call (padlock: shackle, body, keyhole; tick: disc and check; a button: fill and label) faded on `globalAlpha`, whatever the helper's comment says; count its draw calls.
    Must-fix (L1, repeated 2026-12-16, chatgpt-skydive-live-screen): a hook or closing line of two clauses ('watches your screen live' / 'and you steer it') on one shot; each clause gets its own shot showing its act.
    Must-fix (L44, repeated 2026-12-16, chatgpt-skydive-live-screen): any box with text or a tail (a speech bubble, a pill chip with its label) that `boxIn` or `globalAlpha` fades; grep `film.js` for every alpha ease and list the props it touches.
+   Must-fix (L1, repeated 2026-12-18, gemini-team-minis): 'Subscribe,' and 'and comment' on one shot; a should-fix in two episodes running, so now a must-fix: cut at the measured gap after 'Subscribe,'.
+   Must-fix (L44, repeated 2026-12-18, gemini-team-minis): a card helper (`boxIn`) whose ease touches alpha on any box that holds text; read the helper's body, not its name: only the shape scales, and the text draws after at full alpha.
 10. Payoff: the thing the hook promised is delivered, out loud. Must-fix if missing.
 11. Close (lesson L32): a "So, what we learned:" conclusion restating the before -> after on the counted example, then the ask to subscribe and comment what to explain next. Must-fix if there is no conclusion or no ask.
    Must-fix (L32, repeated 2026-12-02): a spoken conclusion naming only the now side; it says the before and the now on the counted example (the ticket) in one sentence.
    Must-fix (L32, repeated 2026-12-06, agent-sign-in-without-password): the conclusion line without a before word ("before", "used to") and the counted example's noun (the airline login) in the same sentence as the now.
    Must-fix (L32, repeated 2026-12-16, chatgpt-skydive-live-screen): a conclusion that does not name the counted example (the chart, the meter) and the before by the same name the body used.
+   Must-fix (L32, L129, repeated 2026-12-18, gemini-team-minis): a conclusion split into two sentences to meet the gate's 20-word cap (L117); it is one sentence, the before and the now joined by a semicolon, cut to fit.
 
 **Understand**
 12. Every claim in `script.md` and on screen traces to a source in `research.md` or `brief.json` (start from `claims.md`, step 3b). Must-fix for an unsourced claim or a wrong one.
@@ -85,6 +88,7 @@ Every row: result, evidence (the tool output or the quoted line), and the fix if
    Must-fix (L17, repeated 2026-12-02): an `upload.json` source line not starting with exactly one "- " (no "- - "); print the description and read it.
    Must-fix (L26, repeated 2026-12-06): a line whose subject is shorter than the source's ("ChatGPT never sees it" where OpenAI says "the AI model"), a source about one kind of product (browser-use AI apps) told as the viewer's own AI, or two options merged to save a word ("typed or pasted it where").
    Must-fix (L17, repeated 2026-12-07, aws-greenlight-agent-rules): a `lesson.md` Picture line, `viewer.md` item or `beats.md` row promising a drawing the final film does not draw (simplified in the make, or dropped by a `claims.md` row); read each against the final stills. And a `brief.json` older than `research.md`'s last row.
+   Must-fix (L17, repeated 2026-12-18, gemini-team-minis): a support-file fix that rewords only the shot the scorecard named while another shot keeps the same dropped action; grep `viewer.md`, `beats.md` and `lesson.md` for the action's verb ('tap') and check every hit against the stills.
    Must-fix (L26, repeated 2026-12-16, chatgpt-skydive-live-screen): a line cut or reworded after `claims.md` (a time cut, a judge fix) with no fresh claim-check subagent's quoted source sentence beside it in `claims.md`; the writer's own re-read does not count.
 13. Before -> after is stated plainly and shown side by side (diagram), and the body sells the outcome: before = the viewer's pain as a scene,
    Must-fix (L34, repeated 2026-12-02): a status caption ("DONE IN CHAT") on screen before the action it reports (the tap); it enters at that action's time. Must-fix (L38, repeated 2026-12-02): WHAT WE LEARNED mini panels with labels only; each recalls its shot's small drawing.
@@ -103,6 +107,7 @@ Every row: result, evidence (the tool output or the quoted line), and the fix if
    Must-fix (L34, repeated 2026-12-16, chatgpt-skydive-live-screen): a chip naming an event (ACT, SCREENSHOT) lighting more than 0.2 s from that event; its time comes from the event's own variable in `film.js`.
    Must-fix (L38, repeated 2026-12-16, chatgpt-skydive-live-screen): a recall panel shrunk to fit that drops a chip, label or figure of its source shot; scale the whole drawing, and put the recall still beside its source still.
    Must-fix (L25, repeated 2026-12-16, chatgpt-skydive-live-screen): the recap never shows the BEFORE and NOW panels on screen together.
+   Must-fix (L25, L38, repeated 2026-12-18, gemini-team-minis): BEFORE and NOW recalls split over two shots because two whole recalls plus the takeaway card do not fit; the card gets its own shot in the hold, and both whole recalls stack in one shot, BEFORE above NOW.
 
 **Learn**
 13b. The video teaches `lesson.md`: its main idea is said out loud and each of the 3 questions is answered on screen and in words, as in the script that passed `gate.md`. Must-fix if a gate-passed answer was cut or changed in the make.
@@ -140,7 +145,9 @@ Every row: result, evidence (the tool output or the quoted line), and the fix if
    Must-fix (L88, repeated 2026-12-02): a shade computed from a palette colour (darkened or lightened in code) that is not itself a palette value; shade with palette values or alpha over them.
    Must-fix (L48, repeated 2026-12-06): text inside a button that scales on a tap (APPROVE to about 41 px); scale the button's fill only, keep its text at 44 px or more.
    Must-fix (L48, repeated 2026-12-16, chatgpt-skydive-live-screen): button text that scales with its button from any start under 1.0 (0.6, 0.85); the text draws at 1.0 from its first frame and only the button shape eases.
+   Must-fix (L48, repeated 2026-12-18, gemini-team-minis): any button text that scales or pulses (from 0.85, or a Subscribe pulse); the example's button helper does this, so read the episode's own `buttons()` body every time.
    Must-fix (L88, repeated 2026-12-06): any hex in `film.js` outside `docs/brand.md`'s palette, blend helpers (mixC) included; print `grep -oiE '#[0-9a-f]{6}' film/film.js | sort -u` against the palette.
+   Must-fix (L88, repeated 2026-12-18, gemini-team-minis): any colour-mixing helper (`mixc`, `mixC`, `lerpColor`) in `film.js`, whatever it blends; `grep -niE 'mix[cC]|lerp.*col' film/film.js` prints nothing.
 
 ## Output
 `episodes/<slug>/evaluation.md`: the first line `ready to publish` or `not ready: N must-fix`, then Must fix, Should fix, Passed, Not evaluated.

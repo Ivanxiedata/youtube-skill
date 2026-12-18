@@ -278,6 +278,15 @@ Rules learned from earlier runs (the learn step adds to this list; each names it
 - When the topic has no number of its own, score hooks as spoken (words, not typed digits) from the first draft, stop after 2 rounds, and record the best spoken score and why in `beats.md` instead of chasing 72 (L33, repeated 2026-12-15: 21 drafts, 4 min).
 - The script step's first write is the per-beat word table in `beats.md` (sum 115); `script.md` is created only after `grep` shows the table there (L21, repeated 2026-12-15: 124 words).
 - The gate took about 27 of 39.8 min in chatgpt-dots-dotmail, and rounds 2-3 failed on fixes of round 1's fixes: before each student run, re-read every line a fix touched against all open gate lessons (not only the one the fix names), and re-tick every Lesson check entry that quotes it (L109, repeated 2026-12-15).
+- Any claim or gate fix that adds a word to line 1 (a condition like 'in preview') re-times line 1 alone in a draft voicing before the make; keep line 1 at 17 words or fewer so a later condition still fits under 7.5 s (L46, repeated 2026-12-18).
+- Every word a gate fix adds (a reason, a kind word, a scope like 'all twenty') is copied from a quoted `research.md` row named in the fix, never paraphrased; gemini-team-minis' paraphrased fixes made 8 of 32 claim rows narrower (L26, repeated).
+- Before student round 1, the Lesson check quotes one spoken line for every lesson ticked, picture lessons too (the line the picture serves); an item number alone is not a tick (L109, repeated: the gate took 22 of 90.9 min).
+- Before the first build, read the bodies of the helpers copied from the example: `boxIn` (alpha on boxes with text), `buttons()` (text scaling, pulse), any `mixc`/`mixC` colour blend; rewrite them first, since three judges in a row failed them (L44, L48, L88, repeated).
+- Held props (a badge, a folder) stay on the giver until the hand reaches them, then draw at the hand (`hw()`); a costume flag like `lent=true` set from frame 0 empties the lanyard early (L52, repeated).
+- Plan the recap before the first build as one shot with both recalls whole (each source shot's own function at one scale, every label at 44 px), BEFORE above NOW, and the takeaway card in its own shot in the 1.4 s hold; never split the recalls over two shots to fit (L25, L38, repeated).
+- Removing motion in a fix (a pulse, a bob) re-checks the audit's still windows of that shot before the full build; give the close a wave or head tilt in the same edit (L23, repeated).
+- Figures that stand side by side are placed from measured body widths, about 200-240 px apart, with arm reach re-checked (L22, repeated).
+- A hook that stays WEAK after a timing cut is re-scored in the same edit; pick a line-1 that keeps a stakes word, not only the maker's sentence (L33, repeated).
 
 ## Done means
 `episodes/{{SLUG}}/` has every file of workflow.md steps 1-6 plus `lesson.md`, `gate.md`, `claims.md` and `mistakes.md`, `video.mp4` and `thumbnail.png` exist,
