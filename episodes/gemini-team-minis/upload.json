@@ -1,0 +1,23 @@
+{
+  "title": "Gemini Team Minis Start With 0 Access to Your Private Data",
+  "description": "Gemini team minis, in preview in Google Workspace since December 9, 2026, are coworker agents: each gets its own verified Workspace account, Google says.\nA new team mini starts with zero access to your private data. You share Drive folders, forward email threads or invite it into a Chat space, so the AI agent sees only the context its role needs, Google says.\nhttps://workspace.google.com/blog/product-announcements/introducing-the-gemini-agent-and-minis-in-google-workspace\n\nWhat a team mini is: Google says \"Team minis are dedicated coworker agents that collaborate across your team on standing functions, roles, or projects.\"\nBefore: Google says \"Your Gemini agent and personal minis operate under your individual Workspace identity for private, behind-the-scenes work.\" So your Gemini agent works as you.\nNow: Google says \"Each team mini gets its own verified Workspace account, email address (name@agents.yourcompany.com), Drive storage, Calendar, and cloud computer.\" Google says \"A new team mini always starts with zero access to your private data.\"\nHow you share: Google says \"Share specific Drive folders, forward relevant email threads, or invite it into a Chat space, so it sees only the context required for its role.\"\nIn Docs: Google says \"You see its cursor move through the document in real time as it proposes suggested edits and replies in the margin, working under its own attributable identity with every change tracked in version history.\"\nPreview: Google says \"We are starting to roll out minis in preview, starting with team minis. Support for personal minis and multi-user collaboration for team minis across Chat, Docs, and email will follow in waves over the coming weeks.\"\nAdmins: Google says \"the ability for users to create team minis is off by default for enterprise organizations, and administrators can turn it on for specific groups.\"\n\nOur example (invented, not Google's): your Drive holds twenty folders and a team mini's job needs one. You share that one folder. Your Gemini agent, working as you, can reach all twenty folders; the team mini gets only the one you share.\nThe badge story is our picture, not Google's. Duke HR says \"The Duke ID is not transferable to other individuals under any circumstances.\" Avigilon says badge systems \"grant access according to individual permissions set up by an administrator\" and \"The door is unlocked or remains locked, depending on if the user has the proper credentials and permissions to enter.\" Where the picture stops: a badge's doors are set by an administrator, while a team mini's files are the ones you share with it; and a new hire is a person, a team mini is an AI agent.\n\nSources:\n- Google Workspace blog, \"Welcome to the agentic workspace: introducing the Gemini agent and minis in Google Workspace\", Yulie Kwon Kim and Chandu Thota (2026-12-09): https://workspace.google.com/blog/product-announcements/introducing-the-gemini-agent-and-minis-in-google-workspace\n- eWeek, \"Google's Gemini Team Minis Get Their Own Google Workspace Accounts\", Michelle Lojo (2026-12-09): https://www.eweek.com/news/google-gemini-team-minis-workspace-preview/\n- Duke Human Resources, \"Duke Identification Policy\": https://hr.duke.edu/policies/identification/\n- Avigilon (Motorola Solutions), \"Employee badge access systems\": https://www.avigilon.com/blog/employee-badge-access-systems\n\nMusic: \"Blue Sky.mp3\" by Sergmusic is marked with CC0 1.0. To view the terms, visit https://creativecommons.org/publicdomain/zero/1.0/.\n\n#GeminiTeamMinis #GoogleWorkspace #AIExplained",
+  "tags": [
+    "gemini team minis",
+    "google gemini team minis",
+    "gemini minis",
+    "team minis",
+    "gemini agent",
+    "google workspace gemini agent",
+    "gemini agent own account",
+    "ai agent private data access",
+    "gemini coworker agents",
+    "google workspace ai agents",
+    "workspace team mini preview",
+    "gemini team minis explained",
+    "ai coworker agent",
+    "gemini workspace 2026",
+    "gemini agent vs team mini"
+  ],
+  "category_id": "28",
+  "made_for_kids": false
+}

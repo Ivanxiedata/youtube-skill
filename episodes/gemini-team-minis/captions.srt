@@ -1,0 +1,111 @@
+1
+00:00:00,300 --> 00:00:01,351
+Google's Gemini team minis,
+
+2
+00:00:01,400 --> 00:00:02,719
+in preview,
+
+3
+00:00:03,094 --> 00:00:05,692
+are coworker agents that start with zero access
+
+4
+00:00:05,736 --> 00:00:07,219
+to your private data.
+
+5
+00:00:07,719 --> 00:00:09,654
+A new hire's badge shows how.
+
+6
+00:00:11,054 --> 00:00:11,906
+A new hire,
+
+7
+00:00:11,979 --> 00:00:13,096
+lent your badge,
+
+8
+00:00:13,155 --> 00:00:14,047
+opens your doors.
+
+9
+00:00:14,547 --> 00:00:17,000
+Their own badge opens only their doors.
+
+10
+00:00:18,400 --> 00:00:19,566
+Your Gemini agent,
+
+11
+00:00:19,813 --> 00:00:21,245
+Google's personal agent,
+
+12
+00:00:21,359 --> 00:00:22,155
+works as you,
+
+13
+00:00:22,309 --> 00:00:23,608
+like a lent badge.
+
+14
+00:00:24,108 --> 00:00:26,367
+You'd think a team mini must too.
+
+15
+00:00:26,667 --> 00:00:28,248
+Google says a team mini,
+
+16
+00:00:28,297 --> 00:00:30,193
+like the new hire,
+
+17
+00:00:30,253 --> 00:00:31,148
+gets its own account,
+
+18
+00:00:31,190 --> 00:00:31,828
+for its job.
+
+19
+00:00:33,228 --> 00:00:35,591
+Google says it opens only what you share:
+
+20
+00:00:36,042 --> 00:00:36,819
+our example,
+
+21
+00:00:37,099 --> 00:00:38,670
+one folder of twenty.
+
+22
+00:00:40,070 --> 00:00:41,021
+So, what we learned:
+
+23
+00:00:41,459 --> 00:00:42,614
+like a lent badge,
+
+24
+00:00:42,634 --> 00:00:44,706
+your Gemini agent can open
+
+25
+00:00:44,759 --> 00:00:46,952
+all twenty folders; a team mini,
+
+26
+00:00:47,290 --> 00:00:49,089
+only the one folder you share.
+
+27
+00:00:50,489 --> 00:00:51,298
+Want more?
+
+28
+00:00:51,598 --> 00:00:54,500
+Subscribe, and comment what we should explain next.
