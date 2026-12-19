@@ -287,6 +287,12 @@ Rules learned from earlier runs (the learn step adds to this list; each names it
 - Removing motion in a fix (a pulse, a bob) re-checks the audit's still windows of that shot before the full build; give the close a wave or head tilt in the same edit (L23, repeated).
 - Figures that stand side by side are placed from measured body widths, about 200-240 px apart, with arm reach re-checked (L22, repeated).
 - A hook that stays WEAK after a timing cut is re-scored in the same edit; pick a line-1 that keeps a stakes word, not only the maker's sentence (L33, repeated).
+- Time line 1 by its pauses, not only its words: each comma or colon costs Kokoro about 0.3 s, so keep line 1 at 15 words with at most two commas and cut a comma before a word (L46, repeated 2026-12-19: 18 words voiced 8.51 s, 15 words 7.71 s).
+- A gate fix round that adds words re-voices a draft before the next student run and pays at the cap in the same edit; at 120 words with 0.95 s gaps the voice ends about 58 s, 60.3 s with holds, so draft at 115 (L21, repeated 2026-12-19).
+- A cut to line 1 for time re-runs `hookscore.py` on the new line in the same edit and keeps its stakes word; a 13-word cut fell from 53 to 44 (L33, repeated 2026-12-19).
+- At the start of each fix round and before the first sweep, cut the old sweep record out of `lesson.md` and build every shell command with `shlex.quote`, never `repr` (L122, L74, repeated 2026-12-19: 36 KB of self-hits and an `Unterminated quoted string`).
+- The gate took about 28 of 45.3 min and round 3 failed on the sweep record alone: before every student run, rebuild the record whole from the sweep's output (no prose exemption list, one reason per `path:line`, commands pasted) instead of patching the last round's record (L109, repeated 2026-12-19).
+- Apply a gate fix from its **Fix:** text: paste its exact cut and added words into the edit and into every history note (`lesson.md`, `beats.md`, `mistakes.md`), then check them against line 1 and the turn sentence (L131, L128).
 
 ## Done means
 `episodes/{{SLUG}}/` has every file of workflow.md steps 1-6 plus `lesson.md`, `gate.md`, `claims.md` and `mistakes.md`, `video.mp4` and `thumbnail.png` exist,
