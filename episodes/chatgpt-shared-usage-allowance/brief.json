@@ -1,0 +1,139 @@
+{
+  "slug": "chatgpt-shared-usage-allowance",
+  "tech": {
+    "id": "chatgpt-shared-usage",
+    "name": "ChatGPT shared usage (OpenAI): one usage allowance for ChatGPT and Codex on Plus, Pro and Business, rolling out since December 14, 2026",
+    "released": "2026-12-14",
+    "one_line": "OpenAI says ChatGPT and Codex now share one usage allowance, measured in tokens, rolling out on Plus, Pro and Business (on Pro and Business seats now, rolling out to Plus); text chats on Instant remain unlimited and don't count toward it, while higher reasoning or advanced models, Voice, images and Codex do, and more complex tasks generally use more."
+  },
+  "predecessor": {
+    "id": "separate-chat-limits",
+    "name": "ChatGPT Plus with separate Chat limits: Chat models had their own message limits (GPT-6 Pro a message limit), and Codex had its own allowance, estimated in local messages per five hours"
+  },
+  "sections": {
+    "hook": {
+      "text": "OpenAI's ChatGPT shared usage is rolling out, but your Instant text chats still never count. A phone plan shows how.",
+      "claims": [
+        {
+          "text": "December 14, 2026 Chat and Work are now in one place (row 1)",
+          "source": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes"
+        },
+        {
+          "text": "ChatGPT and Codex now share one usage allowance. Text chats on Instant remain unlimited, even if you reach your limit. (row 2)",
+          "source": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes"
+        },
+        {
+          "text": "The unified experience is rolling out on ChatGPT Plus, Pro, and Business tiers starting today across mobile, web, and desktop. (row 3)",
+          "source": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes"
+        },
+        {
+          "text": "Shared usage is rolling out to Plus. (row 4)",
+          "source": "https://help.openai.com/en/articles/12642688-using-credits-for-flexible-usage-in-chatgpt-pluspro"
+        },
+        {
+          "text": "ChatGPT and Codex share one included allowance on Pro and on Standard and Premium seats in Business workspaces. We’re rolling out shared usage to Plus. (row 5)",
+          "source": "https://help.openai.com/en/articles/20001516-managing-usage-with-gpt-6-astra-in-work-and-codex"
+        },
+        {
+          "text": "Text chats on Instant are unlimited, subject to abuse safeguards, and don’t count toward your allowance, even when you search the web, ask questions about uploaded files, or use Python. (row 8)",
+          "source": "https://help.openai.com/en/articles/20001625-understanding-chatgpt-and-codex-shared-usage-limits"
+        }
+      ]
+    },
+    "before": {
+      "text": "Each phone once had its own data plan. One data allowance covers every phone. Texts don't count. ChatGPT Plus once counted Chat apart from Codex, OpenAI's coding agent.",
+      "claims": [
+        {
+          "text": "the new pricing system will be cheaper compared to getting separate data plans for each device. (row S1)",
+          "source": "https://www.nbcnews.com/tech/gadgets/verizon-ditch-phone-plans-go-shared-plans-flna824652"
+        },
+        {
+          "text": "Share Everything Plans include unlimited voice minutes, unlimited text, video and picture messaging and a single data allowance for up to 10 Verizon Wireless devices. (row S2)",
+          "source": "https://www.prnewswire.com/news-releases/verizon-wireless-unveils-new-share-everything-plans-for-basic-phones-smartphones-tablets-and-more-158548575.html"
+        },
+        {
+          "text": "customers purchase one data plan and they share it with up to 10 mobile devices. (row S3)",
+          "source": "https://www.prnewswire.com/news-releases/verizon-wireless-unveils-new-share-everything-plans-for-basic-phones-smartphones-tablets-and-more-158548575.html"
+        },
+        {
+          "text": "On Plus with separate Chat limits, this is your first request in Work or Codex. (row 13)",
+          "source": "https://help.openai.com/en/articles/20001516-managing-usage-with-gpt-6-astra-in-work-and-codex"
+        },
+        {
+          "text": "If your plan has separate Chat limits, GPT-6 Pro has a message limit. (row 14)",
+          "source": "https://help.openai.com/en/articles/20001516-managing-usage-with-gpt-6-astra-in-work-and-codex"
+        },
+        {
+          "text": "For Plus and Business Standard, the usage limits table estimates how many local messages you can send in Codex in five hours. (row 15)",
+          "source": "https://help.openai.com/en/articles/12642688-using-credits-for-flexible-usage-in-chatgpt-pluspro"
+        },
+        {
+          "text": "Codex helps you write, review, and ship code. (row 17)",
+          "source": "https://help.openai.com/en/articles/11369540-codex-usage-limits"
+        }
+      ]
+    },
+    "new": {
+      "text": "You'd think every chat counts, even on Instant, the default model. Like texts, our ten Instant text chats don't. Voice, images, higher reasoning models and Codex share one allowance. Like video, bigger tasks use more: OpenAI counts what models read and write.",
+      "claims": [
+        {
+          "text": "ChatGPT and Codex now share one usage allowance. Text chats on Instant remain unlimited, even if you reach your limit. (row 2)",
+          "source": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes"
+        },
+        {
+          "text": "Text chats on Instant are unlimited, subject to abuse safeguards, and don’t count toward your allowance, even when you search the web, ask questions about uploaded files, or use Python. (row 8)",
+          "source": "https://help.openai.com/en/articles/20001625-understanding-chatgpt-and-codex-shared-usage-limits"
+        },
+        {
+          "text": "This includes using higher reasoning or advanced models, using Voice, and generating images. (row 9)",
+          "source": "https://help.openai.com/en/articles/20001625-understanding-chatgpt-and-codex-shared-usage-limits"
+        },
+        {
+          "text": "You can start with Instant, ChatGPT’s default model for everyday conversation. (row 18)",
+          "source": "https://help.openai.com/en/articles/20001733-bringing-chat-and-work-together-in-chatgpt"
+        },
+        {
+          "text": "Your usage for ChatGPT and Codex will be measured in tokens, the units of information a model processes and generates. (row 6)",
+          "source": "https://help.openai.com/en/articles/20001625-understanding-chatgpt-and-codex-shared-usage-limits"
+        },
+        {
+          "text": "More advanced models and more complex tasks generally use more of your allowance. (row 7)",
+          "source": "https://help.openai.com/en/articles/20001625-understanding-chatgpt-and-codex-shared-usage-limits"
+        },
+        {
+          "text": "A long coding task can use more of your allowance than a short question. (row 16)",
+          "source": "https://help.openai.com/en/articles/11369540-codex-usage-limits"
+        },
+        {
+          "text": "Streaming or downloading videos and music uses a lot of data. Video is the biggest culprit. (row S4)",
+          "source": "https://www.att.com/support/article/internet/KM1069665/"
+        }
+      ]
+    },
+    "takeaway": {
+      "text": "So, what we learned: like separate data plans, Plus once counted Codex apart; now Codex shares one allowance, rolling out.",
+      "claims": [
+        {
+          "text": "On Plus with separate Chat limits, this is your first request in Work or Codex. (row 13)",
+          "source": "https://help.openai.com/en/articles/20001516-managing-usage-with-gpt-6-astra-in-work-and-codex"
+        },
+        {
+          "text": "ChatGPT and Codex now share one usage allowance. Text chats on Instant remain unlimited, even if you reach your limit. (row 2)",
+          "source": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes"
+        },
+        {
+          "text": "The unified experience is rolling out on ChatGPT Plus, Pro, and Business tiers starting today across mobile, web, and desktop. (row 3)",
+          "source": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes"
+        },
+        {
+          "text": "Shared usage is rolling out to Plus. (row 4)",
+          "source": "https://help.openai.com/en/articles/12642688-using-credits-for-flexible-usage-in-chatgpt-pluspro"
+        }
+      ]
+    },
+    "outro": {
+      "text": "Want more? Subscribe, and comment what we should explain next.",
+      "claims": []
+    }
+  }
+}
