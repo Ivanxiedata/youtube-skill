@@ -1,0 +1,122 @@
+{
+  "slug": "gemini-live-hang-up-tasks",
+  "tech": {
+    "id": "gemini-live-background-tasks",
+    "name": "Gemini Live (Google) background tasks: several requests in parallel that keep running after you hang up",
+    "released": "2026-12-14",
+    "one_line": "Gemini Live, Google's voice agent in the Gemini app, handles multiple requests in parallel while you talk and keeps working across your connected Google apps and the web after you hang up, then sends a notification when the work is ready or needs your attention (rolling out free on Android and iOS from 2026-12-14; 18+, personal Google Account, History on; not in the EEA, Nigeria, Switzerland or the UK)."
+  },
+  "predecessor": {
+    "id": "assistant-one-step",
+    "name": "Asking an assistant to take action, which Google says meant stalling your conversation and waiting in silence for one step to finish"
+  },
+  "sections": {
+    "hook": {
+      "text": "Gemini Live, Google's voice agent rolling out free: you hang up, but your three jobs keep running. Your car shows how.",
+      "claims": [
+        {
+          "text": "Gemini Live now handles multiple requests in parallel and continues working across your apps after you hang up. (row 2)",
+          "source": "https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-live-agent/"
+        },
+        {
+          "text": "Tasks keep running after you hang up, and Gemini will let you know when something's ready or needs your attention. Rolling out free of charge on Android and iOS. (row 8)",
+          "source": "https://gemini.google/release-notes/"
+        },
+        {
+          "text": "Today, we're transforming Gemini Live from a helpful assistant that answers questions to an agent that gets things done for you. (row 14)",
+          "source": "https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-live-agent/"
+        },
+        {
+          "text": "These new capabilities are rolling out starting today on Android and iOS, for free in 70+ languages and dialects. (row 7)",
+          "source": "https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-live-agent/"
+        },
+        {
+          "text": "Open the Gemini app on Android or iOS, then tap the Live button to open a voice session. (row 17)",
+          "source": "https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-live-agent/"
+        }
+      ]
+    },
+    "story": {
+      "text": "Wait hours in the waiting room. Or drop it off; the shop texts when it's ready.",
+      "claims": [
+        {
+          "text": "Many auto repair shops in Boca Raton, dealerships, and chain auto repair shops offer waiting areas, complete with coffee, TVs, and sometimes even workspaces. (S1)",
+          "source": "https://bocaautofix.com/?p=1858"
+        },
+        {
+          "text": "Having a drop-off system allows us to wait for parts without keeping you stuck in our waiting room for hours. (S2)",
+          "source": "https://bocaautofix.com/?p=1858"
+        },
+        {
+          "text": "You'll receive updates when evaluations are complete, when parts arrive, with an estimated time of completion, and when your vehicle is ready for pickup. (S3)",
+          "source": "https://bocaautofix.com/?p=1858"
+        },
+        {
+          "text": "Whether you prefer text, phone calls, or email, we keep you informed every step of the way. (S4)",
+          "source": "https://bocaautofix.com/?p=1858"
+        }
+      ]
+    },
+    "before": {
+      "text": "Google says asking an assistant to act once meant waiting in silence for one step to finish, like that room.",
+      "claims": [
+        {
+          "text": "Previously, asking an assistant to take action meant stalling your conversation and waiting in silence for one step to finish. (row 1)",
+          "source": "https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-live-agent/"
+        }
+      ]
+    },
+    "misconception": {
+      "text": "You'd think hanging up cancels your jobs. Google says hanging up doesn't. Gemini Live tells you when they're ready or need you.",
+      "claims": [
+        {
+          "text": "Ending a Live session does not cancel in-progress or scheduled tasks. Background work continues after you end a Live session. (row 5)",
+          "source": "https://support.google.com/gemini/answer/19051762?hl=en"
+        },
+        {
+          "text": "Gemini finishes the work across your connected Google apps (like Gmail, Calendar, Drive, Docs, and Sheets) and the web, then sends a notification when it's ready. (row 4)",
+          "source": "https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-live-agent/"
+        },
+        {
+          "text": "Before sending an email, editing a shared document, or updating a calendar invite, Gemini is designed to first ask for your permission. (row 11)",
+          "source": "https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-live-agent/"
+        }
+      ]
+    },
+    "new": {
+      "text": "Google's example: dinner spot, email reply, reminder, all at once.",
+      "claims": [
+        {
+          "text": "Ask Gemini to find a dinner spot near your next appointment, reply to an email, and add a reminder to your calendar, all without losing your train of thought. (row 6)",
+          "source": "https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-live-agent/"
+        },
+        {
+          "text": "Now, Gemini Live works while you talk, handling multiple requests in parallel and chiming in with timely updates. (row 3)",
+          "source": "https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-live-agent/"
+        }
+      ]
+    },
+    "takeaway": {
+      "text": "So, what we learned: like a waiting room, asking an assistant to act once meant waiting in silence; like a dropped-off car, Gemini Live keeps three jobs running after you hang up.",
+      "claims": [
+        {
+          "text": "rows 1, 2, 8, S1-S4 above",
+          "source": "https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-live-agent/"
+        }
+      ]
+    },
+    "conditions": {
+      "text": "In the description",
+      "claims": [
+        {
+          "text": "To use background tasks and proactive help in Gemini Live, you need to: Be 18 or over. Sign in to a personal Google Account. Have History on. (row 9)",
+          "source": "https://support.google.com/gemini/answer/19051762?hl=en"
+        },
+        {
+          "text": "For now, this feature is available everywhere Gemini Live is supported, except in the European Economic Area, Nigeria, Switzerland, and the United Kingdom. (row 10)",
+          "source": "https://support.google.com/gemini/answer/19051762?hl=en"
+        }
+      ]
+    }
+  }
+}
