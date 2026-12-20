@@ -262,6 +262,11 @@ Rules learned from earlier runs (the learn step adds to this list; each names it
 - Run the L109 tick and the sweep before student round 1 as the critic will: card credits against the spoken takeaway, every removed span grepped `-i` (`-w` for one word); in chatgpt-voice-gpt-live the gate took 22 of 34.4 min and rounds 2-3 failed only on the sweep and a card (L109, repeated).
 - Count the main idea with `sed -n 's/^Main idea: //p' lesson.md | wc -w`, never a split on the line's first colon (L127).
 - Before applying a gate fix's word payment, check the cut words against line 1 and the turn sentence (evaluator row 8); pay with body words when they hit either (L128).
+- The `beats.md` word table totals 115 and the full draft is `wc -w` 115 or less before self-review; self-review fixes are paid inside the draft, so student round 1 starts at 115 or less, never at the cap: gemini-live-hang-up-tasks went in at 125 and every fix round was paid by cuts the next round flagged (L21, repeated).
+- Story pages from chain stores (pepboys.com, vipauto.com, cbac.com) answer 403 to `curl`: search for a small business page among the first candidates and fetch all of them in one command, one try each (L40, repeated).
+- Before student round 1, read the draft against every Must-fix line of the content gate's G1, G4, G7, G8, G9, G10 and G11 rows, one quoted spoken line each in `lesson.md`; 8 of gemini-live-hang-up-tasks' 9 round-1 must-fixes were already written there, and the gate took 38 of 50.6 min. After each round, move its gate files (`gate.md`, students' notes) to `$RUNNER_TEMP/<slug>/` before the sweep (L109, repeated).
+- The first command of every fix round cuts the old sweep record from `lesson.md` and asserts `grep -c` of its heading is 0; only then any scripted replace (L122, repeated).
+- Before applying any word payment (the critic's or your own), grep the cut words in the main idea and the takeaway's condition list as well as line 1 and the turn; a cut that hits a condition ('to act') is paid elsewhere (L128, repeated).
 
 ## Environment
 - Tools are installed; never pip install. The venv is on `PATH`; `PLAYWRIGHT_BROWSERS_PATH`, `STICKMAN_VOICE_DIR` and `EARSHOT_HOME` are set.
