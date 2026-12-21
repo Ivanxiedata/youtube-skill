@@ -298,6 +298,10 @@ Rules learned from earlier runs (the learn step adds to this list; each names it
 - At the start of each fix round and before the first sweep, cut the old sweep record out of `lesson.md` and build every shell command with `shlex.quote`, never `repr` (L122, L74, repeated 2026-12-19: 36 KB of self-hits and an `Unterminated quoted string`).
 - The gate took about 28 of 45.3 min and round 3 failed on the sweep record alone: before every student run, rebuild the record whole from the sweep's output (no prose exemption list, one reason per `path:line`, commands pasted) instead of patching the last round's record (L109, repeated 2026-12-19).
 - Apply a gate fix from its **Fix:** text: paste its exact cut and added words into the edit and into every history note (`lesson.md`, `beats.md`, `mistakes.md`), then check them against line 1 and the turn sentence (L131, L128).
+- Every story URL is copied from a search result, Wikipedia pages too; a page name typed into `/wiki/` 404'd in claude-auto-model-router (L51, repeated 2026-12-21).
+- No spoken line exists outside the per-beat table: claude-auto-model-router drafted in scratch first and ran 154, 137, 130, 134 words against 115 (6 min); give the story's before and now one shared line, not one each (L21, repeated 2026-12-21).
+- When maker, kind word and topic name fill line 1 (L67, L14), put the stakes word in line 2 and record the spoken score once; stop after 2 hook rounds instead of a third that cannot fit a word (L33, repeated 2026-12-21).
+- The gate took about 17 of 33.2 min in claude-auto-model-router and rounds 2-3 failed only on what the previous fix broke: after each fix round, re-read every 'like' sentence against its card and grep every renumbered shot or item before the next student run (L109, L98, L74, repeated 2026-12-21).
 
 ## Done means
 `episodes/{{SLUG}}/` has every file of workflow.md steps 1-6 plus `lesson.md`, `gate.md`, `claims.md` and `mistakes.md`, `video.mp4` and `thumbnail.png` exist,
