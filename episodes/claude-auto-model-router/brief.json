@@ -1,0 +1,39 @@
+{
+  "slug": "claude-auto-model-router",
+  "tech": {
+    "id": "claude-auto-model-router",
+    "name": "Auto (Anthropic), a model router in beta for Claude Enterprise",
+    "released": "2026-12-14",
+    "one_line": "Once an admin at an eligible Claude Enterprise organization turns it on, Auto reads the first message of each new chat and picks Claude Haiku 5.5, Sonnet 5.5 or Opus 5.5 and an effort level; the rest of the chat generally stays on that model, unless you switch, since each model has its own cache and switching mid-chat reprocesses the full conversation at a higher cost (Anthropic, in beta)."
+  },
+  "predecessor": {
+    "id": "manual-model-choice",
+    "name": "Choosing a model yourself, or an organization setting one default model for all users or limiting access to frontier models"
+  },
+  "story": {
+    "name": "A phone help line: a menu that makes you press a number, a newer line that asks how it can help and routes the call, and a transfer that makes many callers repeat their story",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Automated_attendant",
+      "https://en.wikipedia.org/wiki/Interactive_voice_response",
+      "https://www.cmswire.com/customer-experience/customers-never-start-over/",
+      "https://www.five9.com/blog/why-do-customers-keep-repeating-themselves-and-what-it-costing-your-business"
+    ]
+  },
+  "claims": [
+    {"text": "is available today in beta for Claude Enterprise. Once an admin turns it on, Auto becomes the default in the model picker. Claude then reads the first message of each new chat to choose the model (Claude Haiku 5.5, Sonnet 5.5, or Opus 5.5) and effort level. (row 1)", "source": "https://claude.com/resources/articles/auto-model-router"},
+    {"text": "Admins at eligible Claude Enterprise organizations can now turn on Auto, a model router in beta that picks the model and effort level for each new chat in the unified Claude experience. (row 2)", "source": "https://claude.com/changelog/auto-model-router-beta"},
+    {"text": "People use Claude for everything from fixing grammar to building a strategic plan, and it isn’t always clear which model to choose. (row 3)", "source": "https://claude.com/resources/articles/auto-model-router"},
+    {"text": "To manage cost, some organizations set one default model for all users or limit access to frontier models, but that can also keep employees from using a more capable model when their work calls for one. (row 4)", "source": "https://claude.com/resources/articles/auto-model-router"},
+    {"text": "team members don't have to choose a model for every chat. (row 5)", "source": "https://claude.com/resources/articles/auto-model-router"},
+    {"text": "Once it picks, the rest of the conversation generally stays on that model to preserve the prompt cache. (row 10)", "source": "https://claude.com/resources/articles/auto-model-router"},
+    {"text": "With prompt caching, Claude can reuse the earlier conversation, typically at about 5–10% of the standard input cost, instead of reprocessing it with every message. (row 11)", "source": "https://claude.com/resources/articles/auto-model-router"},
+    {"text": "Each model has its own cache, so switching mid-chat means reprocessing the full conversation at a higher cost. (row 12)", "source": "https://claude.com/resources/articles/auto-model-router"},
+    {"text": "Team members can still switch to any other model available to them. (row 13)", "source": "https://claude.com/resources/articles/auto-model-router"},
+    {"text": "Members can still switch models at any time. (row 13)", "source": "https://claude.com/changelog/auto-model-router-beta"},
+    {"text": "Auto is opt-in only. Admins can turn it on for the whole organization or for custom roles (row 16)", "source": "https://claude.com/resources/articles/auto-model-router"},
+    {"text": "Many AAs will also offer a simple menu system (\"for sales, press 1, for service, press 2,\" etc.). (row S1)", "source": "https://en.wikipedia.org/wiki/Automated_attendant"},
+    {"text": "An open-ended prompt does not communicate a set of valid responses (e.g. \"How can I help you?\"). (row S2)", "source": "https://en.wikipedia.org/wiki/Interactive_voice_response"},
+    {"text": "Interactive voice response ( IVR ) systems are automated telephony systems that interact with callers, gather information, and route calls to the appropriate recipient. (row S2)", "source": "https://en.wikipedia.org/wiki/Interactive_voice_response"},
+    {"text": "According to research, 60% of customers repeat information when transferred. (row S3)", "source": "https://www.cmswire.com/customer-experience/customers-never-start-over/"}
+  ]
+}
